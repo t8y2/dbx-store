@@ -312,6 +312,21 @@
       "autoUpdate": true
     },
     {
+      "repository": "xinmengzou/dbx-plugin-s3plus",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-todo-dbx",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-md-dbx",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "zsky1/apifox-polaris-api",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true

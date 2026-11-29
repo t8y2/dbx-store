@@ -2000,7 +2000,7 @@
       "description": "HTTP and gRPC API testing workbench for DBX.",
       "publisher": "jlian",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/icon.svg",
       "tags": [
         "api",
         "http",
@@ -2010,11 +2010,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.2",
+      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.3",
       "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
       "license": "MIT",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-11-29T16:45:16.066Z",
+          "releaseNotes": "Form and Multipart Form are now separate request body types sharing one text/file row editor: upload files directly, several per field name, streamed to the sidecar in chunks (1 GB per file, 5 GB total), with Content-Type and boundary generated when sending. Binary responses and Content-Disposition attachments download while they stream, unaffected by the display limit, with a real total size, a cancel action, and no save for non-2xx. A new Actual Request tab shows exactly what was sent; JSON bodies are validated before sending with line and column; text bodies default to charset=utf-8; binary responses render as a file card instead of base64.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/com.jlian.apitester-0.1.3-darwin-arm64.dbxp",
+              "sha256": "03faa7c1c2ec5becd73485bfdc1056c9ae119a00f666d05fb0904d9935ff5567",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9346923
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/com.jlian.apitester-0.1.3-darwin-x64.dbxp",
+              "sha256": "717e3e7875483cf5bc8cb8bd80a2decc5df29bc2571e5285d413673755c153e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9777427
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/com.jlian.apitester-0.1.3-linux-arm64.dbxp",
+              "sha256": "72d1714220dcee11565cab6a4d9d00c2493bc000b15ab04dde33ab54ec525cfb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9280110
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/com.jlian.apitester-0.1.3-linux-x64.dbxp",
+              "sha256": "b18984adaecb50ff6bda45e83caa3529bf7e0d57321c6c62aab50dbf1ee0ba07",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9878715
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/com.jlian.apitester-0.1.3-windows-x64.dbxp",
+              "sha256": "94911dc51513a5fd79e105386b732faebc6a308f64401e326db2ad630535f4e5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10020082
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-11-27T03:48:24.691Z",
@@ -10654,7 +10696,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.15/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -10673,8 +10715,50 @@
       "source": "https://github.com/jinpy666/dbx-plugin-ssh",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.15",
+      "latestVersion": "0.7.17",
       "versions": [
+        {
+          "version": "0.7.17",
+          "releasedAt": "2026-11-29T16:51:30.878Z",
+          "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/io.dbx.ssh-0.7.17-darwin-arm64.dbxp",
+              "sha256": "2a09b968732f1c6145a12013583d4c70b114ada7409c45f7e9fde0c2077c2400",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19693683
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/io.dbx.ssh-0.7.17-darwin-x64.dbxp",
+              "sha256": "cc876b4b7ba8789a8e66379847a21d1ea019426d49e14da3c1431ffb541fdef0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20356329
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/io.dbx.ssh-0.7.17-linux-arm64.dbxp",
+              "sha256": "2f2349771eef06589b72de750a29c0f341395b2df0f05f3c8132c7f426b9ce68",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20927657
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/io.dbx.ssh-0.7.17-linux-x64.dbxp",
+              "sha256": "e63faa068eca14eb823d9d81466c25f1a5feedbbd97b9db043a7a92331470428",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21414355
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/io.dbx.ssh-0.7.17-windows-x64.dbxp",
+              "sha256": "bc79ea2af19d15c822a1fa009457a7154769febc706181e2db6afd0fc6dd5bab",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19147592
+            }
+          ]
+        },
         {
           "version": "0.7.15",
           "releasedAt": "2026-11-23T07:06:47.370Z",
@@ -13897,10 +13981,10 @@
     {
       "id": "io.github.icefoxs.data-convert",
       "name": "Data Converter",
-      "description": "Convert anything in one DBX workbench panel: 13 formats (JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML) in any combination, JSONPath / jq queries with JSON Schema validation, eight escape tools (URL / Base64 / HTML / JSON / Unicode / Hex / SQL / Regex), batch text to SQL (IN / NOT IN / INSERT — ideographic commas, full-width commas and pipes all split, whitespace cleaned up afterwards), select anything in any editor and right-click to encode, clean up, build SQL or copy it as a QR image — results go straight to the clipboard, .xlsx / .csv / .tsv to JSON, Image ⇄ Base64, and a Byte Converter (B/KB/MB/GB/TB/PB on both the 1000 and 1024 scales, exact ⇄ human readable, batch totals, plus hex dump / byte array / binary string). A Time Converter turns timestamps and dates into each other (local, T-separated, UTC, ISO 8601 and relative) one value per line, with foldable results and copies that carry results only. A CSV Editor page puts a CodeMirror source pane next to an editable grid: 100k rows without freezing, two-way cursor sync, in-cell editing plus a CodeMirror popup for long values, editable headers, row/column insert-delete-sort with undo, find & replace one at a time, the matching cell highlighted in the source, and a Markdown preview rendered as a real table; A Code Gen page turns a JSON sample or a CREATE TABLE into TypeScript / Go / Java / Python models, and a Chart page renders an ECharts option (or bare numbers) as a real chart, 700 x 400 by default with custom width and height, exported as PNG or SVG, a Data Stats page turns delimited text into count / sum / mean / max / min / distinct / standard deviation, optionally grouped by another column, with source line numbers in the preview and two-way caret syncing, click a cell to copy it, hide the columns you don't need, and big tables lazy-load in batches, A SQL Analysis page queries a pasted table in place through its own plain-JS offline engine (SELECT / WHERE / GROUP BY + HAVING / ORDER BY / DISTINCT / LIMIT, six aggregates and twelve scalar functions); Chinese column names complete as you type, clicking a preview header inserts the column, right-clicking a selection runs it, several statements run one at a time in their own tabs with a failing one never stopping the rest, and nothing ever runs on its own — data comes in as .csv / .tsv / .txt / .xlsx and statements as .sql. and a QR code page turns any text into a batch of codes (size, error correction, margin and colours adjustable, an icon in the middle, PNG or SVG export) or decodes pictures back into text. A URL analysis page splits lines of URLs into scheme / credentials / host / port / path / params / fragment, with click-to-locate between the source line numbers and the result cards, and applies per-family rules — web, FTP / SFTP, SSH / SCP and database connection strings (`jdbc` kept apart from its `mysql` driver, database names and `;databaseName=…` properties both read, default ports known per driver; bare `mysql://…` works the same way, and domestic engines such as DM, Kingbase, Oscar, GBase, HighGo and openGauss plus NebulaGraph, the TDengine / IoTDB / InfluxDB time-series family, MQTT over WebSocket and etcd are recognised); every field, key, value or single-record JSON copies on its own. The navigation bar is yours to arrange: drag the thirteen entries into your own order, pin the ones you use most (they are the last to fall into More when the window narrows), keep the bar sticky, or move the whole thing into a left-hand column that folds away with one click; the setup is remembered along with the layout. Press Ctrl/Cmd + K to search the panel by Chinese, English, synonyms, full pinyin or initials — formats, conversion directions and the tabs inside each page included. Pure frontend, no backend, works offline.",
+      "description": "Convert anything in one DBX workbench panel: 13 formats (JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML) in any combination, JSONPath / jq queries with JSON Schema validation, eight escape tools (URL / Base64 / HTML / JSON / Unicode / Hex / SQL / Regex), batch text to SQL (IN / NOT IN / INSERT — ideographic commas, full-width commas and pipes all split, whitespace cleaned up afterwards), select anything in any editor and right-click to encode, clean up, build SQL or copy it as a QR image — results go straight to the clipboard, .xlsx / .csv / .tsv to JSON, Image ⇄ Base64, and a Byte Converter (B/KB/MB/GB/TB/PB on both the 1000 and 1024 scales, exact ⇄ human readable, batch totals, plus hex dump / byte array / binary string). A Time Converter turns timestamps and dates into each other (local, T-separated, UTC, ISO 8601 and relative) one value per line, with foldable results and copies that carry results only. A CSV Editor page puts a CodeMirror source pane next to an editable grid: 100k rows without freezing, two-way cursor sync, in-cell editing plus a CodeMirror popup for long values, editable headers, row/column insert-delete-sort with undo, find & replace one at a time, the matching cell highlighted in the source, and a Markdown preview rendered as a real table; A Code Gen page turns a JSON sample or a CREATE TABLE into TypeScript / Go / Java / Python models, and a Chart page renders an ECharts option (or bare numbers) as a real chart, 700 x 400 by default with custom width and height, exported as PNG or SVG, a Data Stats page turns delimited text into count / sum / mean / max / min / distinct / standard deviation, optionally grouped by another column, with source line numbers in the preview and two-way caret syncing, click a cell to copy it, hide the columns you don't need, and big tables lazy-load in batches, A SQL Analysis page queries a pasted table in place through its own plain-JS offline engine (SELECT / WHERE / GROUP BY + HAVING / ORDER BY / DISTINCT / LIMIT, six aggregates and twelve scalar functions); Chinese column names complete as you type, clicking a preview header inserts the column, right-clicking a selection runs it, several statements run one at a time in their own tabs with a failing one never stopping the rest, and nothing ever runs on its own — data comes in as .csv / .tsv / .txt / .xlsx and statements as .sql. and a QR code page turns any text into a batch of codes (size, error correction, margin and colours adjustable, an icon in the middle, PNG or SVG export) or decodes pictures back into text. A URL analysis page splits lines of URLs into scheme / credentials / host / port / path / params / fragment, with click-to-locate between the source line numbers and the result cards, and applies per-family rules — web, FTP / SFTP, SSH / SCP and database connection strings (`jdbc` kept apart from its `mysql` driver, database names and `;databaseName=…` properties both read, default ports known per driver; bare `mysql://…` works the same way, and domestic engines such as DM, Kingbase, Oscar, GBase, HighGo and openGauss plus NebulaGraph, the TDengine / IoTDB / InfluxDB time-series family, MQTT over WebSocket and etcd are recognised); every field, key, value or single-record JSON copies on its own. A JSON Formatter page indents / minifies / sorts keys (ascending or descending, big integers keep every digit) and points errors at the exact line and column; 4 MB of source stays editable and an 8 MB result stays highlighted, anything larger runs in slices with progress and a cancel button, results fold into `{ … }  // N items`, and an array of objects becomes a table (first-level keys only, 32 px virtual scrolling, per-field search with highlighted hits, click a cell for the full value — big values open in a read-only editor). The navigation bar is yours to arrange: drag the sixteen entries into your own order, pin the ones you use most (they are the last to fall into More when the window narrows), keep the bar sticky, or move the whole thing into a left-hand column that folds away with one click; the setup is remembered along with the layout. Press Ctrl/Cmd + K to search the panel by Chinese, English, synonyms, full pinyin or initials — formats, conversion directions and the tabs inside each page included. Pure frontend, no backend, works offline.",
       "publisher": "icefoxs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.icefoxs.data-convert/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.icefoxs.data-convert/0.2.3/icon.svg",
       "tags": [
         "data-convert",
         "json",
@@ -13913,18 +13997,34 @@
         "byte",
         "timestamp",
         "stats",
-        "url"
+        "url",
+        "jsonl",
+        "formatter"
       ],
       "permissions": [
         "host.clipboard:read",
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/IceFoxs/dbx-plugin-data-convert/tree/v0.2.2",
+      "source": "https://github.com/IceFoxs/dbx-plugin-data-convert/tree/v0.2.3",
       "homepage": "https://github.com/IceFoxs/dbx-plugin-data-convert",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "releasedAt": "2026-11-29T16:56:51.379Z",
+          "releaseNotes": "**新增「JSON 格式化」页（导航第二位）**：左边贴一段 JSON，右边出结果；缩进 2 / 4 / Tab、压缩、键排序、复制（大了自动变「导出」）、清空都在一行上，右边还能折叠 / 展开 / 切表格。统计写着「体积 · 行数 · 值个数 · 深度」，跑完补一句「用时 N ms」。\n\n**大文件不占死界面**：内核不调 `JSON.parse`、不建对象树，一遍扫描 + 可续跑分片——4 MB 原文照常编辑（`setValue` 196 ms、键入一帧约 20 ms），8 MB 结果照常着色（464,422 行 `setValue` 352 ms，着色只算视口那两百来行、约 7 ms）。超过 300 KB 就分片跑，每片最多占主线程 12 ms，进度条在动、取消点得动；再大的结果退成预览（前 1 MB / 6000 行），全文仍可导出。数字全程照抄原文，`9007199254740993` 不会被改成 `…992`。\n\n**键排序保精度、还能选方向**：默认 / 升序 / 降序三档，排序时先建「原样树」再迭代输出，不碰 `Number`，大整数照排不丢位；每行一条（JSONL）、超过 1 MB、建树失败这三种情况不排序，但**结果照常给**，只挂一条黄色提示说明原因。\n\n**结果折成 `{ … }  // N 项`**：占位符带成员数，数组是 `[ … ]  // 3 项`、对象是 `{ … }  // 2 项`，行号槽里有折叠三角，可逐个折也可一键折叠 / 展开；4000 行以上禁掉一键折叠并写明原因（46 万行的文档折最外层要 3 s，不能让人以为卡死）。\n\n**对象数组一键摊成表**：根是对象给「字段 / 值」，对象数组一行一条、列取第一层键的并集，嵌套对象只当一个单元格；行按 32 px 虚拟滚动（500 行时 DOM 里只有 47 行），顶部能按「全部字段 / 某个字段」检索并高亮命中，行数写着「3 / 500 行 · 3 列」；点任意格子开详情，8000 字符以内用 `<pre>`，更大的（或容器值）交给只读编辑器，容器按两空格缩进展开。每行一条（JSONL / NDJSON）同样能摊表。\n\n**导入 / 拖拽进来就出结果**：工具栏「导入」（`.json / .jsonl / .ndjson / .txt`，上限 16 MB）与整页拖拽都行，先清空再装载，读完自动格式化一次；拖到编辑器上也不会再被 CodeMirror 读成文本插到光标处（旧内容不清、新内容接在后面那个坑修掉了）。\n\n**错误说到点上**：解析失败给「第几行第几列 + 原因」（缺逗号、缺冒号、多逗号、字符串没闭合、`true/false/null` 写错……），点「定位」光标直接跳过去。整页 14 种语言，`Ctrl/⌘ + K` 搜「json 格式化」也进得来。\n\n**图库 / 时序库 / 消息 / 注册中心也能拆**：NebulaGraph 的 `nebula://root:pass@host:9669/space`（路径叫「图空间」）、TDengine 的 `jdbc:TAOS://…` 与 `TAOS-RS` / `TAOS-WS`（6030 与 6041 分档认默认端口）、Apache IoTDB 的 `jdbc:iotdb://host:6667`、InfluxDB 的 `influxdb://host:8086/db`；MQTT over WebSocket 的 `mqtt+ws://host:8083/mqtt`、`mqtt+wss://host:8084/mqtt` 认识（直接写 `ws://host:8083/mqtt` 的仍是网页规则，不误判），`etcd://host:2379` 也标默认端口。\n\n**数据库地址两种写法都能拆**：带 `jdbc:` 的（`jdbc:mysql://…`）与不带的（`mysql://app:secret@host:53306/demo`）走同一套规则——`/demo` 是「数据库」不是「路径」，参数是「连接属性」，紧跟主机的 `;user=sa` 也认；`postgres://`、`redis://`（`/0` 是库号）、`mongodb://`、`mongodb+srv://` 同理。\n\n**国产数据库连接串一并支持**：达梦 `jdbc:dm://host:5236/DB`、人大金仓 `kingbase8`、神通 `oscar`、GBase、瀚高 `highgo`、openGauss / GaussDB、Vastbase、优炫 `xugu`、OceanBase、TiDB、PolarDB 都能拆出驱动 / 主机 / 端口 / 库名，默认端口按各家安装默认值标；卡片标签按厂商写法显示（Kingbase / GBase / openGauss），不再一律大写。\n\n**新增「URL 分析」页**：左边 CodeMirror 一行一条 URL，右边一条一张卡片，协议 / 账号 / 主机 / 端口 / 路径 / 查询串 / 片段 / 来源逐项列出，参数再单列成表；点左边行号定位右边卡片，点卡片行号徽标反向跳回源码。\n\n**协议不同，规则不同**：网页地址（http / https）、文件传输（ftp / ftps / sftp）、远程登录（ssh / scp / git）、数据库连接串（jdbc）各用一套——`;` 只对 JDBC 当分隔符，FTP / SSH 没写路径就不显示路径，`user@host:path` 这种 scp 写法拆成账号 + 主机 + 路径，卡片头上贴着 HTTPS / FTP / SFTP / SSH / JDBC 标签。\n\n**JDBC 单独一套**：`jdbc` 是协议、`mysql` 是驱动，分两行显示；`/<库名>` 显示成「数据库」；`?user=app` 与 SQL Server 的 `;databaseName=demo;user=sa` 都拆成「连接属性」；默认端口按驱动认（mysql 3306 / postgresql 5432 / sqlserver 1433）。\n\n**主机名先判合法性**：中文域名照旧给 Punycode，表情 / 符号这类进不了域名的字符直接报「主机名里有不能用的字符」，不再输出看着像成功的假 Punycode。\n\n**每一步都能拿走**：字段值悬停即复制，参数行的「键 / 值 / 键=值」分开复制，每张卡片右上角单独复制这一条的 JSON（带 `kind`，下游不用猜这是什么地址），工具栏的「复制 JSON」导整页。\n\n**新增「CSV 编辑」页**：左边 CodeMirror 源码、右边可编辑表格，两块互相定位——点表格某行源码就跳到那条记录，源码里一挪光标表格跟着选中。十万行不卡（分块解析 + 只渲染视口内的行），单元格双击行内改、点右上角那枚铅笔开放大弹窗改（CodeMirror），表头也能改；行 / 列增删、按列升 / 降序、撤销重做都在工具栏上；支持搜索定位与「一个一个替换」；选中哪一格，源码里那颗格子就精确高亮、行号槽同时打一道竖条；Markdown 页签直接把结果渲染成表格。复制 / 下载改成右下角提示，不再靠工具栏末尾那行小字。\n\n**每个编辑器都有选区右键菜单**：在任一页的编辑器里选中一段、右键，就地转义（Base64 / URL / JSON / 换行，另有 HTML / Unicode / Hex / SQL / 正则）、整理（去空白、按行去重、排序、反转、JSON 美化 / 压缩、加行号、拼接成一行、大小写、包引号）、生成 SQL（`IN` / `NOT IN` / `INSERT`）或转成二维码图片；结果直接进剪贴板，**不改动你原本的内容**。剪贴板里的图片也能直接贴成 Base64 / Data URI / `<img>` 标签。JSON 美化走词法重排，18 位 ID 不会被 `Number` 改掉末位；菜单支持上下键、子菜单与 Esc，在菜单里滚动不会把它关掉。「SQL 分析」页维持原本的菜单，行为不变。\n\n写不进图片剪贴板的环境（DBX 宿主就是）里，二维码那一项会自动改叫「保存为 PNG 图片」并真的存文件，不会假装复制；能写位图的浏览器 / 预览里就是「复制为二维码图片」。\n\n**「SQL 转换」吃得下中文列表**：顿号「、」、全角逗号「，」、全角分号「；」、竖线（`|` / `｜`）都当分隔符，引号里的不拆；拆完每个值再清一遍空白——零宽字符、Excel 带来的不间断空格、全角空格、连续空白一并规整，去重才合得掉，值中间的普通空格保留（`New York` 不会变成 `NewYork`）。18~19 位长 ID 全程按字符串走，不丢精度。\n\n修掉二维码页卡片上「复制图片」按了完全没反应的问题：它调了一个不存在的函数，错误落在 async 里没人接，既不复制也不存盘、连提示都没有；现在与右键菜单共用同一条链路，真的复制或存文件。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/io.github.icefoxs.data-convert/0.2.3/io.github.icefoxs.data-convert-0.2.3-universal.dbxp",
+              "sha256": "6294b4284882a3aab5d4fed615bb2685af269026134a8f11b6009120c4ec9bb1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1328885
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-11-23T05:32:59.978Z",
@@ -14055,15 +14155,15 @@
       "localizations": {
         "zh-CN": {
           "name": "数据转换",
-          "description": "在 DBX 工作台里一次转完：JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML 共 13 种格式任意互转、JSONPath / jq 查询与 JSON Schema 校验（含从样例反推 Schema）、URL / Base64 / HTML / JSON / Unicode / Hex / SQL / 正则 8 种转义互转、字节换算（B / KB / MB / GB / TB / PB，1000 与 1024 两套进制，精确值 ⇄ 人类可读，批量求和，以及 hex dump / 字节数组 / 二进制串）、批量文本生成 SQL（IN / NOT IN / INSERT，顿号 / 全角逗号 / 竖线都当分隔符、拆完自动清空白）、每个编辑器里选中一段右键就能就地编码解码 / 整理 / 生成 SQL / 转成二维码图片（结果直接进剪贴板，不改原文）、.xlsx / .csv / .tsv 转 JSON，以及图片 ↔ Base64；「CSV 编辑」页把 CSV 摆成左边源码 + 右边可编辑表格：十万行不卡、两边互相定位，单元格能行内改也能放大弹窗改（CodeMirror），表头可改，行 / 列可增删排序、可撤销，搜索定位与「一个一个替换」，选中哪一格源码里那颗格子就亮起来，Markdown 页签直接渲染成表格；「代码生成」页把一段 JSON 示例或一条 CREATE TABLE 直接变成 TypeScript / Go / Java / Python 模型；「JSON 转图表」页把一段 ECharts option（或一组数字）直接画成图，默认 700 × 400、宽高可改，可导出 PNG / SVG；「时间转换」页把时间戳与日期批量互转（本地时间 / `T` 分隔 / UTC / ISO 8601 / 相对时间任选，结果可折叠、可单个复制）；「数据统计」页把一段分隔符文本直接变成统计结果（计数 / 求和 / 均值 / 最值 / 去重 / 标准差，可再按某一列分组，预览表带原文行号、和光标双向定位，点单元格即复制，也能只显示想看的几列，大表按批懒加载）；「SQL 分析」页把一张表贴进来直接用 SQL 查它（自带纯 JS 离线引擎：`SELECT` / `WHERE` / `GROUP BY` + `HAVING` / `ORDER BY` / `DISTINCT` / `LIMIT`，6 个聚合与 12 个标量函数；中文列名自动补全、点预览表头即插列、选中右键即执行；多条语句逐条跑、各占一个页签、单条失败不影响其它，行号边点一下只跑那一条，`--` / `//` 注释都认（注释不算语句），结果上面写着跑的是哪一句，写过的语句关掉再回来还在，任何情况下都不会自己执行），数据可导入 .csv / .tsv / .txt / .json / .xlsx（JSON 数组直接摊成表，只取一级、嵌套值当一个单元格），语句可导入 .sql；「二维码转换」页把一段文本批量生成二维码（尺寸 / 纠错 / 边距 / 配色可调，中心可放图标，导出 PNG / SVG），也能把图片里的二维码解回文本。「URL 分析」页把一行行 URL 批量拆成协议 / 账号 / 主机 / 端口 / 路径 / 参数 / 片段，点左边行号就能定位右边那张卡片；网页地址、FTP / SFTP、SSH / SCP 与数据库连接串各按自己的规则解（`jdbc` 与驱动 `mysql` 分开、库名与 `;databaseName=…` 属性都能拆、默认端口按驱动认；不带 `jdbc:` 的 `mysql://…` 照此办理，达梦 / 金仓 / 神通 / GBase / 瀚高 / openGauss 等国产库、NebulaGraph 图库、TDengine / IoTDB / InfluxDB 时序库、MQTT over WebSocket 与 etcd 也认），字段、键、值、单条 JSON 都能单独复制；导航栏可以自己排：拖动调整十二个入口的顺序、把常用项置顶（窗口变窄时最后才被收进「更多」）、导航条吸顶，还能整列挪到左侧、用完一键收起，设置连同布局一起记住；`Ctrl/⌘ + K` 搜功能，中文 / 英文 / 近义词 / 全拼 / 首字母都能命中，各页的格式、转换方向与页内 tab（转图片 / INSERT / Schema 校验 / Go …）也搜得到。关掉再打开会回到上次用的那一项（某个功能页，或某一对转换格式）。纯前端、无后端、可离线运行。"
+          "description": "在 DBX 工作台里一次转完：JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML 共 13 种格式任意互转、JSONPath / jq 查询与 JSON Schema 校验（含从样例反推 Schema）、URL / Base64 / HTML / JSON / Unicode / Hex / SQL / 正则 8 种转义互转、字节换算（B / KB / MB / GB / TB / PB，1000 与 1024 两套进制，精确值 ⇄ 人类可读，批量求和，以及 hex dump / 字节数组 / 二进制串）、批量文本生成 SQL（IN / NOT IN / INSERT，顿号 / 全角逗号 / 竖线都当分隔符、拆完自动清空白）、每个编辑器里选中一段右键就能就地编码解码 / 整理 / 生成 SQL / 转成二维码图片（结果直接进剪贴板，不改原文）、.xlsx / .csv / .tsv 转 JSON，以及图片 ↔ Base64；「CSV 编辑」页把 CSV 摆成左边源码 + 右边可编辑表格：十万行不卡、两边互相定位，单元格能行内改也能放大弹窗改（CodeMirror），表头可改，行 / 列可增删排序、可撤销，搜索定位与「一个一个替换」，选中哪一格源码里那颗格子就亮起来，Markdown 页签直接渲染成表格；「代码生成」页把一段 JSON 示例或一条 CREATE TABLE 直接变成 TypeScript / Go / Java / Python 模型；「JSON 转图表」页把一段 ECharts option（或一组数字）直接画成图，默认 700 × 400、宽高可改，可导出 PNG / SVG；「时间转换」页把时间戳与日期批量互转（本地时间 / `T` 分隔 / UTC / ISO 8601 / 相对时间任选，结果可折叠、可单个复制）；「数据统计」页把一段分隔符文本直接变成统计结果（计数 / 求和 / 均值 / 最值 / 去重 / 标准差，可再按某一列分组，预览表带原文行号、和光标双向定位，点单元格即复制，也能只显示想看的几列，大表按批懒加载）；「SQL 分析」页把一张表贴进来直接用 SQL 查它（自带纯 JS 离线引擎：`SELECT` / `WHERE` / `GROUP BY` + `HAVING` / `ORDER BY` / `DISTINCT` / `LIMIT`，6 个聚合与 12 个标量函数；中文列名自动补全、点预览表头即插列、选中右键即执行；多条语句逐条跑、各占一个页签、单条失败不影响其它，行号边点一下只跑那一条，`--` / `//` 注释都认（注释不算语句），结果上面写着跑的是哪一句，写过的语句关掉再回来还在，任何情况下都不会自己执行），数据可导入 .csv / .tsv / .txt / .json / .xlsx（JSON 数组直接摊成表，只取一级、嵌套值当一个单元格），语句可导入 .sql；「二维码转换」页把一段文本批量生成二维码（尺寸 / 纠错 / 边距 / 配色可调，中心可放图标，导出 PNG / SVG），也能把图片里的二维码解回文本。「URL 分析」页把一行行 URL 批量拆成协议 / 账号 / 主机 / 端口 / 路径 / 参数 / 片段，点左边行号就能定位右边那张卡片；网页地址、FTP / SFTP、SSH / SCP 与数据库连接串各按自己的规则解（`jdbc` 与驱动 `mysql` 分开、库名与 `;databaseName=…` 属性都能拆、默认端口按驱动认；不带 `jdbc:` 的 `mysql://…` 照此办理，达梦 / 金仓 / 神通 / GBase / 瀚高 / openGauss 等国产库、NebulaGraph 图库、TDengine / IoTDB / InfluxDB 时序库、MQTT over WebSocket 与 etcd 也认），字段、键、值、单条 JSON 都能单独复制；导航栏可以自己排：拖动调整十六个入口的顺序、把常用项置顶（窗口变窄时最后才被收进「更多」）、导航条吸顶，还能整列挪到左侧、用完一键收起，设置连同布局一起记住；`Ctrl/⌘ + K` 搜功能，中文 / 英文 / 近义词 / 全拼 / 首字母都能命中，各页的格式、转换方向与页内 tab（转图片 / INSERT / Schema 校验 / Go …）也搜得到。关掉再打开会回到上次用的那一项（某个功能页，或某一对转换格式）；「JSON 格式化」页把一段 JSON 贴进来就缩进 / 压缩 / 键排序（可选升序、降序，大整数一位不丢），错了直接指到行列；4 MB 原文能改、8 MB 结果能着色，再大就分片跑（有进度、能取消），结果可折成 `{ … }  // N 项`，对象数组还能摊成一张表（只摊第一层、行虚拟滚动、按字段检索、点格子看全文）。纯前端、无后端、可离线运行。"
         },
         "zh-TW": {
           "name": "資料轉換",
-          "description": "在 DBX 工作台裡一次轉完：JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML 共 13 種格式任意互轉、JSONPath / jq 查詢與 JSON Schema 校驗（含從範例反推 Schema）、URL / Base64 / HTML / JSON / Unicode / Hex / SQL / 正則 8 種轉義互轉、位元組換算（B / KB / MB / GB / TB / PB，1000 與 1024 兩套進位，精確值 ⇄ 人類可讀，批次加總，以及 hex dump / 位元組陣列 / 二進位字串）、批次文字產生 SQL（IN / NOT IN / INSERT，頓號 / 全形逗號 / 豎線都當分隔符、拆完自動清空白）、每個編輯器裡選取一段按右鍵就能就地編碼解碼 / 整理 / 產生 SQL / 轉成 QR 圖片（結果直接進剪貼簿，不改原文）、.xlsx / .csv / .tsv 轉 JSON，以及圖片 ↔ Base64；「CSV 編輯」頁把 CSV 擺成左邊原始碼 + 右邊可編輯表格：十萬行不卡、兩邊互相定位，儲存格能行內改也能放大彈窗改（CodeMirror），表頭可改，列 / 列可增刪排序、可復原，搜尋定位與「一個一個取代」，選中哪一格原始碼裡那顆格子就亮起來，Markdown 頁籤直接渲染成表格；「程式碼產生」頁把一段 JSON 範例或一條 CREATE TABLE 直接變成 TypeScript / Go / Java / Python 模型；「JSON 轉圖表」頁把一段 ECharts option（或一組數字）直接畫成圖，預設 700 × 400、寬高可改，可匯出 PNG / SVG；「時間轉換」頁把時間戳與日期批次互轉（本地時間 / `T` 分隔 / UTC / ISO 8601 / 相對時間任選，結果可摺疊、可單獨複製）；「資料統計」頁把一段分隔符文字直接變成統計結果（計數 / 求和 / 平均 / 最值 / 去重 / 標準差，可再按某一欄分組，預覽表帶原文行號、和游標雙向定位，點儲存格即複製，也能只顯示想看的幾欄，大表分批載入）；「SQL 分析」頁把一張表貼進來直接用 SQL 查它（自帶純 JS 離線引擎：`SELECT` / `WHERE` / `GROUP BY` + `HAVING` / `ORDER BY` / `DISTINCT` / `LIMIT`，6 個聚合與 12 個純量函式；中文欄名自動補全、點預覽表頭即插欄、選取後按右鍵即執行；多條語句逐條執行、各佔一個頁籤、單條失敗不影響其它，行號邊點一下只跑那一條，`--` / `//` 註解都認（註解不算語句），結果上面寫著跑的是哪一句，寫過的語句關掉再回來還在，任何情況下都不會自己執行），資料可匯入 .csv / .tsv / .txt / .json / .xlsx（JSON 陣列直接攤成表，只取一級、巢狀值當一個儲存格），語句可匯入 .sql；「二維碼轉換」頁把一段文字批次產生二維碼（尺寸 / 糾錯 / 邊距 / 配色可調，中心可放圖示，匯出 PNG / SVG），也能把圖片裡的二維碼解回文字。「URL 分析」頁把一行行 URL 批次拆成協定 / 帳號 / 主機 / 連接埠 / 路徑 / 參數 / 片段，點左邊行號就能定位右邊那張卡片；網頁位址、FTP / SFTP、SSH / SCP 與資料庫連線字串各按自己的規則解（`jdbc` 與驅動 `mysql` 分開、庫名與 `;databaseName=…` 屬性都能拆、預設連接埠按驅動認；不帶 `jdbc:` 的 `mysql://…` 照此辦理，達夢 / 金倉 / 神通 / GBase / 瀚高 / openGauss 等國產庫、NebulaGraph 圖庫、TDengine / IoTDB / InfluxDB 時序庫、MQTT over WebSocket 與 etcd 也認），欄位、鍵、值、單筆 JSON 都能單獨複製；導覽列可以自己排：拖曳調整十三個入口的順序、把常用項置頂（視窗變窄時最後才會被收進「更多」）、導覽列吸頂，還能整列挪到左側、用完一鍵收起，設定連同版面一起記住；`Ctrl/⌘ + K` 搜功能，中文 / 英文 / 近義詞 / 全拼 / 首字母都能命中，各頁的格式、轉換方向與頁內 tab（轉圖片 / INSERT / Schema 校驗 / Go …）也搜得到。關掉再開啟會回到上次用的那一項（某個功能頁，或某一對轉換格式）。純前端、無後端、可離線執行。"
+          "description": "在 DBX 工作台裡一次轉完：JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML 共 13 種格式任意互轉、JSONPath / jq 查詢與 JSON Schema 校驗（含從範例反推 Schema）、URL / Base64 / HTML / JSON / Unicode / Hex / SQL / 正則 8 種轉義互轉、位元組換算（B / KB / MB / GB / TB / PB，1000 與 1024 兩套進位，精確值 ⇄ 人類可讀，批次加總，以及 hex dump / 位元組陣列 / 二進位字串）、批次文字產生 SQL（IN / NOT IN / INSERT，頓號 / 全形逗號 / 豎線都當分隔符、拆完自動清空白）、每個編輯器裡選取一段按右鍵就能就地編碼解碼 / 整理 / 產生 SQL / 轉成 QR 圖片（結果直接進剪貼簿，不改原文）、.xlsx / .csv / .tsv 轉 JSON，以及圖片 ↔ Base64；「CSV 編輯」頁把 CSV 擺成左邊原始碼 + 右邊可編輯表格：十萬行不卡、兩邊互相定位，儲存格能行內改也能放大彈窗改（CodeMirror），表頭可改，列 / 列可增刪排序、可復原，搜尋定位與「一個一個取代」，選中哪一格原始碼裡那顆格子就亮起來，Markdown 頁籤直接渲染成表格；「程式碼產生」頁把一段 JSON 範例或一條 CREATE TABLE 直接變成 TypeScript / Go / Java / Python 模型；「JSON 轉圖表」頁把一段 ECharts option（或一組數字）直接畫成圖，預設 700 × 400、寬高可改，可匯出 PNG / SVG；「時間轉換」頁把時間戳與日期批次互轉（本地時間 / `T` 分隔 / UTC / ISO 8601 / 相對時間任選，結果可摺疊、可單獨複製）；「資料統計」頁把一段分隔符文字直接變成統計結果（計數 / 求和 / 平均 / 最值 / 去重 / 標準差，可再按某一欄分組，預覽表帶原文行號、和游標雙向定位，點儲存格即複製，也能只顯示想看的幾欄，大表分批載入）；「SQL 分析」頁把一張表貼進來直接用 SQL 查它（自帶純 JS 離線引擎：`SELECT` / `WHERE` / `GROUP BY` + `HAVING` / `ORDER BY` / `DISTINCT` / `LIMIT`，6 個聚合與 12 個純量函式；中文欄名自動補全、點預覽表頭即插欄、選取後按右鍵即執行；多條語句逐條執行、各佔一個頁籤、單條失敗不影響其它，行號邊點一下只跑那一條，`--` / `//` 註解都認（註解不算語句），結果上面寫著跑的是哪一句，寫過的語句關掉再回來還在，任何情況下都不會自己執行），資料可匯入 .csv / .tsv / .txt / .json / .xlsx（JSON 陣列直接攤成表，只取一級、巢狀值當一個儲存格），語句可匯入 .sql；「二維碼轉換」頁把一段文字批次產生二維碼（尺寸 / 糾錯 / 邊距 / 配色可調，中心可放圖示，匯出 PNG / SVG），也能把圖片裡的二維碼解回文字。「URL 分析」頁把一行行 URL 批次拆成協定 / 帳號 / 主機 / 連接埠 / 路徑 / 參數 / 片段，點左邊行號就能定位右邊那張卡片；網頁位址、FTP / SFTP、SSH / SCP 與資料庫連線字串各按自己的規則解（`jdbc` 與驅動 `mysql` 分開、庫名與 `;databaseName=…` 屬性都能拆、預設連接埠按驅動認；不帶 `jdbc:` 的 `mysql://…` 照此辦理，達夢 / 金倉 / 神通 / GBase / 瀚高 / openGauss 等國產庫、NebulaGraph 圖庫、TDengine / IoTDB / InfluxDB 時序庫、MQTT over WebSocket 與 etcd 也認），欄位、鍵、值、單筆 JSON 都能單獨複製；導覽列可以自己排：拖曳調整十六個入口的順序、把常用項置頂（視窗變窄時最後才會被收進「更多」）、導覽列吸頂，還能整列挪到左側、用完一鍵收起，設定連同版面一起記住；`Ctrl/⌘ + K` 搜功能，中文 / 英文 / 近義詞 / 全拼 / 首字母都能命中，各頁的格式、轉換方向與頁內 tab（轉圖片 / INSERT / Schema 校驗 / Go …）也搜得到。關掉再開啟會回到上次用的那一項（某個功能頁，或某一對轉換格式）；「JSON 格式化」頁把一段 JSON 貼進來就縮排 / 壓縮 / 鍵排序（可選升冪、降冪，大整數一位不丟），錯了直接指到行列；4 MB 原文能改、8 MB 結果能有語法著色，再大就分片跑（有進度、能取消），結果可摺成 `{ … }  // N 項`，物件陣列還能攤成一張表（只攤第一層、列虛擬滾動、按欄位檢索、點儲存格看全文）。純前端、無後端、可離線執行。"
         },
         "en": {
           "name": "Data Converter",
-          "description": "Convert anything in one DBX workbench panel: 13 formats (JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML) in any combination, JSONPath / jq queries with JSON Schema validation, eight escape tools (URL / Base64 / HTML / JSON / Unicode / Hex / SQL / Regex), batch text to SQL (IN / NOT IN / INSERT — ideographic commas, full-width commas and pipes all split, whitespace cleaned up afterwards), select anything in any editor and right-click to encode, clean up, build SQL or copy it as a QR image — results go straight to the clipboard, .xlsx / .csv / .tsv to JSON, Image ⇄ Base64, and a Byte Converter (B/KB/MB/GB/TB/PB on both the 1000 and 1024 scales, exact ⇄ human readable, batch totals, plus hex dump / byte array / binary string). A CSV Editor page puts a CodeMirror source pane next to an editable grid: 100k rows without freezing, two-way cursor sync, in-cell editing plus a CodeMirror popup for long values, editable headers, row/column insert-delete-sort with undo, find & replace one at a time, the matching cell highlighted in the source, and a Markdown preview rendered as a real table; A Code Gen page turns a JSON sample or a CREATE TABLE into TypeScript / Go / Java / Python models, and a Chart page renders an ECharts option (or bare numbers) as a real chart, 700 x 400 by default with custom width and height, exported as PNG or SVG. A Time Converter turns timestamps and dates into each other (local, T-separated, UTC, ISO 8601, relative) one value per line with foldable results. A Data Stats page turns delimited text into count / sum / mean / max / min / distinct / standard deviation, optionally grouped by another column, with source line numbers in the preview and two-way caret syncing, click a cell to copy it, hide the columns you don't need, and big tables lazy-load in batches. A SQL Analysis page queries a pasted table in place through its own plain-JS offline engine (SELECT / WHERE / GROUP BY + HAVING / ORDER BY / DISTINCT / LIMIT, six aggregates and twelve scalar functions); Chinese column names complete as you type, clicking a preview header inserts the column, right-clicking a selection runs it, the gutter triangle re-runs a single statement, `--` and `//` comments are both understood (a comment is not a statement), the result says which statement produced it, and the statement you wrote is still there next time, several statements run one at a time in their own tabs with a failing one never stopping the rest, and nothing ever runs on its own — data comes in as .csv / .tsv / .txt / .xlsx and as .json (an array is flattened into a table, top level only, nested values become one cell) and statements as .sql. A QR code page turns any text into a batch of codes (size, error correction, margin and colours adjustable, an icon in the middle, PNG or SVG export) or decodes pictures back into text. A URL analysis page splits lines of URLs into scheme / credentials / host / port / path / params / fragment, with click-to-locate between the source line numbers and the result cards, and applies per-family rules — web, FTP / SFTP, SSH / SCP and database connection strings (`jdbc` kept apart from its `mysql` driver, database names and `;databaseName=…` properties both read, default ports known per driver; bare `mysql://…` works the same way, and domestic engines such as DM, Kingbase, Oscar, GBase, HighGo and openGauss plus NebulaGraph, the TDengine / IoTDB / InfluxDB time-series family, MQTT over WebSocket and etcd are recognised); every field, key, value or single-record JSON copies on its own. The navigation bar is yours to arrange: drag the thirteen entries into your own order, pin the ones you use most (they are the last to fall into More when the window narrows), and keep the bar sticky; the setup is remembered along with the layout. Reopening lands on whatever you used last — a page, or a specific pair of formats. Pure frontend, no backend, works offline."
+          "description": "Convert anything in one DBX workbench panel: 13 formats (JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML) in any combination, JSONPath / jq queries with JSON Schema validation, eight escape tools (URL / Base64 / HTML / JSON / Unicode / Hex / SQL / Regex), batch text to SQL (IN / NOT IN / INSERT — ideographic commas, full-width commas and pipes all split, whitespace cleaned up afterwards), select anything in any editor and right-click to encode, clean up, build SQL or copy it as a QR image — results go straight to the clipboard, .xlsx / .csv / .tsv to JSON, Image ⇄ Base64, and a Byte Converter (B/KB/MB/GB/TB/PB on both the 1000 and 1024 scales, exact ⇄ human readable, batch totals, plus hex dump / byte array / binary string). A CSV Editor page puts a CodeMirror source pane next to an editable grid: 100k rows without freezing, two-way cursor sync, in-cell editing plus a CodeMirror popup for long values, editable headers, row/column insert-delete-sort with undo, find & replace one at a time, the matching cell highlighted in the source, and a Markdown preview rendered as a real table; A Code Gen page turns a JSON sample or a CREATE TABLE into TypeScript / Go / Java / Python models, and a Chart page renders an ECharts option (or bare numbers) as a real chart, 700 x 400 by default with custom width and height, exported as PNG or SVG. A Time Converter turns timestamps and dates into each other (local, T-separated, UTC, ISO 8601, relative) one value per line with foldable results. A Data Stats page turns delimited text into count / sum / mean / max / min / distinct / standard deviation, optionally grouped by another column, with source line numbers in the preview and two-way caret syncing, click a cell to copy it, hide the columns you don't need, and big tables lazy-load in batches. A SQL Analysis page queries a pasted table in place through its own plain-JS offline engine (SELECT / WHERE / GROUP BY + HAVING / ORDER BY / DISTINCT / LIMIT, six aggregates and twelve scalar functions); Chinese column names complete as you type, clicking a preview header inserts the column, right-clicking a selection runs it, the gutter triangle re-runs a single statement, `--` and `//` comments are both understood (a comment is not a statement), the result says which statement produced it, and the statement you wrote is still there next time, several statements run one at a time in their own tabs with a failing one never stopping the rest, and nothing ever runs on its own — data comes in as .csv / .tsv / .txt / .xlsx and as .json (an array is flattened into a table, top level only, nested values become one cell) and statements as .sql. A QR code page turns any text into a batch of codes (size, error correction, margin and colours adjustable, an icon in the middle, PNG or SVG export) or decodes pictures back into text. A URL analysis page splits lines of URLs into scheme / credentials / host / port / path / params / fragment, with click-to-locate between the source line numbers and the result cards, and applies per-family rules — web, FTP / SFTP, SSH / SCP and database connection strings (`jdbc` kept apart from its `mysql` driver, database names and `;databaseName=…` properties both read, default ports known per driver; bare `mysql://…` works the same way, and domestic engines such as DM, Kingbase, Oscar, GBase, HighGo and openGauss plus NebulaGraph, the TDengine / IoTDB / InfluxDB time-series family, MQTT over WebSocket and etcd are recognised); every field, key, value or single-record JSON copies on its own. The navigation bar is yours to arrange: drag the sixteen entries into your own order, pin the ones you use most (they are the last to fall into More when the window narrows), and keep the bar sticky; the setup is remembered along with the layout. Reopening lands on whatever you used last — a page, or a specific pair of formats. A JSON Formatter page indents / minifies / sorts keys (ascending or descending, big integers keep every digit) and points errors at the exact line and column; 4 MB of source stays editable and an 8 MB result stays highlighted, anything larger runs in slices with progress and a cancel button, results fold into `{ … }  // N items`, and an array of objects becomes a table (first-level keys only, virtual scrolling, per-field search, click a cell for the full value). Pure frontend, no backend, works offline."
         }
       }
     },
@@ -17407,7 +17507,7 @@
       "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser with upload, preview, and connection-form enhancements.",
       "publisher": "xinmengzou",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.2.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -17423,8 +17523,57 @@
       "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.2.1",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.3.1",
       "versions": [
+        {
+          "version": "0.3.1",
+          "releasedAt": "2026-11-29T17:03:39.262Z",
+          "releaseNotes": "Hotfix for 0.3.0: the sidecar reported a stale plugin version and failed the host identity check at startup, making 0.3.0 unusable. The sidecar now reports the correct version; no other changes.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-arm64.dbxp",
+              "sha256": "46cef6692088477f9af7b8cce7965c5596a237cedc05d1bade7035b74a007a5d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6475611
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-x64.dbxp",
+              "sha256": "2b91e91611e3335b0184ceab29c12ea2e118bd8372ba3134b671a70a1d465979",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6829438
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-arm64.dbxp",
+              "sha256": "0ef2df729a6333a23ab1264cde741127429ed93d6b41a7e1116679d25e5e214e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6385820
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-x64.dbxp",
+              "sha256": "5c97879a3646321b9542bc584f78748e60667ce62ca4e2082903ad8827d9a835",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6836393
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-arm64.dbxp",
+              "sha256": "56ab89850bd948ed0374790c51a19ca98ab815cf2c91f24e98ac2ad4ca2a1844",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6352398
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-x64.dbxp",
+              "sha256": "734b92fcbc896b0a6e00c021a9d108f550d3549fd14354e4827f317b9a6953db",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6841453
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "releasedAt": "2026-11-27T04:09:33.248Z",
@@ -18992,6 +19141,129 @@
         "zh-CN": {
           "name": "Windows 原生远程桌面 (mstsc)",
           "description": "在 DBX 连接树中管理 Windows 远程桌面，双击条目发起连接。"
+        }
+      }
+    },
+    {
+      "id": "miko.md.notes",
+      "name": "MIKO.MD 笔记",
+      "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
+      "publisher": "miko",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/icon.svg",
+      "tags": [
+        "notes",
+        "markdown",
+        "filesystem",
+        "local-first",
+        "knowledge-base"
+      ],
+      "permissions": [
+        "host.filesystem",
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.4",
+      "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.4",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "releasedAt": "2026-11-29T17:33:22.096Z",
+          "releaseNotes": "新建「MIKO.MD 笔记」连接即可打开笔记工作台：真实 .md 文件与真实子目录，目录树拖拽整理，编辑器 + 实时预览，截图直接粘贴进 _assets，可导入 .md 与整个文件夹，整库 zip 备份/恢复，并以 mdnotes:// 作为虚拟文件系统浏览。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-darwin-arm64.dbxp",
+              "sha256": "9110a24f0f87fb7a4377efaa4ffdcb48d2a085e6082f7ad3977543237e5a6e4e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2049860
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-darwin-x64.dbxp",
+              "sha256": "3b8fbfff67a03217d1be07ec2cf9c111c805ca8567b5fbcceaebd9e96bb343fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2145285
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-linux-arm64.dbxp",
+              "sha256": "09396f3e25d8c2b491426766494174fcffef8e424e6a83132f29c685b3745cef",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2058001
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-linux-x64.dbxp",
+              "sha256": "b0f5e95bfb3f54153c6b9dbdc0eb83dbad422da1c5c5e4ac44dac1212711c3bf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2189014
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-windows-x64.dbxp",
+              "sha256": "6c216dadda468d9a3c93f5aa79eb3e683bb014cc134b7789158b9dde54df497d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2238313
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "MIKO.MD 笔记",
+          "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。"
+        },
+        "en": {
+          "name": "MIKO.MD Notes",
+          "description": "Use a local folder as a notebook inside DBX: notes are real .md files, folders are real subdirectories, and the same vault is browsable as the mdnotes:// virtual filesystem. Supports pasting or dropping images, importing existing .md files and whole folders, plus full-vault zip backup and restore."
+        }
+      }
+    },
+    {
+      "id": "miko.todo.tasks",
+      "name": "MIKO.TODO 待办",
+      "description": "分组待办工作台：优先级、起止时间、子任务与里程碑、完成度进度条，列表与日历双视图，任务可设为不重复/每天/每周/每月/每年/自定义重复。",
+      "publisher": "miko",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/miko.todo.tasks/0.1.1/icon.svg",
+      "tags": [
+        "todo",
+        "tasks",
+        "calendar",
+        "productivity",
+        "offline"
+      ],
+      "permissions": [
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/mikodream/miko-todo-dbx",
+      "homepage": "https://github.com/mikodream/miko-todo-dbx#readme",
+      "license": "MIT",
+      "latestVersion": "0.1.1",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-11-29T17:24:09.679Z",
+          "releaseNotes": "首次上架：分组管理、优先级与起止时间、子任务（用时/优先级/进度）与里程碑、完成度进度条、列表/日历双视图、六种重复规则。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/miko.todo.tasks/0.1.1/miko.todo.tasks-0.1.1-universal.dbxp",
+              "sha256": "88c4a94f7d2e53da6777eb8fb74c26fba131548853060516e16dee2e24f4500c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 41936
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "en": {
+          "name": "MIKO.TODO Tasks",
+          "description": "Grouped todos with priority, start and due dates, subtasks and milestones, progress bars, and list or calendar views; tasks can repeat daily, weekly, monthly, yearly or on a custom schedule."
         }
       }
     },
