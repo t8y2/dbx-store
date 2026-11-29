@@ -310,6 +310,11 @@
       "repository": "naivemap/dbx-postgis-raster-viewer",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "xinmengzou/dbx-plugin-s3plus",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
