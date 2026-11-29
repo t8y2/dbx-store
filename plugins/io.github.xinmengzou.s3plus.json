@@ -20,7 +20,7 @@
   "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.2.1",
   "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
   "license": "Apache-2.0",
-  "latestVersion": "0.2.1",
+  "latestVersion": "0.3.1",
   "versions": [
     {
       "version": "0.2.1",
@@ -68,6 +68,55 @@
           "sha256": "7dc28c4b52341c90e9c457a6b79c4f474923c0a8e9109db24b92949fb042cfdb",
           "signingKeyId": "dbx-store-release-2026",
           "size": 6789499
+        }
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "releasedAt": "2026-11-29T17:03:39.262Z",
+      "releaseNotes": "Hotfix for 0.3.0: the sidecar reported a stale plugin version and failed the host identity check at startup, making 0.3.0 unusable. The sidecar now reports the correct version; no other changes.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-arm64.dbxp",
+          "sha256": "46cef6692088477f9af7b8cce7965c5596a237cedc05d1bade7035b74a007a5d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6475611
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-x64.dbxp",
+          "sha256": "2b91e91611e3335b0184ceab29c12ea2e118bd8372ba3134b671a70a1d465979",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6829438
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-arm64.dbxp",
+          "sha256": "0ef2df729a6333a23ab1264cde741127429ed93d6b41a7e1116679d25e5e214e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6385820
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-x64.dbxp",
+          "sha256": "5c97879a3646321b9542bc584f78748e60667ce62ca4e2082903ad8827d9a835",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6836393
+        },
+        {
+          "target": "windows-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-arm64.dbxp",
+          "sha256": "56ab89850bd948ed0374790c51a19ca98ab815cf2c91f24e98ac2ad4ca2a1844",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6352398
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-x64.dbxp",
+          "sha256": "734b92fcbc896b0a6e00c021a9d108f550d3549fd14354e4827f317b9a6953db",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6841453
         }
       ]
     }
