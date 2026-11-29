@@ -19145,6 +19145,51 @@
       }
     },
     {
+      "id": "miko.todo.tasks",
+      "name": "MIKO.TODO 待办",
+      "description": "分组待办工作台：优先级、起止时间、子任务与里程碑、完成度进度条，列表与日历双视图，任务可设为不重复/每天/每周/每月/每年/自定义重复。",
+      "publisher": "miko",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/miko.todo.tasks/0.1.1/icon.svg",
+      "tags": [
+        "todo",
+        "tasks",
+        "calendar",
+        "productivity",
+        "offline"
+      ],
+      "permissions": [
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/mikodream/miko-todo-dbx",
+      "homepage": "https://github.com/mikodream/miko-todo-dbx#readme",
+      "license": "MIT",
+      "latestVersion": "0.1.1",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-11-29T17:24:09.679Z",
+          "releaseNotes": "首次上架：分组管理、优先级与起止时间、子任务（用时/优先级/进度）与里程碑、完成度进度条、列表/日历双视图、六种重复规则。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/miko.todo.tasks/0.1.1/miko.todo.tasks-0.1.1-universal.dbxp",
+              "sha256": "88c4a94f7d2e53da6777eb8fb74c26fba131548853060516e16dee2e24f4500c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 41936
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "en": {
+          "name": "MIKO.TODO Tasks",
+          "description": "Grouped todos with priority, start and due dates, subtasks and milestones, progress bars, and list or calendar views; tasks can repeat daily, weekly, monthly, yearly or on a custom schedule."
+        }
+      }
+    },
+    {
       "id": "monstercat.waitwork",
       "name": "Wait Work",
       "description": "Work a while, rest a while. Read local TXT, EPUB and MOBI books or online books from custom sources, with chapter caching and autosave. Customize and save the SQL cover, result table and labels; reading folds away automatically when switching pages.",
