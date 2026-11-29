@@ -5498,6 +5498,82 @@
       }
     },
     {
+      "id": "com.zsky1.apifox",
+      "name": "apifox-polaris-api",
+      "description": "apifox (com.zsky1.apifox) — a community fork of an upstream polaris-api derivative with read-only pull of Apifox API tree and environments (never writes back to Apifox). It is not an update to the upstream plugin; version numbers are a separate line. It keeps upstream's native reqwest sidecar but drops the multi-tab workbench in favour of a file-first .http editor: the .http / .rest file on disk is the only source of truth (a wpa-workspace.json next to it decides which files are mounted), so the same file opened in IDEA, VS Code or DBX holds the same requests. In-place source editing with syntax highlighting, JSON folding, a request outline and autosave (atomic write, per-request paragraph replacement — the rest of the file is never rewritten, and a concurrent external edit aborts the save instead of clobbering it). One-click ▶ per request; per-interface call history in _history/ and full request/response snapshots in _results/ (10 per interface, older ones rotated); multipart/form-data bodies with byte-exact file parts; streamed text/event-stream (SSE) responses and WebSocket sessions in the same tab as HTTP.",
+      "publisher": "zsky1",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/icon.svg",
+      "tags": [
+        "http",
+        "api",
+        "rest",
+        "http-file",
+        "ide",
+        "debugging",
+        "network",
+        "websocket"
+      ],
+      "permissions": [
+        "host.events",
+        "host.storage"
+      ],
+      "source": "https://github.com/zsky1/apifox-polaris-api/tree/v1.1.0",
+      "homepage": "https://github.com/zsky1/apifox-polaris-api",
+      "license": "Apache-2.0",
+      "latestVersion": "1.1.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "releasedAt": "2026-11-29T17:43:40.947Z",
+          "releaseNotes": "1.1.0 — 首次上架（本插件 ID 此前从未发布过任何版本）。apifox（com.zsky1.apifox）是社区 fork，与 Apifox 官方及上游作者无关：基于 nianshengmei/warren-polaris-api v1.0.0（其上游为 misxzaiz/polaris-api v0.2.0，均为 Apache-2.0，署名见包内 NOTICE），使用独立的 ID、可执行文件、存储键、事件名与默认目录。在保留原项目全部 .http 编辑 / 历史 / SSE / WebSocket 能力的基础上，新增「从 Apifox 只读拉取」：接口树按目录写成 Apifox-*.http 并挂进侧栏，环境合并写入 http-client.env.json；不回写 Apifox。\n\n注意：Apifox Access Token 以明文保存在插件本地存储（host.storage），仅随 apifox/* 调用发往所配置的 API Base URL；拉取到的环境变量会明文写入工作区的 http-client.env.json。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/com.zsky1.apifox-1.1.0-darwin-arm64.dbxp",
+              "sha256": "a6bf484585d5f1c62c96bce0e1f2ed44fe1dfcc602c6b49c37c827734b65965a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1829682
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/com.zsky1.apifox-1.1.0-darwin-x64.dbxp",
+              "sha256": "2e4899ace875bc8f8c1562a57cfb96e7c7f4a01057b0aca99ef537305b95cf13",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1937364
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/com.zsky1.apifox-1.1.0-linux-arm64.dbxp",
+              "sha256": "848d903eacea154e6aad87da626350026f7476fb0f0448488a25f5a0e8091471",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1927112
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/com.zsky1.apifox-1.1.0-linux-x64.dbxp",
+              "sha256": "a01e56a04167c1382012d51c89b7b9f870b206e7fd9a606e41e5ade3b5a82953",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2021449
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/com.zsky1.apifox-1.1.0-windows-x64.dbxp",
+              "sha256": "cbcc3129bb1f4513608a5807eccf946d5edf0699ef949a34f055398833140664",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2027029
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "apifox-polaris-api",
+          "description": "apifox（com.zsky1.apifox）——在上游 fork 之上支持从 Apifox 只读拉取接口树与环境的 API 请求客户端（不回写 Apifox）；不是上游插件的新版本，版本号独立演进。保留上游的 Rust reqwest sidecar，但把多 tab 工作台换成「文件即真源」的 .http 编辑器：磁盘上的 .http / .rest 文件是唯一真源（同目录的 wpa-workspace.json 只决定挂载哪些文件），同一份文件在 IDEA、VS Code、DBX 里看到的是同一批请求。原位源码编辑：语法高亮、JSON 折叠、请求目录、自动保存（原子写、按请求段落替换，不整文件重写；外部改过就放弃本次保存而不是覆盖）。每个请求左侧 ▶ 一点即发；按接口记录调用历史（_history/，每接口最近 10 条）与完整请求/响应快照（_results/，每接口最近 10 份，更早的轮转）；multipart/form-data 支持原样字节的文件分片；SSE 流式响应与 WebSocket 会话和 HTTP 共用同一个 tab。"
+        }
+      }
+    },
+    {
       "id": "dev.doudb.suite",
       "name": "DouDB",
       "description": "Dou Dizhu card game with 3- and 4-player modes, computer opponents, LAN rooms, and switchable classic/database themes.",
