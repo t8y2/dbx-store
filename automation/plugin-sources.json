@@ -320,6 +320,11 @@
       "repository": "mikodream/miko-todo-dbx",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-md-dbx",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
