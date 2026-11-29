@@ -330,6 +330,11 @@
       "repository": "zsky1/apifox-polaris-api",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "Ryn-Mic/dbx-json-grid",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
