@@ -147,11 +147,6 @@
       "autoUpdate": true
     },
     {
-      "repository": "mikodream/miko-todo-dbx",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
       "repository": "mikodream/ratel-dbx",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
@@ -308,6 +303,21 @@
     },
     {
       "repository": "nianshengmei/warren-polaris-api",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "naivemap/dbx-postgis-raster-viewer",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "xinmengzou/dbx-plugin-s3plus",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-todo-dbx",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     }
