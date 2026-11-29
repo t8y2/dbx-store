@@ -2,44 +2,44 @@
   "schemaVersion": 1,
   "id": "io.github.xinmengzou.s3plus",
   "publisher": "xinmengzou",
-  "version": "0.3.0",
-  "releaseNotes": "Download size limits are now graded by host capability: hosts with streaming download support are raised to 8 GiB. Adds regression tests and updated UI messaging for the per-host limit.",
+  "version": "0.3.1",
+  "releaseNotes": "Hotfix for 0.3.0: the sidecar reported a stale plugin version and failed the host identity check at startup, making 0.3.0 unusable. The sidecar now reports the correct version; no other changes.",
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-darwin-arm64.dbxp",
-      "sha256": "a7c266174cbd0c151f3f8f3b9ab68b44ff53d04f22fe0e6e20f402218d53082d",
-      "size": 6474092
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-arm64.dbxp",
+      "sha256": "a8b14860d9c240192cbe5154a23a7e7e9106e6cc4484bbf25318f51cdae4ff66",
+      "size": 6474091
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-darwin-x64.dbxp",
-      "sha256": "ce09998aad7b83ed4c88939d5fbb88f38af28988472c8ad4fb37dd40788856c3",
-      "size": 6827926
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-darwin-x64.dbxp",
+      "sha256": "527302b2228718760fc161b2ce74782ca7e9e30092015a110554c1af57b6a3d4",
+      "size": 6827925
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-linux-arm64.dbxp",
-      "sha256": "5445b635be82a80391383781736e9172afe49785d684328847130a7069d75a0c",
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-arm64.dbxp",
+      "sha256": "4af9eaa1669eb586ef9487958f5283036a9825eca68c8749eb6076369c9d2263",
       "size": 6384302
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-linux-x64.dbxp",
-      "sha256": "390a6dba2147373e625206f4eadad72fe1a11d3e3725d5a2f462df18275eeebe",
-      "size": 6834879
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-linux-x64.dbxp",
+      "sha256": "11d83e2a4ec6edc80d93d76ee3954b73050dee6f03fbfdc654bbafa99aadc5de",
+      "size": 6834877
     },
     {
       "target": "windows-arm64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-windows-arm64.dbxp",
-      "sha256": "8b2a4a9b1e32b8b1b4a6f28b3f868772929860eda21753d6c05697640d90fe05",
-      "size": 6350873
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-arm64.dbxp",
+      "sha256": "809bfe52f89867ec4570fbd500f6df21c686a37c706e45d40ad511b982649a84",
+      "size": 6350872
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.0/io.github.xinmengzou.s3plus-0.3.0-windows-x64.dbxp",
-      "sha256": "7a8cf6469037d01f36a1a391e4f48cde3fd112e3e8d7f60df46c1bfdb64d7fc7",
-      "size": 6839936
+      "url": "https://github.com/xinmengzou/dbx-plugin-s3plus/releases/download/v0.3.1/io.github.xinmengzou.s3plus-0.3.1-windows-x64.dbxp",
+      "sha256": "5997384e30a0cad3ac7654ef8c502f028f941391d95f0eb4e69abb74ffbe77c2",
+      "size": 6839931
     }
   ]
 }
