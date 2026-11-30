@@ -67,7 +67,7 @@
       "autoUpdate": true
     },
     {
-      "repository": "CN-hao/dbx-toolbox",
+      "repository": "CN-hao/dbx-plugin-toolbox",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
