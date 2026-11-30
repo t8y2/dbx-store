@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "com.warren.polaris.api",
+  "publisher": "warren",
+  "version": "1.1.0",
+  "name": "HTTP File Client (.http)",
+  "description": "Community fork of polaris-api (com.polaris.api), maintained independently since v0.3.0 — this is not an update to the upstream plugin, and its version numbers are a separate line (upstream is at 0.2.0). It keeps upstream's native reqwest sidecar but drops the multi-tab workbench in favour of a file-first .http editor: the .http / .rest file on disk is the only source of truth (a wpa-workspace.json next to it decides which files are mounted), so the same file opened in IDEA, VS Code or DBX holds the same requests. In-place source editing with syntax highlighting, JSON folding, a request outline and autosave (atomic write, per-request paragraph replacement — the rest of the file is never rewritten, and a concurrent external edit aborts the save instead of clobbering it). One-click ▶ per request; per-interface call history in _history/ and full request/response snapshots in _results/ (10 per interface, older ones rotated); multipart/form-data bodies with byte-exact file parts; streamed text/event-stream (SSE) responses and WebSocket sessions in the same tab as HTTP. A .http.mock file sitting next to the .http file can be served as a local mock HTTP API (CORS, path parameters, per-route status/delay, access log, per-route and per-collection switches).",
+  "icon": "https://raw.githubusercontent.com/nianshengmei/warren-polaris-api/v1.1.0/assets/plugin.svg",
+  "tags": [
+    "http",
+    "api",
+    "rest",
+    "http-file",
+    "ide",
+    "debugging",
+    "network",
+    "websocket"
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage"
+  ],
+  "source": "https://github.com/nianshengmei/warren-polaris-api",
+  "homepage": "https://github.com/nianshengmei/warren-polaris-api",
+  "license": "Apache-2.0",
+  "releaseNotes": "1.1.0 — .http.mock: a mock HTTP service inside the plugin.\n\nA .http.mock file uses the same syntax as .http, except that the block after the blank line is what gets returned instead of what gets sent. The top bar \"◎ MOCK\" starts a local server (127.0.0.1:8787, falling through to 8797 when the port is taken) that front-end code, colleagues and phones on the same LAN can hit: CORS preflight, path parameters, per-route status and delay, an access log, and three levels of switches (global stop-listening / per collection / per route via # @disabled). The gutter dot in the overlay toggles a single route and writes it back into the file.\n\nA management tab lists collections and routes, flags path conflicts instead of guessing, and shows who called what and when (time, IP, path, interface id — not request bodies). One click turns a mock collection into a .http file, appending without overwriting anything already in it.\n\nNo new dependencies: the server is a hand-written std::net listener, so the sidecar stays a single reqwest-only binary and cargo build --locked still passes on all three platforms.\n\nStill a derivative of misxzaiz/polaris-api v0.2.0 (Apache-2.0); LICENSE and NOTICE ship in the package root. Version numbers are this fork's own line and are not comparable with upstream 0.2.0.",
+  "localizations": {
+    "zh-CN": {
+      "name": "HTTP 文件客户端（.http）",
+      "description": "polaris-api（com.polaris.api）的社区 fork，自 v0.3.0 起独立维护——不是上游插件的新版本，版本号也是另一条线（上游停在 0.2.0）。保留上游的 Rust reqwest sidecar，但把多 tab 工作台换成「文件即真源」的 .http 编辑器：磁盘上的 .http / .rest 文件是唯一真源（同目录的 wpa-workspace.json 只决定挂载哪些文件），同一份文件在 IDEA、VS Code、DBX 里看到的是同一批请求。原位源码编辑：语法高亮、JSON 折叠、请求目录、自动保存（原子写、按请求段落替换，不整文件重写；外部改过就放弃本次保存而不是覆盖）。每个请求左侧 ▶ 一点即发；按接口记录调用历史（_history/，每接口最近 10 条）与完整请求/响应快照（_results/，每接口最近 10 份，更早的轮转）；multipart/form-data 支持原样字节的文件分片；SSE 流式响应与 WebSocket 会话和 HTTP 共用同一个 tab。 同目录的 .http.mock 文件可直接起一个本地 mock 接口服务（CORS、路径参数、按路由设状态码与延迟、访问日志、路由级与 collection 级开关）。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nianshengmei/warren-polaris-api/releases/download/v1.1.0/com.warren.polaris.api-1.1.0-darwin-arm64.dbxp",
+      "sha256": "6e3288b935b92b8256ee22318fd565d75daf222b609b5eb751f0db0c77742b7d",
+      "size": 1813366
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nianshengmei/warren-polaris-api/releases/download/v1.1.0/com.warren.polaris.api-1.1.0-darwin-x64.dbxp",
+      "sha256": "de575806afa259f63d5bab9f78f9a8decd9ad0dac541001f3c5a513dabab0618",
+      "size": 1920141
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nianshengmei/warren-polaris-api/releases/download/v1.1.0/com.warren.polaris.api-1.1.0-linux-arm64.dbxp",
+      "sha256": "77ac1ac3ae3068a8fe2d22d66b183601e28afb8ff421e8dcc1ee0fd13ca0e73c",
+      "size": 1912820
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nianshengmei/warren-polaris-api/releases/download/v1.1.0/com.warren.polaris.api-1.1.0-linux-x64.dbxp",
+      "sha256": "52a9e88b59f3e54552a8cfeb0ef1697a05b316ec6aad825164b525235ab726a6",
+      "size": 2000175
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nianshengmei/warren-polaris-api/releases/download/v1.1.0/com.warren.polaris.api-1.1.0-windows-x64.dbxp",
+      "sha256": "f5d1da948f8bbcc478aefb27140e9ecd1e214e10bb769bbe9dfa16a4e8666b35",
+      "size": 2001226
+    }
+  ]
+}
