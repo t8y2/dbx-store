@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.yuzhi.modbus",
+  "publisher": "yuzhi",
+  "version": "0.3.0",
+  "name": "Modbus TCP",
+  "description": "Read and write Modbus TCP registers on PLCs, gateways and remote IO couplers, connecting to the host and port you enter (502 by default). Devices and address ranges are configured inside the workbench, with polling and inline writes that only send on Enter.",
+  "icon": "https://raw.githubusercontent.com/bobocha214/dbx-plugin-modbus/v0.3.0/assets/plugin.svg",
+  "tags": [
+    "modbus",
+    "modbus-tcp",
+    "plc",
+    "industrial",
+    "iot",
+    "scada"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.storage"
+  ],
+  "source": "https://github.com/bobocha214/dbx-plugin-modbus",
+  "homepage": "https://github.com/bobocha214/dbx-plugin-modbus",
+  "license": "MIT",
+  "releaseNotes": "v0.3.0 更新：修复运行一段时间后持续报错的问题——轮询不再清除重连定时器，掉线设备按 1→30 秒退避重连，不再每个周期重新拨号，避免重连风暴耗尽 PLC/网关连接数；设备探测复用同一条连接；MBAP 失步（事务 id 不匹配、协议 id 错误、响应截断）改为丢弃旧连接后重试一次，Modbus 异常响应仍不重试。新增 host.ai 权限，工作台 AI 推荐与 DBX Agent 可用；modbus_read 增加 connectionId 声明并接通宿主绑定到当前聚焦设备的会话。五个工具开放到外部 DBX MCP server：读取与列出设备为只读（access: read），写入、创建设备、配置设备为可写（access: write），所有写工具额外要求显式 confirm: true；写入仅支持线圈与保持寄存器。设备定义在工作台与 sidecar 间双向同步，MCP 创建的设备在下次打开工作台时可见；设备页新增刷新按钮，停留在设备页时每 5 秒自动同步，AI 在页面打开期间创建的设备会直接出现，保存改为合并推送不会抹掉它，删除设备会一并删除镜像定义。地址按 PLC 文档编号显示：保持寄存器从 40001、输入寄存器从 30001、离散输入从 10001、线圈从 00001 起，输入框仍填 0 起的协议地址，AI 结果附带 plcAddress。最低宿主版本提升到 DBX ≥ 0.6.31。\n\nv0.3.0 delivers a fix for the errors that appeared after a device had been running for a while: the polling loop no longer clears the reconnect timer, so a dropped device retries on a 1→30 s backoff instead of redialling every tick — no more reconnect storms exhausting the PLC's connection slots. The dial probe reuses one socket, and out-of-sync MBAP frames (mismatched transaction id, wrong protocol id, truncated response) are retried once on a fresh connection; Modbus exception responses are still never retried. It also adds host.ai and wires modbus_read to the host-bound, currently focused workbench device, so the DBX Agent reads the right device. Five tools are exposed on the external DBX MCP server: modbus_read and modbus_list_devices are read-only (access: read), while modbus_write, modbus_create_device and modbus_configure_device are writable (access: write). Every mutating tool also requires an explicit confirm: true, and writes are limited to coils and holding registers. Device definitions mirror between the workbench and the sidecar, so MCP-created devices show up on the next workbench load; the device page also offers a refresh button and re-reads the mirror every five seconds, so a device the AI creates while the page is open appears on its own. Workbench saves merge into the mirror instead of replacing it, and deleting a device removes its mirrored definition. Addresses now read the way PLC documentation numbers them: holding registers from 40001, input registers from 30001, discrete inputs from 10001 and coils from 00001, while the start field still takes the zero-based protocol address and AI read results carry a plcAddress. The minimum host version is now DBX ≥ 0.6.31.",
+  "localizations": {
+    "zh-CN": {
+      "name": "Modbus TCP",
+      "description": "读写 PLC、网关与远程 IO 上的 Modbus TCP 寄存器，主动连接你填写的 host:port（默认 502）；设备与地址范围都在工作台里配置，支持周期轮询与双击内联写入（只有回车才会发送）。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/bobocha214/dbx-plugin-modbus/releases/download/v0.3.0/io.github.yuzhi.modbus-0.3.0-darwin-arm64.dbxp",
+      "sha256": "3d9192b8008695989f34bef5973a318185cbb64ba7af81d1cd68842cb5f76086",
+      "size": 444594
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/bobocha214/dbx-plugin-modbus/releases/download/v0.3.0/io.github.yuzhi.modbus-0.3.0-darwin-x64.dbxp",
+      "sha256": "62e23694b15067a0f5e893576856cfa71d7f6d7ffc32ed183fed801c5354c367",
+      "size": 471036
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/bobocha214/dbx-plugin-modbus/releases/download/v0.3.0/io.github.yuzhi.modbus-0.3.0-linux-arm64.dbxp",
+      "sha256": "dadbb24821ddc606af63bd8dfe4e5fac184fa54e32a08f53d97da7d4174d534d",
+      "size": 468240
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/bobocha214/dbx-plugin-modbus/releases/download/v0.3.0/io.github.yuzhi.modbus-0.3.0-linux-x64.dbxp",
+      "sha256": "f635ab0d5a1959261d1667252f86b921bee83c46e2598afcdc75b1c8ae1ba310",
+      "size": 492849
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/bobocha214/dbx-plugin-modbus/releases/download/v0.3.0/io.github.yuzhi.modbus-0.3.0-windows-x64.dbxp",
+      "sha256": "8d62b52b94e68bde335e62e2824361e2b24a23b2e4defc3d0aaff340d5823714",
+      "size": 403381
+    }
+  ]
+}
