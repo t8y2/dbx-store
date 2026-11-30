@@ -67,6 +67,11 @@
       "autoUpdate": true
     },
     {
+      "repository": "CN-hao/dbx-toolbox",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "eryajf/dbx-plugin-k8s",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true

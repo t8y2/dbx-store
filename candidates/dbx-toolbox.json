@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "dbx-toolbox",
+  "publisher": "cn-hao",
+  "version": "0.9.10",
+  "name": "DBX Toolbox",
+  "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
+  "icon": "https://raw.githubusercontent.com/CN-hao/dbx-toolbox/b201eb482663ba5cc400cc614bad67048a48b16c/assets/plugin.svg",
+  "tags": [
+    "mysql",
+    "schema",
+    "database"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage"
+  ],
+  "source": "https://github.com/CN-hao/dbx-toolbox/tree/v0.9.10",
+  "homepage": "https://github.com/CN-hao/dbx-toolbox",
+  "license": "MIT",
+  "releaseNotes": "Initial DBX Store submission. DBX Toolbox compares MySQL schemas, saves per-connection workspace mappings, and suggests databases from SQL filenames.",
+  "localizations": {
+    "zh-CN": {
+      "name": "DBX 插件工具箱",
+      "description": "数据库工具应用集合，提供本地 SQL 与数据库结构对比、变更脚本生成。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/CN-hao/dbx-toolbox/releases/download/v0.9.10/dbx-toolbox-0.9.10-darwin-arm64.dbxp",
+      "sha256": "545bfc7c77f50c84a01641166954815eea6fb706a56d6a71f07f9800f34dc7c6",
+      "size": 6616829
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/CN-hao/dbx-toolbox/releases/download/v0.9.10/dbx-toolbox-0.9.10-darwin-x64.dbxp",
+      "sha256": "bf62d428aae9d9966e1452d6c543e627870d0a12599dae559dedd80b82cc1c5a",
+      "size": 7060346
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/CN-hao/dbx-toolbox/releases/download/v0.9.10/dbx-toolbox-0.9.10-linux-arm64.dbxp",
+      "sha256": "e07fda44da14175f0525542134264ba6d620c2a27dbea24246e931a16b34874e",
+      "size": 6394785
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/CN-hao/dbx-toolbox/releases/download/v0.9.10/dbx-toolbox-0.9.10-linux-x64.dbxp",
+      "sha256": "d4b67a6a49f449afeccdc34e8be4242a19eb43a89c07b0d794c36cece31a052f",
+      "size": 6970069
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/CN-hao/dbx-toolbox/releases/download/v0.9.10/dbx-toolbox-0.9.10-windows-x64.dbxp",
+      "sha256": "a2083bd8b9f9107bd07455eee19d4b58c6213938d690cd10ddd855e6d0c75f9e",
+      "size": 7124156
+    }
+  ]
+}
