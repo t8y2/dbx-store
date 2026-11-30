@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "alvinades98.pg-backup-restore",
+  "publisher": "alvinades98",
+  "version": "0.4.3",
+  "name": "PG Backup & Restore",
+  "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
+  "icon": "https://raw.githubusercontent.com/alvinades98/dbx-pg-restore/v0.4.4/assets/plugin.png",
+  "tags": [
+    "postgresql",
+    "backup",
+    "restore",
+    "pg_dump",
+    "pg_restore"
+  ],
+  "permissions": [
+    "host.binary",
+    "host.storage"
+  ],
+  "source": "https://github.com/alvinades98/dbx-pg-restore",
+  "homepage": "https://github.com/alvinades98/dbx-pg-restore",
+  "license": "Apache-2.0",
+  "releaseNotes": "SSL mode (PGSSLMODE) for cloud servers; the database list now falls back to postgres / template1; optional single-transaction restore that stops on the first error; ANALYZE after restore; a clear message when the dump file is compressed (.gz, .zst, .zip, …). Windows: pg_dump / pg_restore are found in C:\\Program Files\\PostgreSQL\\<version>\\bin when they are not on PATH (newest installed version) and no console window flashes; errors are also now shown in the Output panel. Declares host.binary, since the native backend runs the user's PostgreSQL client tools.",
+  "localizations": {
+    "zh-CN": {
+      "name": "PG 备份与恢复",
+      "description": "使用 pg_dump / pg_restore / psql 备份和恢复 PostgreSQL 数据库，支持 custom、tar、目录和纯 SQL 格式。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/alvinades98/dbx-pg-restore/releases/download/v0.4.4/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+      "sha256": "c6e699cbfb36f2df74c584326ac34f353fa6d4309fa45d692417103293f82252",
+      "size": 422585
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/alvinades98/dbx-pg-restore/releases/download/v0.4.4/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+      "sha256": "a9ab020f5a70c05db4ef451039dea01b640b607e8eda58a7365e0124fa57d342",
+      "size": 449531
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/alvinades98/dbx-pg-restore/releases/download/v0.4.4/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+      "sha256": "0073159a8f21a2f99300e1b5cd37fe073269f04d41a2c6097e2df1a744ef4db5",
+      "size": 449417
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/alvinades98/dbx-pg-restore/releases/download/v0.4.4/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+      "sha256": "2350c83ae1a6d17899ab6c3f3b4f8e613a61bf12ff5ce955b6a0718bf2e664fb",
+      "size": 474680
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/alvinades98/dbx-pg-restore/releases/download/v0.4.4/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+      "sha256": "af5dc8f0d92ebe45a42eb4001ceb73614c922fad1cd0557cef57433de3039f7b",
+      "size": 409709
+    }
+  ]
+}
