@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "dbx-plugin-toolbox",
+  "publisher": "cn-hao",
+  "version": "0.9.11",
+  "name": "DBX Database Toolbox",
+  "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
+  "icon": "https://raw.githubusercontent.com/CN-hao/dbx-plugin-toolbox/9eb0579dec286462f7660bdc99891e5753c490fe/assets/plugin.svg",
+  "tags": [
+    "mysql",
+    "schema",
+    "database"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage"
+  ],
+  "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.11",
+  "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
+  "license": "MIT",
+  "releaseNotes": "Initial DBX Store submission for DBX Database Toolbox. Compare MySQL schemas with local SQL files and review the generated changes.",
+  "localizations": {
+    "zh-CN": {
+      "name": "DBX 数据库工具箱",
+      "description": "数据库工具应用集合，提供本地 SQL 与数据库结构对比、变更脚本生成。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/CN-hao/dbx-plugin-toolbox/releases/download/v0.9.11/dbx-plugin-toolbox-0.9.11-darwin-arm64.dbxp",
+      "sha256": "1efe93a6687d992930fc0631129c911f394c02fb68555a5f2d764af789809351",
+      "size": 6617090
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/CN-hao/dbx-plugin-toolbox/releases/download/v0.9.11/dbx-plugin-toolbox-0.9.11-darwin-x64.dbxp",
+      "sha256": "9def7c55608267edb5d5b528878970383bf7debc994bd81a7ba50026951adf53",
+      "size": 7060622
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/CN-hao/dbx-plugin-toolbox/releases/download/v0.9.11/dbx-plugin-toolbox-0.9.11-linux-arm64.dbxp",
+      "sha256": "79c18570978fbf4e54d2f238c60b2a02c35068def2615ab9361394961c4af5cd",
+      "size": 6394804
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/CN-hao/dbx-plugin-toolbox/releases/download/v0.9.11/dbx-plugin-toolbox-0.9.11-linux-x64.dbxp",
+      "sha256": "f034c1cc93d78e2b6d4873d7875e90016d2912df13514d6bccb997961a187516",
+      "size": 6970185
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/CN-hao/dbx-plugin-toolbox/releases/download/v0.9.11/dbx-plugin-toolbox-0.9.11-windows-x64.dbxp",
+      "sha256": "c16b1556fc14cf8e5372c484298a12bd749a8e3f07981b4581d95b2694832355",
+      "size": 7124033
+    }
+  ]
+}
