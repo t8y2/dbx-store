@@ -127,7 +127,7 @@
       "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
       "publisher": "alvinades98",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/icon.png",
       "tags": [
         "postgresql",
         "backup",
@@ -142,8 +142,50 @@
       "source": "https://github.com/alvinades98/dbx-pg-restore",
       "homepage": "https://github.com/alvinades98/dbx-pg-restore",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.2",
+      "latestVersion": "0.4.3",
       "versions": [
+        {
+          "version": "0.4.3",
+          "releasedAt": "2026-12-01T12:54:03.144Z",
+          "releaseNotes": "Fix: Backup / Restore did nothing in DBX v0.6.74+ — the sandboxed plugin frame no longer allows form submission, so the action now runs directly from the button click. Duplicate submissions are now prevented by tracking the button state.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+              "sha256": "38ab2ac5e8a6d0704f2e4daa43f17d443e09fa453f82bb8f2e2d66ab310fa7ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 423231
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+              "sha256": "8c28764ededf644e39a76a60279cf2661930969743d6d73223bf6a33a5587acf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450177
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+              "sha256": "ae2c146e42e4d0c02bcb7e39cd3203471d294cd24e013bda01abefc0dcf4a6e0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450063
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+              "sha256": "39a31b6cfee99671c659f9b79ac6846744ebe527f6907500d4e23688400c606e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 475323
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+              "sha256": "a0784dc9aa70eb4a1ca13c545620bfc6c340e180cfba416fa4e7e91a2e3fcb9e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 410360
+            }
+          ]
+        },
         {
           "version": "0.4.2",
           "releasedAt": "2026-11-01T16:37:11.869Z",
@@ -13494,7 +13536,7 @@
       "description": "Open Windows remote desktops inside DBX with a native Rust (IronRDP) sidecar.",
       "publisher": "caizong10",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/icon.svg",
       "tags": [
         "rdp",
         "remote-desktop",
@@ -13505,11 +13547,46 @@
         "host.events",
         "host.binary"
       ],
-      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.8",
+      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.9",
       "homepage": "https://github.com/caizong10/dbx-plugin-rdp",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.8",
+      "latestVersion": "0.2.9",
       "versions": [
+        {
+          "version": "0.2.9",
+          "releasedAt": "2026-12-01T12:54:56.060Z",
+          "releaseNotes": "修复多服务器并连时局部画面与首屏缓慢；分辨率与缩放改为一次原子应用，避免重复重连；新连接默认 1920×1080 / 150%；启用 RemoteFX 降低带宽；推流与输入按会话隔离；标题旁新增实时延迟徽标。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-arm64.dbxp",
+              "sha256": "6bf896e0d5c8ae9e3bb4f01253782349c800ffe54402ad0d29ab0597364d628a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3094424
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-x64.dbxp",
+              "sha256": "bd4aa02ad68e408ec34c9eb05e7731a5556e27136a52c144e4b56bd5e18afe36",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3327154
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-linux-x64.dbxp",
+              "sha256": "d94f346eff034ee18be0efd138255a0034bfbb54ff13abe6418c3e020de4f33f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3460942
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-windows-x64.dbxp",
+              "sha256": "bcd455164da2ff3f0a90fcc503ee5dbf6526ea9bfbfd02208923a34ef7e51a85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3439716
+            }
+          ]
+        },
         {
           "version": "0.2.8",
           "releasedAt": "2026-11-05T12:50:08.834Z",
@@ -13619,7 +13696,7 @@
       "localizations": {
         "zh-CN": {
           "name": "RDP 远程桌面",
-          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动：实时画面、键鼠与快捷键、文本与文件剪贴板双向同步（Windows 文件/文件夹复制）、断线自动重连。提供 windows-x64 / linux-x64 / darwin-x64 / darwin-arm64 四个构建。"
+          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动。"
         }
       }
     },
@@ -15132,7 +15209,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -15145,11 +15222,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.12.0",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.13.2",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.13.1",
+      "latestVersion": "0.13.2",
       "versions": [
+        {
+          "version": "0.13.2",
+          "releasedAt": "2026-12-01T12:55:04.350Z",
+          "releaseNotes": "Active Choices cascade parameters: branch dropdown and dynamically refreshed module multi-select backed by Jenkins native form/Stapler option endpoints; filterable multi-select with select-all, clear, selected count and keyboard navigation; 60-second per-job option cache, stale-value reconciliation and faster branch switching. Also stops tracking internal docs in the public repository.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-arm64.dbxp",
+              "sha256": "41b92e9d3065c8deb29350438fb81cb0a72d9e8fcac8aa31f475ab423dcc3724",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5000431
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-x64.dbxp",
+              "sha256": "9720f9a27d55d0c6260a0c7ec165aa1ceb253a0cc207f6d1833ab8a25627901e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5254532
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-arm64.dbxp",
+              "sha256": "7946cd641e8e5e4e315b4b879cf334a88ead5c64e13485bcdf7a3d6dd21f98fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4985811
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-x64.dbxp",
+              "sha256": "6af3227b8ff44ce18e7258813bb2b9026fdbe49df3ad2a625fa9693ba0778c05",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5321236
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-windows-x64.dbxp",
+              "sha256": "4fee0469099abbd60629ccff61df6da6457dc7b3c305cd4c313fe84e2206467a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5358832
+            }
+          ]
+        },
         {
           "version": "0.13.1",
           "releasedAt": "2026-11-13T02:50:36.930Z",
