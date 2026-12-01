@@ -3031,7 +3031,7 @@
       "description": "轻量待办（Todo）插件：分组管理任务，支持优先级、起止时间、子任务与里程碑、完成度进度条，以及列表 / 日历双视图。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.21/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/icon.svg",
       "tags": [
         "todo",
         "task",
@@ -3043,8 +3043,50 @@
       "source": "https://github.com/lukelwai/dbx-todo",
       "homepage": "https://github.com/lukelwai/dbx-todo",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.21",
+      "latestVersion": "0.1.23",
       "versions": [
+        {
+          "version": "0.1.23",
+          "releasedAt": "2026-12-01T12:54:25.629Z",
+          "releaseNotes": "新增主题功能，支持亮色、暗色切换。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-arm64.dbxp",
+              "sha256": "70f1088e61593c5947c57fc5077e407b9843180d7793dbe1dd7ad34e7954b6a2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5601344
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-x64.dbxp",
+              "sha256": "0cab46a9b71e0bb1ea3f6e1226355731c948f5b25dc02313145f4301f5a710c5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5801041
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-arm64.dbxp",
+              "sha256": "950d6a4277b3e3208d53b42b45303370bf60d2cb0f005f442c62f8545526da8d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5289700
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-x64.dbxp",
+              "sha256": "0099281b4a50d6a4bb28b343ce90b8db9fcc7a2527ab53d90d8d164881599afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5650852
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-windows-x64.dbxp",
+              "sha256": "3fb3d95310dc372350e44cef4caf968c7dfaa9801796e4a305497f277c8a67b4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5720564
+            }
+          ]
+        },
         {
           "version": "0.1.21",
           "releasedAt": "2026-11-18T14:49:59.740Z",
