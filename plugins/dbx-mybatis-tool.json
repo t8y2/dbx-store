@@ -1,29 +1,39 @@
 {
-  "schemaVersion": 1,
   "id": "dbx-mybatis-tool",
-  "publisher": "tycoon",
-  "version": "1.0.1",
   "name": "dbx-mybatis-tool",
   "description": "Community fork of MyBatis SQL Fill (sunsugary, Apache-2.0): paste MyBatis DEBUG logs or mapper XML to get executable SQL, adding a mapper-XML dynamic SQL engine and custom log-format templates.",
+  "publisher": "tycoon",
+  "verified": false,
   "icon": "https://github.com/Tycoon-HJ/dbx-mybatis-tool/raw/1.0.1/assets/plugin.svg",
-  "tags": ["sql", "mybatis"],
+  "tags": [
+    "sql",
+    "mybatis"
+  ],
   "permissions": [],
   "source": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
   "homepage": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
   "license": "Apache-2.0",
-  "releaseNotes": "Based on MyBatis SQL Fill by sunsugary (Apache-2.0); adds mapper XML → SQL, custom log formats.",
+  "latestVersion": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "releasedAt": "2026-12-01T13:40:19.237Z",
+      "releaseNotes": "Based on MyBatis SQL Fill by sunsugary (Apache-2.0); adds mapper XML → SQL, custom log formats.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/dbx-mybatis-tool/1.0.1/dbx-mybatis-tool-1.0.1-universal.dbxp",
+          "sha256": "eadb8e73937b64d74686d0a802ec5df473abe54c91206af5c8c3f2069e615965",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 22050
+        }
+      ]
+    }
+  ],
   "localizations": {
     "zh-CN": {
       "name": "MyBatis工具箱",
       "description": "基于 sunsugary 的 MyBatis SQL Fill（Apache-2.0）的社区分支：粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL；新增 mapper XML 动态 SQL 引擎与自定义日志格式模板。"
     }
-  },
-  "targets": [
-    {
-      "target": "universal",
-      "url": "https://github.com/Tycoon-HJ/dbx-mybatis-tool/releases/download/1.0.1/dbx-mybatis-tool-1.0.1-universal.dbxp",
-      "sha256": "1d3866c14d21246a11b284f53acb077ba084c71dc94002668ff95995b3a47fd8",
-      "size": 21430
-    }
-  ]
+  }
 }
