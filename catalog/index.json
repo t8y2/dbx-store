@@ -15132,7 +15132,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -15145,11 +15145,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.12.0",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.13.2",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.13.1",
+      "latestVersion": "0.13.2",
       "versions": [
+        {
+          "version": "0.13.2",
+          "releasedAt": "2026-12-01T12:55:04.350Z",
+          "releaseNotes": "Active Choices cascade parameters: branch dropdown and dynamically refreshed module multi-select backed by Jenkins native form/Stapler option endpoints; filterable multi-select with select-all, clear, selected count and keyboard navigation; 60-second per-job option cache, stale-value reconciliation and faster branch switching. Also stops tracking internal docs in the public repository.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-arm64.dbxp",
+              "sha256": "41b92e9d3065c8deb29350438fb81cb0a72d9e8fcac8aa31f475ab423dcc3724",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5000431
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-x64.dbxp",
+              "sha256": "9720f9a27d55d0c6260a0c7ec165aa1ceb253a0cc207f6d1833ab8a25627901e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5254532
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-arm64.dbxp",
+              "sha256": "7946cd641e8e5e4e315b4b879cf334a88ead5c64e13485bcdf7a3d6dd21f98fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4985811
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-x64.dbxp",
+              "sha256": "6af3227b8ff44ce18e7258813bb2b9026fdbe49df3ad2a625fa9693ba0778c05",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5321236
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-windows-x64.dbxp",
+              "sha256": "4fee0469099abbd60629ccff61df6da6457dc7b3c305cd4c313fe84e2206467a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5358832
+            }
+          ]
+        },
         {
           "version": "0.13.1",
           "releasedAt": "2026-11-13T02:50:36.930Z",
