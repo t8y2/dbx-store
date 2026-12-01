@@ -127,7 +127,7 @@
       "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
       "publisher": "alvinades98",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/icon.png",
       "tags": [
         "postgresql",
         "backup",
@@ -142,8 +142,50 @@
       "source": "https://github.com/alvinades98/dbx-pg-restore",
       "homepage": "https://github.com/alvinades98/dbx-pg-restore",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.2",
+      "latestVersion": "0.4.3",
       "versions": [
+        {
+          "version": "0.4.3",
+          "releasedAt": "2026-12-01T12:54:03.144Z",
+          "releaseNotes": "Fix: Backup / Restore did nothing in DBX v0.6.74+ — the sandboxed plugin frame no longer allows form submission, so the action now runs directly from the button click. Duplicate submissions are now prevented by tracking the button state.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+              "sha256": "38ab2ac5e8a6d0704f2e4daa43f17d443e09fa453f82bb8f2e2d66ab310fa7ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 423231
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+              "sha256": "8c28764ededf644e39a76a60279cf2661930969743d6d73223bf6a33a5587acf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450177
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+              "sha256": "ae2c146e42e4d0c02bcb7e39cd3203471d294cd24e013bda01abefc0dcf4a6e0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450063
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+              "sha256": "39a31b6cfee99671c659f9b79ac6846744ebe527f6907500d4e23688400c606e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 475323
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+              "sha256": "a0784dc9aa70eb4a1ca13c545620bfc6c340e180cfba416fa4e7e91a2e3fcb9e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 410360
+            }
+          ]
+        },
         {
           "version": "0.4.2",
           "releasedAt": "2026-11-01T16:37:11.869Z",
@@ -3073,7 +3115,7 @@
       "description": "轻量待办（Todo）插件：分组管理任务，支持优先级、起止时间、子任务与里程碑、完成度进度条，以及列表 / 日历双视图。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.21/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/icon.svg",
       "tags": [
         "todo",
         "task",
@@ -3085,8 +3127,50 @@
       "source": "https://github.com/lukelwai/dbx-todo",
       "homepage": "https://github.com/lukelwai/dbx-todo",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.21",
+      "latestVersion": "0.1.23",
       "versions": [
+        {
+          "version": "0.1.23",
+          "releasedAt": "2026-12-01T12:54:25.629Z",
+          "releaseNotes": "新增主题功能，支持亮色、暗色切换。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-arm64.dbxp",
+              "sha256": "70f1088e61593c5947c57fc5077e407b9843180d7793dbe1dd7ad34e7954b6a2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5601344
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-x64.dbxp",
+              "sha256": "0cab46a9b71e0bb1ea3f6e1226355731c948f5b25dc02313145f4301f5a710c5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5801041
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-arm64.dbxp",
+              "sha256": "950d6a4277b3e3208d53b42b45303370bf60d2cb0f005f442c62f8545526da8d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5289700
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-x64.dbxp",
+              "sha256": "0099281b4a50d6a4bb28b343ce90b8db9fcc7a2527ab53d90d8d164881599afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5650852
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-windows-x64.dbxp",
+              "sha256": "3fb3d95310dc372350e44cef4caf968c7dfaa9801796e4a305497f277c8a67b4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5720564
+            }
+          ]
+        },
         {
           "version": "0.1.21",
           "releasedAt": "2026-11-18T14:49:59.740Z",
