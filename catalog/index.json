@@ -13494,7 +13494,7 @@
       "description": "Open Windows remote desktops inside DBX with a native Rust (IronRDP) sidecar.",
       "publisher": "caizong10",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/icon.svg",
       "tags": [
         "rdp",
         "remote-desktop",
@@ -13505,11 +13505,46 @@
         "host.events",
         "host.binary"
       ],
-      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.8",
+      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.9",
       "homepage": "https://github.com/caizong10/dbx-plugin-rdp",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.8",
+      "latestVersion": "0.2.9",
       "versions": [
+        {
+          "version": "0.2.9",
+          "releasedAt": "2026-12-01T12:54:56.060Z",
+          "releaseNotes": "修复多服务器并连时局部画面与首屏缓慢；分辨率与缩放改为一次原子应用，避免重复重连；新连接默认 1920×1080 / 150%；启用 RemoteFX 降低带宽；推流与输入按会话隔离；标题旁新增实时延迟徽标。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-arm64.dbxp",
+              "sha256": "6bf896e0d5c8ae9e3bb4f01253782349c800ffe54402ad0d29ab0597364d628a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3094424
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-x64.dbxp",
+              "sha256": "bd4aa02ad68e408ec34c9eb05e7731a5556e27136a52c144e4b56bd5e18afe36",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3327154
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-linux-x64.dbxp",
+              "sha256": "d94f346eff034ee18be0efd138255a0034bfbb54ff13abe6418c3e020de4f33f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3460942
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-windows-x64.dbxp",
+              "sha256": "bcd455164da2ff3f0a90fcc503ee5dbf6526ea9bfbfd02208923a34ef7e51a85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3439716
+            }
+          ]
+        },
         {
           "version": "0.2.8",
           "releasedAt": "2026-11-05T12:50:08.834Z",
@@ -13619,7 +13654,7 @@
       "localizations": {
         "zh-CN": {
           "name": "RDP 远程桌面",
-          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动：实时画面、键鼠与快捷键、文本与文件剪贴板双向同步（Windows 文件/文件夹复制）、断线自动重连。提供 windows-x64 / linux-x64 / darwin-x64 / darwin-arm64 四个构建。"
+          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动。"
         }
       }
     },
