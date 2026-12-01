@@ -18,7 +18,7 @@
     "host.events",
     "host.storage"
   ],
-  "source": "https://github.com/xinmengzou/dbx-plugin-s3plus",
+  "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.0",
   "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
   "license": "Apache-2.0",
   "releaseNotes": "Share links now offer three types: signed URLs (unchanged default, 1h/24h/7d), unsigned endpoint direct links, and permanent custom-domain direct links — the plugin never changes bucket ACLs, so whether a direct link opens is decided by the bucket's own access policy. Set the new optional Public URL base connection field for buckets served by a custom domain or CDN. Clipboard image uploads keep the 24-hour signed Markdown as default and add a copyable permanent-link row. Credentials scoped to a single directory inside a bucket now pass connection verification: the probe listing carries the base path prefix, and the bucket field explains directory-level permissions. This release also ships host-aware download limits (8 GiB streaming on newer DBX hosts, 256 MiB otherwise) and a refreshed plugin icon and description.",
