@@ -24,7 +24,7 @@
   "source": "https://github.com/jinpy666/dbx-plugin-ssh",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
   "license": "MIT",
-  "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+  "releaseNotes": "0.7.18 — first stable release after 0.7.17, collecting beta.1–beta.3.\n\nNew: Docker container management in a floating window (container list/detail, log / files / terminal / resource tabs with CPU and memory dashboards); much faster SFTP (parallel directory-download lanes, concurrent uploads, streamed tar extraction with stall detection and cleanup); faster session setup plus a per-connection latency indicator (keepalive probe every 5 s); monitoring split view for up to 20 connections with batch command execution and remembered layouts; per-connection settings for 'commands after connect' (startup_commands — not run on read-only connections) and 'disable auto input'; sudo follows directory symlinks; Chinese descriptions for about 161 shell commands in completion; single-file UI 26.87 MB → 20.93 MB.\n\nFixes: Docker panel terminal theme follow, log-tab layout, monitor panel font scaling, MCP visual-terminal input and echo.\n\nImportant change: the MCP tool ssh_multi_exec was removed (16 → 15 tools; it now returns a migration hint — use parallel ssh_exec or the workbench batch command). External agents that relied on the old tool need to migrate.\n\nOpt-out switches for the new connect path: DBX_SSH_SERIAL_SHELL_PROBE, DBX_SSH_DISABLE_KEY_PREFETCH.",
   "localizations": {
     "zh-CN": {
       "name": "终端",
