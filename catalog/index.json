@@ -1488,7 +1488,7 @@
       "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
       "publisher": "dnl",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/icon.svg",
       "tags": [
         "dashboard",
         "visualization",
@@ -1496,14 +1496,43 @@
         "mcp"
       ],
       "permissions": [
+        "host.connections:read",
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.1.0",
+      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.0",
       "homepage": "https://github.com/linCoder96/dbx-chart-board",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-01T13:19:47.219Z",
+          "releaseNotes": "ChatBoard 0.2.0: every ChatBoard connection is now an isolated board library (per-connection namespacing, in-place storage migration to chart-board:v2); board-level default datasource with per-card override; add query results to a board from the result toolbar (strict same-source); board rename in the topbar; MCP add_card targets the active library, remove_card searches all; cross-platform packages for windows-x64 / darwin-arm64 / linux-x64.\n\nStore note: 0.2.0 adds the host.connections:read permission. It is used only to list your DBX connections (id, name, type and connected state — never credentials or hosts) in the board-level and per-card datasource pickers; query execution still goes through host.data:read with DBX's own per-connection consent. Known issue in 0.2.0: in the card dialog, the \"查询并智能生成\" preview runs its query on the board's default datasource instead of the datasource selected in the dialog (cards saved from the dialog use the correct one); a fix is planned for 0.2.1.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-darwin-arm64.dbxp",
+              "sha256": "40d4871288bdf3428b9b81ff17a14ecfadb0a90f685e60b4242bf579cc3541ad",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40724486
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-linux-x64.dbxp",
+              "sha256": "d6b2d150dccc5b9477d918ecff28e8eb6665c1689187023ce2559ace1e87254d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51733063
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-windows-x64.dbxp",
+              "sha256": "fcefd42b387ccdffa8052511ff61c969429b4be9c76c4c45ee4a1c6460a924cf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54824221
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-25T04:11:59.417Z",
