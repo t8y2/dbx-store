@@ -2042,7 +2042,7 @@
       "description": "HTTP and gRPC API testing workbench for DBX.",
       "publisher": "jlian",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/icon.svg",
       "tags": [
         "api",
         "http",
@@ -2052,11 +2052,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.3",
+      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.4",
       "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
       "license": "MIT",
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.1.4",
       "versions": [
+        {
+          "version": "0.1.4",
+          "releasedAt": "2026-12-01T12:55:06.438Z",
+          "releaseNotes": "Global variables and multiple environments arrive: {{var}} templates in HTTP URLs, query strings, headers and bodies, and in gRPC targets, metadata and messages, are expanded before sending; undefined variables are named and blocked instead of being sent literally; secret values stay masked; and environments import from Postman environment JSON or .env and export back to either format. Collections now import from OpenAPI 3.0/3.1, Swagger 2.0 (JSON or YAML) and Postman v2.1 with a preview of folders, requests and skipped items, duplicate handling that never overwrites, and limits of 2 MB and 1000 requests; the whole sidebar, a folder or a single request exports to OpenAPI 3.0 or Postman v2.1, with gRPC requests skipped and reported. HTTP failures now tell invalid input apart from redirect, network, DNS, TLS and timeout problems, gRPC certificate errors are classified as TLS instead of connection, text responses are decoded by charset (GBK/GB18030/Latin-1), and CONNECT tunnel requests no longer time out while waiting for a response body.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-darwin-arm64.dbxp",
+              "sha256": "f0d4afdd53d2e65765cd27017bb59f26eaaf62b13b3b1badaa3bffaba3125b21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10329433
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-darwin-x64.dbxp",
+              "sha256": "b8aed1cbdddd3658079d83869ab12c7a220049ede5c3ac0b3796961d4841728c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10796336
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-linux-arm64.dbxp",
+              "sha256": "a89fb83223ade6575c18021c102453cb94901ccdeb6768ad37efe69b1d108141",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10255625
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-linux-x64.dbxp",
+              "sha256": "6353cb2f6823fef7c32b0a9683b8b3f44d285647cae5ae72b1bbb2976514d62f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10905893
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-windows-x64.dbxp",
+              "sha256": "5d00a3cdd42ac5305c8d5a2b37ba7f2ee79cbaff95095d161a124f1b814aa02d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11056900
+            }
+          ]
+        },
         {
           "version": "0.1.3",
           "releasedAt": "2026-11-29T16:45:16.066Z",
