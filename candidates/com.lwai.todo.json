@@ -17,7 +17,7 @@
   "source": "https://github.com/lukelwai/dbx-todo",
   "homepage": "https://github.com/lukelwai/dbx-todo",
   "license": "Apache-2.0",
-  "releaseNotes": "修复新建分组无响应问题，修正文件夹描述为分组。",
+  "releaseNotes": "新增主题功能，支持亮色、暗色切换。",
   "targets": [
     {
       "target": "darwin-arm64",
