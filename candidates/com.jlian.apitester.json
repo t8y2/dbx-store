@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "com.jlian.apitester",
+  "publisher": "jlian",
+  "version": "0.1.4",
+  "name": "API Tester",
+  "description": "HTTP and gRPC API testing workbench for DBX.",
+  "icon": "https://raw.githubusercontent.com/MosaicAccount/dbx-plugin-api-tester/v0.1.4/assets/plugin.svg",
+  "tags": [
+    "api",
+    "http",
+    "grpc",
+    "testing"
+  ],
+  "permissions": [
+    "host.storage"
+  ],
+  "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.4",
+  "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
+  "license": "MIT",
+  "releaseNotes": "Global variables and multiple environments arrive: {{var}} templates in HTTP URLs, query strings, headers and bodies, and in gRPC targets, metadata and messages, are expanded before sending; undefined variables are named and blocked instead of being sent literally; secret values stay masked; and environments import from Postman environment JSON or .env and export back to either format. Collections now import from OpenAPI 3.0/3.1, Swagger 2.0 (JSON or YAML) and Postman v2.1 with a preview of folders, requests and skipped items, duplicate handling that never overwrites, and limits of 2 MB and 1000 requests; the whole sidebar, a folder or a single request exports to OpenAPI 3.0 or Postman v2.1, with gRPC requests skipped and reported. HTTP failures now tell invalid input apart from redirect, network, DNS, TLS and timeout problems, gRPC certificate errors are classified as TLS instead of connection, text responses are decoded by charset (GBK/GB18030/Latin-1), and CONNECT tunnel requests no longer time out while waiting for a response body.",
+  "localizations": {
+    "zh-CN": {
+      "name": "API 调试台",
+      "description": "在 DBX 工作台里调试 HTTP 接口、调用 gRPC 服务。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/MosaicAccount/dbx-plugin-api-tester/releases/download/v0.1.4/com.jlian.apitester-0.1.4-darwin-arm64.dbxp",
+      "sha256": "e18496a422cfffa5474fe4cd256d0498edec638173c04288344b0ab1e6f817b9",
+      "size": 10328699
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/MosaicAccount/dbx-plugin-api-tester/releases/download/v0.1.4/com.jlian.apitester-0.1.4-darwin-x64.dbxp",
+      "sha256": "158cc1fac855da5c28bb2118da6c3449b4c8d13af99845cee6782fd4745277ee",
+      "size": 10795602
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/MosaicAccount/dbx-plugin-api-tester/releases/download/v0.1.4/com.jlian.apitester-0.1.4-linux-arm64.dbxp",
+      "sha256": "cdef8f84d42422381429450ea956ed1e5028cd2234e65bb3f345ceff43015af3",
+      "size": 10254890
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/MosaicAccount/dbx-plugin-api-tester/releases/download/v0.1.4/com.jlian.apitester-0.1.4-linux-x64.dbxp",
+      "sha256": "25f9d80eda1cd9a92a0b782d939d0a4444fe5edddac5818bb1a441451cb594f3",
+      "size": 10905159
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/MosaicAccount/dbx-plugin-api-tester/releases/download/v0.1.4/com.jlian.apitester-0.1.4-windows-x64.dbxp",
+      "sha256": "52b1f2181b485862195247de559d5e8d088dad7f771c9125a4b51aa868b10798",
+      "size": 11056162
+    }
+  ]
+}
