@@ -127,7 +127,7 @@
       "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
       "publisher": "alvinades98",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/icon.png",
       "tags": [
         "postgresql",
         "backup",
@@ -142,8 +142,50 @@
       "source": "https://github.com/alvinades98/dbx-pg-restore",
       "homepage": "https://github.com/alvinades98/dbx-pg-restore",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.2",
+      "latestVersion": "0.4.3",
       "versions": [
+        {
+          "version": "0.4.3",
+          "releasedAt": "2026-12-01T12:54:03.144Z",
+          "releaseNotes": "Fix: Backup / Restore did nothing in DBX v0.6.74+ — the sandboxed plugin frame no longer allows form submission, so the action now runs directly from the button click. Duplicate submissions are now prevented by tracking the button state.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+              "sha256": "38ab2ac5e8a6d0704f2e4daa43f17d443e09fa453f82bb8f2e2d66ab310fa7ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 423231
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+              "sha256": "8c28764ededf644e39a76a60279cf2661930969743d6d73223bf6a33a5587acf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450177
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+              "sha256": "ae2c146e42e4d0c02bcb7e39cd3203471d294cd24e013bda01abefc0dcf4a6e0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450063
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+              "sha256": "39a31b6cfee99671c659f9b79ac6846744ebe527f6907500d4e23688400c606e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 475323
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+              "sha256": "a0784dc9aa70eb4a1ca13c545620bfc6c340e180cfba416fa4e7e91a2e3fcb9e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 410360
+            }
+          ]
+        },
         {
           "version": "0.4.2",
           "releasedAt": "2026-11-01T16:37:11.869Z",
@@ -13494,7 +13536,7 @@
       "description": "Open Windows remote desktops inside DBX with a native Rust (IronRDP) sidecar.",
       "publisher": "caizong10",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/icon.svg",
       "tags": [
         "rdp",
         "remote-desktop",
@@ -13505,11 +13547,46 @@
         "host.events",
         "host.binary"
       ],
-      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.8",
+      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.9",
       "homepage": "https://github.com/caizong10/dbx-plugin-rdp",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.8",
+      "latestVersion": "0.2.9",
       "versions": [
+        {
+          "version": "0.2.9",
+          "releasedAt": "2026-12-01T12:54:56.060Z",
+          "releaseNotes": "修复多服务器并连时局部画面与首屏缓慢；分辨率与缩放改为一次原子应用，避免重复重连；新连接默认 1920×1080 / 150%；启用 RemoteFX 降低带宽；推流与输入按会话隔离；标题旁新增实时延迟徽标。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-arm64.dbxp",
+              "sha256": "6bf896e0d5c8ae9e3bb4f01253782349c800ffe54402ad0d29ab0597364d628a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3094424
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-x64.dbxp",
+              "sha256": "bd4aa02ad68e408ec34c9eb05e7731a5556e27136a52c144e4b56bd5e18afe36",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3327154
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-linux-x64.dbxp",
+              "sha256": "d94f346eff034ee18be0efd138255a0034bfbb54ff13abe6418c3e020de4f33f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3460942
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-windows-x64.dbxp",
+              "sha256": "bcd455164da2ff3f0a90fcc503ee5dbf6526ea9bfbfd02208923a34ef7e51a85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3439716
+            }
+          ]
+        },
         {
           "version": "0.2.8",
           "releasedAt": "2026-11-05T12:50:08.834Z",
@@ -13619,7 +13696,7 @@
       "localizations": {
         "zh-CN": {
           "name": "RDP 远程桌面",
-          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动：实时画面、键鼠与快捷键、文本与文件剪贴板双向同步（Windows 文件/文件夹复制）、断线自动重连。提供 windows-x64 / linux-x64 / darwin-x64 / darwin-arm64 四个构建。"
+          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动。"
         }
       }
     },
@@ -15132,7 +15209,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -15145,11 +15222,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.12.0",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.13.2",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.13.1",
+      "latestVersion": "0.13.2",
       "versions": [
+        {
+          "version": "0.13.2",
+          "releasedAt": "2026-12-01T12:55:04.350Z",
+          "releaseNotes": "Active Choices cascade parameters: branch dropdown and dynamically refreshed module multi-select backed by Jenkins native form/Stapler option endpoints; filterable multi-select with select-all, clear, selected count and keyboard navigation; 60-second per-job option cache, stale-value reconciliation and faster branch switching. Also stops tracking internal docs in the public repository.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-arm64.dbxp",
+              "sha256": "41b92e9d3065c8deb29350438fb81cb0a72d9e8fcac8aa31f475ab423dcc3724",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5000431
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-x64.dbxp",
+              "sha256": "9720f9a27d55d0c6260a0c7ec165aa1ceb253a0cc207f6d1833ab8a25627901e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5254532
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-arm64.dbxp",
+              "sha256": "7946cd641e8e5e4e315b4b879cf334a88ead5c64e13485bcdf7a3d6dd21f98fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4985811
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-x64.dbxp",
+              "sha256": "6af3227b8ff44ce18e7258813bb2b9026fdbe49df3ad2a625fa9693ba0778c05",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5321236
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-windows-x64.dbxp",
+              "sha256": "4fee0469099abbd60629ccff61df6da6457dc7b3c305cd4c313fe84e2206467a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5358832
+            }
+          ]
+        },
         {
           "version": "0.13.1",
           "releasedAt": "2026-11-13T02:50:36.930Z",
@@ -17666,10 +17785,10 @@
     {
       "id": "io.github.xinmengzou.s3plus",
       "name": "S3 Browser Plus",
-      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser with upload, preview, and connection-form enhancements.",
+      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser: share links as signed or permanent direct URLs, plus upload, preview, and connection enhancements.",
       "publisher": "xinmengzou",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -17677,16 +17796,65 @@
         "object-storage"
       ],
       "permissions": [
-        "host.events",
         "host.binary",
         "host.clipboard:read",
+        "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.2.1",
+      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.0",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.4.0",
       "versions": [
+        {
+          "version": "0.4.0",
+          "releasedAt": "2026-12-01T12:54:41.448Z",
+          "releaseNotes": "Share links now offer three types: signed URLs (unchanged default, 1h/24h/7d), unsigned endpoint direct links, and permanent custom-domain direct links — the plugin never changes bucket ACLs, so whether a direct link opens is decided by the bucket's own access policy. Set the new optional Public URL base connection field for buckets served by a custom domain or CDN. Clipboard image uploads keep the 24-hour signed Markdown as default and add a copyable permanent-link row. Credentials scoped to a single directory inside a bucket now pass connection verification: the probe listing carries the base path prefix, and the bucket field explains directory-level permissions. This release also ships host-aware download limits (8 GiB streaming on newer DBX hosts, 256 MiB otherwise) and a refreshed plugin icon and description.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-arm64.dbxp",
+              "sha256": "9b34b35f1a08619ab12d24bc26573c94686b5273e2b0e78b29a1e641c39b9c78",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6499294
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-x64.dbxp",
+              "sha256": "bb0aa0d7014ba48b3977ded87bd9fd1c11deb51655fdd7d33df95e1eb1462b0e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6852077
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-arm64.dbxp",
+              "sha256": "8558e4098d24f295995a5f5edba56354a86d6a8016970be64ae9ea0e8ea18482",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6408686
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-x64.dbxp",
+              "sha256": "4ded126324266096211a7ae10ba97d9511ad49c953aa42b2297da683e2b35b21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6858703
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-arm64.dbxp",
+              "sha256": "dcb813cd572d395c42d2bfcb5c8da4d9639c2d019a1ddb7bb701ea7001b69359",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6375650
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-x64.dbxp",
+              "sha256": "7a233eb245293653ee6041a8d80404e945c864bc056fe9af26679ea1b2dbe5e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6865262
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-11-29T17:03:39.262Z",
@@ -17789,7 +17957,7 @@
       "localizations": {
         "zh-CN": {
           "name": "S3 Browser Plus",
-          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：上传体验、预览面板与连接表单增强。"
+          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：分享支持签名链接与永久直链，上传、预览与连接表单持续增强。"
         }
       }
     },
