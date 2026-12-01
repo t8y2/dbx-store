@@ -10202,6 +10202,82 @@
       }
     },
     {
+      "id": "io.dbx.observation-studio",
+      "name": "DBX Observation Studio",
+      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
+      "publisher": "runstone",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/icon.svg",
+      "tags": [
+        "observability",
+        "debugging",
+        "performance",
+        "audit",
+        "sql"
+      ],
+      "permissions": [
+        "host.observe:queries",
+        "host.observe:connections",
+        "host.observe:ai",
+        "host.observe:transfers",
+        "host.observe:plugins"
+      ],
+      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.1",
+      "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
+      "license": "MIT",
+      "latestVersion": "0.3.1",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "releasedAt": "2026-12-01T13:19:23.238Z",
+          "releaseNotes": "First store submission. Same workbench as 0.3.0: a live throughput band over 120 one-second buckets with a real time axis; eight vital KPI cards with the quantile cards moved into their own domain cards; counted stream filter chips plus a two-minute density strip; and an audit page rebuilt as a flight recorder, with a line-numbered foldable JSONL tape and an export confirmation that states the event count and size.\n\nStore note: the \"reconnect\" action named in the description does not work in DBX desktop — this plugin owns no connections, so the host rejects reopen requests. Privacy: the panel reads raw SQL text, AI tool-call arguments/results and AI replies from the host observation bus without redaction; everything stays in memory (no storage writes) and the plugin makes no network requests — data leaves the panel only when you export or copy it, and exports/copies include observed SQL and AI content, so treat them as sensitive.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-darwin-arm64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-darwin-x64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-linux-arm64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-linux-x64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-windows-x64.dbxp",
+              "sha256": "ea9416c8ccd8e248dea14baef282a40afa55cbe6943ff0eae1278a124bc617dd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX 观测工作台",
+          "description": "宿主观测事件流的调试、性能分析与审计面板：带两分钟吞吐带的实时事件流、事件覆盖晶格、可配置诊断发现、一键 Markdown 报告、离线捕获回放、查询与 AI 工具调用耗时、宿主侧开销、在途任务、一键重连，以及 JSONL 审计导出。"
+        }
+      }
+    },
+    {
       "id": "io.dbx.password",
       "name": "Password Manager",
       "description": "Organize local passwords in nested groups. Vault always AES-GCM encrypted; optional Argon2id master password.",
