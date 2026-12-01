@@ -335,6 +335,11 @@
       "repository": "Ryn-Mic/dbx-json-grid",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "Abeautifulsnow/dbx-observation-studio",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
