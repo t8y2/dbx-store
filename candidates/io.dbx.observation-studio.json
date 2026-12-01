@@ -23,7 +23,7 @@
   "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.1",
   "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
   "license": "MIT",
-  "releaseNotes": "First store submission. Same workbench as 0.3.0: a live throughput band over 120 one-second buckets with a real time axis; eight vital KPI cards with the quantile cards moved into their own domain cards; counted stream filter chips plus a two-minute density strip; and an audit page rebuilt as a flight recorder, with a line-numbered foldable JSONL tape and an export confirmation that states the event count and size.",
+  "releaseNotes": "First store submission. Same workbench as 0.3.0: a live throughput band over 120 one-second buckets with a real time axis; eight vital KPI cards with the quantile cards moved into their own domain cards; counted stream filter chips plus a two-minute density strip; and an audit page rebuilt as a flight recorder, with a line-numbered foldable JSONL tape and an export confirmation that states the event count and size.\n\nStore note: the \"reconnect\" action named in the description does not work in DBX desktop — this plugin owns no connections, so the host rejects reopen requests. Privacy: the panel reads raw SQL text, AI tool-call arguments/results and AI replies from the host observation bus without redaction; everything stays in memory (no storage writes) and the plugin makes no network requests — data leaves the panel only when you export or copy it, and exports/copies include observed SQL and AI content, so treat them as sensitive.",
   "localizations": {
     "zh-CN": {
       "name": "DBX 观测工作台",
