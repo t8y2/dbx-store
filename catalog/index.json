@@ -2876,7 +2876,7 @@
       "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/0.8.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/icon.svg",
       "tags": [
         "md",
         "notes",
@@ -2890,8 +2890,50 @@
       "source": "https://github.com/lukelwai/dbx-md-notes",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
-      "latestVersion": "0.8.12",
+      "latestVersion": "1.0.0",
       "versions": [
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-01T13:48:11.353Z",
+          "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。\n\n商店补充：本次为大版本更新。首次启动时笔记索引会自动迁移为 SQLite（存储目录下 `.mdnotes/notes.db`），笔记正文的 .md 文件不会被修改或移动，旧索引文件保留以便回退。升级前请先用插件「更多」菜单中的「备份全部为 zip」做一次整库备份；如果升级后笔记列表异常，正文文件仍在存储目录中，请检查存储目录配置。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-arm64.dbxp",
+              "sha256": "6ab7d85c3db528fcdf489beef4cf43226488a9775e38ba79fa202691a83f2455",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8709076
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-x64.dbxp",
+              "sha256": "95a9160b2c231cff336bdc5b74385e6e1028793da52edcb4a3d885f0ebad5133",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9120856
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-arm64.dbxp",
+              "sha256": "79ca0e4c4333aefd11b2f62f0dd20f6c109bf2bdbbd8d0052e887fba4cee9586",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8277865
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-x64.dbxp",
+              "sha256": "2cc75fa35961476d3649df99fd2d9ee7571b9eb2a973cf126243c49d871ef4dc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8909634
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-windows-x64.dbxp",
+              "sha256": "8fe259ad34db2a0a7c81e6b65c3e2b3b57dedc0a0b850e69e5384efe90f4ee28",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9076845
+            }
+          ]
+        },
         {
           "version": "0.8.12",
           "releasedAt": "2026-11-07T13:08:10.810Z",
@@ -5809,6 +5851,45 @@
         "zh-CN": {
           "name": "apifox-polaris-api",
           "description": "apifox（com.zsky1.apifox）——在上游 fork 之上支持从 Apifox 只读拉取接口树与环境的 API 请求客户端（不回写 Apifox）；不是上游插件的新版本，版本号独立演进。保留上游的 Rust reqwest sidecar，但把多 tab 工作台换成「文件即真源」的 .http 编辑器：磁盘上的 .http / .rest 文件是唯一真源（同目录的 wpa-workspace.json 只决定挂载哪些文件），同一份文件在 IDEA、VS Code、DBX 里看到的是同一批请求。原位源码编辑：语法高亮、JSON 折叠、请求目录、自动保存（原子写、按请求段落替换，不整文件重写；外部改过就放弃本次保存而不是覆盖）。每个请求左侧 ▶ 一点即发；按接口记录调用历史（_history/，每接口最近 10 条）与完整请求/响应快照（_results/，每接口最近 10 份，更早的轮转）；multipart/form-data 支持原样字节的文件分片；SSE 流式响应与 WebSocket 会话和 HTTP 共用同一个 tab；前置 / 后置脚本（Apifox 写法：pm.request / pm.response / CryptoJS / pm.test）在 sidecar 内嵌的 QuickJS 里执行，UI 不 eval 任何用户代码，只提供受限 API（无网络、无文件、无进程）。"
+        }
+      }
+    },
+    {
+      "id": "dbx-mybatis-tool",
+      "name": "dbx-mybatis-tool",
+      "description": "Community fork of MyBatis SQL Fill (sunsugary, Apache-2.0): paste MyBatis DEBUG logs or mapper XML to get executable SQL, adding a mapper-XML dynamic SQL engine and custom log-format templates.",
+      "publisher": "tycoon",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/dbx-mybatis-tool/1.0.1/icon.svg",
+      "tags": [
+        "sql",
+        "mybatis"
+      ],
+      "permissions": [],
+      "source": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
+      "homepage": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
+      "license": "Apache-2.0",
+      "latestVersion": "1.0.1",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-01T13:40:19.237Z",
+          "releaseNotes": "Based on MyBatis SQL Fill by sunsugary (Apache-2.0); adds mapper XML → SQL, custom log formats.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/dbx-mybatis-tool/1.0.1/dbx-mybatis-tool-1.0.1-universal.dbxp",
+              "sha256": "eadb8e73937b64d74686d0a802ec5df473abe54c91206af5c8c3f2069e615965",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22050
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "MyBatis工具箱",
+          "description": "基于 sunsugary 的 MyBatis SQL Fill（Apache-2.0）的社区分支：粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL；新增 mapper XML 动态 SQL 引擎与自定义日志格式模板。"
         }
       }
     },
