@@ -20,7 +20,7 @@
   "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.0",
   "homepage": "https://github.com/linCoder96/dbx-chart-board",
   "license": "Apache-2.0",
-  "releaseNotes": "ChatBoard 0.2.0: every ChatBoard connection is now an isolated board library (per-connection namespacing, in-place storage migration to chart-board:v2); board-level default datasource with per-card override; add query results to a board from the result toolbar (strict same-source); board rename in the topbar; MCP add_card targets the active library, remove_card searches all; cross-platform packages for windows-x64 / darwin-arm64 / linux-x64.",
+  "releaseNotes": "ChatBoard 0.2.0: every ChatBoard connection is now an isolated board library (per-connection namespacing, in-place storage migration to chart-board:v2); board-level default datasource with per-card override; add query results to a board from the result toolbar (strict same-source); board rename in the topbar; MCP add_card targets the active library, remove_card searches all; cross-platform packages for windows-x64 / darwin-arm64 / linux-x64.\n\nStore note: 0.2.0 adds the host.connections:read permission. It is used only to list your DBX connections (id, name, type and connected state — never credentials or hosts) in the board-level and per-card datasource pickers; query execution still goes through host.data:read with DBX's own per-connection consent. Known issue in 0.2.0: in the card dialog, the \"查询并智能生成\" preview runs its query on the board's default datasource instead of the datasource selected in the dialog (cards saved from the dialog use the correct one); a fix is planned for 0.2.1.",
   "localizations": {
     "zh-CN": {
       "name": "对话图表看板",
