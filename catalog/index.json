@@ -17785,10 +17785,10 @@
     {
       "id": "io.github.xinmengzou.s3plus",
       "name": "S3 Browser Plus",
-      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser with upload, preview, and connection-form enhancements.",
+      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser: share links as signed or permanent direct URLs, plus upload, preview, and connection enhancements.",
       "publisher": "xinmengzou",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -17796,16 +17796,65 @@
         "object-storage"
       ],
       "permissions": [
-        "host.events",
         "host.binary",
         "host.clipboard:read",
+        "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.2.1",
+      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.0",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.4.0",
       "versions": [
+        {
+          "version": "0.4.0",
+          "releasedAt": "2026-12-01T12:54:41.448Z",
+          "releaseNotes": "Share links now offer three types: signed URLs (unchanged default, 1h/24h/7d), unsigned endpoint direct links, and permanent custom-domain direct links — the plugin never changes bucket ACLs, so whether a direct link opens is decided by the bucket's own access policy. Set the new optional Public URL base connection field for buckets served by a custom domain or CDN. Clipboard image uploads keep the 24-hour signed Markdown as default and add a copyable permanent-link row. Credentials scoped to a single directory inside a bucket now pass connection verification: the probe listing carries the base path prefix, and the bucket field explains directory-level permissions. This release also ships host-aware download limits (8 GiB streaming on newer DBX hosts, 256 MiB otherwise) and a refreshed plugin icon and description.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-arm64.dbxp",
+              "sha256": "9b34b35f1a08619ab12d24bc26573c94686b5273e2b0e78b29a1e641c39b9c78",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6499294
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-x64.dbxp",
+              "sha256": "bb0aa0d7014ba48b3977ded87bd9fd1c11deb51655fdd7d33df95e1eb1462b0e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6852077
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-arm64.dbxp",
+              "sha256": "8558e4098d24f295995a5f5edba56354a86d6a8016970be64ae9ea0e8ea18482",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6408686
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-x64.dbxp",
+              "sha256": "4ded126324266096211a7ae10ba97d9511ad49c953aa42b2297da683e2b35b21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6858703
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-arm64.dbxp",
+              "sha256": "dcb813cd572d395c42d2bfcb5c8da4d9639c2d019a1ddb7bb701ea7001b69359",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6375650
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-x64.dbxp",
+              "sha256": "7a233eb245293653ee6041a8d80404e945c864bc056fe9af26679ea1b2dbe5e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6865262
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-11-29T17:03:39.262Z",
@@ -17908,7 +17957,7 @@
       "localizations": {
         "zh-CN": {
           "name": "S3 Browser Plus",
-          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：上传体验、预览面板与连接表单增强。"
+          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：分享支持签名链接与永久直链，上传、预览与连接表单持续增强。"
         }
       }
     },
