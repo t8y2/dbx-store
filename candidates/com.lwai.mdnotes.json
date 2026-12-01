@@ -19,7 +19,7 @@
   "source": "https://github.com/lukelwai/dbx-md-notes",
   "homepage": "https://github.com/lukelwai/dbx-md-notes",
   "license": "Apache-2.0",
-  "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。",
+  "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。\n\n商店补充：本次为大版本更新。首次启动时笔记索引会自动迁移为 SQLite（存储目录下 `.mdnotes/notes.db`），笔记正文的 .md 文件不会被修改或移动，旧索引文件保留以便回退。升级前请先用插件「更多」菜单中的「备份全部为 zip」做一次整库备份；如果升级后笔记列表异常，正文文件仍在存储目录中，请检查存储目录配置。",
   "targets": [
     {
       "target": "darwin-arm64",
