@@ -4,7 +4,7 @@
   "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
   "publisher": "alvinades98",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/alvinades98/dbx-pg-restore/v0.4.2/assets/plugin.png",
+  "icon": "https://raw.githubusercontent.com/alvinades98/dbx-pg-restore/v0.4.4/assets/plugin.png",
   "tags": [
     "postgresql",
     "backup",
@@ -19,7 +19,7 @@
   "source": "https://github.com/alvinades98/dbx-pg-restore",
   "homepage": "https://github.com/alvinades98/dbx-pg-restore",
   "license": "Apache-2.0",
-  "latestVersion": "0.4.2",
+  "latestVersion": "0.4.3",
   "versions": [
     {
       "version": "0.2.0",
@@ -144,6 +144,48 @@
           "sha256": "cf49d4b1f795b98f7307a5c529054fb4bdbc381839bf5209cff36fed73cc83cf",
           "signingKeyId": "dbx-store-release-2026",
           "size": 403897
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "releasedAt": "2026-12-01T12:54:03.144Z",
+      "releaseNotes": "Fix: Backup / Restore did nothing in DBX v0.6.74+ — the sandboxed plugin frame no longer allows form submission, so the action now runs directly from the button click. Duplicate submissions are now prevented by tracking the button state.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+          "sha256": "38ab2ac5e8a6d0704f2e4daa43f17d443e09fa453f82bb8f2e2d66ab310fa7ea",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 423231
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+          "sha256": "8c28764ededf644e39a76a60279cf2661930969743d6d73223bf6a33a5587acf",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 450177
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+          "sha256": "ae2c146e42e4d0c02bcb7e39cd3203471d294cd24e013bda01abefc0dcf4a6e0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 450063
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+          "sha256": "39a31b6cfee99671c659f9b79ac6846744ebe527f6907500d4e23688400c606e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 475323
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+          "sha256": "a0784dc9aa70eb4a1ca13c545620bfc6c340e180cfba416fa4e7e91a2e3fcb9e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 410360
         }
       ]
     }
