@@ -345,6 +345,11 @@
       "repository": "CN-hao/dbx-plugin-toolbox",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "wuyunkang/dbx-snailjob",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
