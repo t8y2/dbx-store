@@ -234,3 +234,23 @@ test("an unusable discovery plan fails the run instead of syncing nothing", (t) 
   assert.notEqual(result.status, 0, result.output);
   assert.match(result.output, /SyntaxError|JSON/);
 });
+
+test("each plugin receives its own GitHub release body for the release-notes fallback", (t) => {
+  const fixture = setupFixture({ slug: "release-body" });
+  t.after(() => rmSync(fixture.tmp, { recursive: true, force: true }));
+  const scenarios = {
+    "v5.0.0": { id: "io.dbx.files", publisher: "jinpy", version: "9.9.5" },
+    "v5.0.1": { id: "io.dbx.ldap", publisher: "jinpy", version: "9.9.5" },
+  };
+  const result = runSync(fixture, {
+    releases: [
+      { ...release("example/dbx-plugin-a", "v5.0.0"), releaseBody: "## Changes\n- fix" },
+      release("example/dbx-plugin-b", "v5.0.1"),
+    ],
+    scenarios,
+  });
+
+  assert.equal(result.status, 0, result.output);
+  assert.match(result.output, /Release body for v5\.0\.0: 16 chars/);
+  assert.match(result.output, /Release body for v5\.0\.1: 0 chars/);
+});
