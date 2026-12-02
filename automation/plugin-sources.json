@@ -67,11 +67,6 @@
       "autoUpdate": true
     },
     {
-      "repository": "CN-hao/dbx-plugin-toolbox",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
       "repository": "eryajf/dbx-plugin-k8s",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
@@ -338,6 +333,16 @@
     },
     {
       "repository": "Ryn-Mic/dbx-json-grid",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "Abeautifulsnow/dbx-observation-studio",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "CN-hao/dbx-plugin-toolbox",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     }
