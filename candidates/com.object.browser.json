@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "com.object.browser",
+  "publisher": "huangqiang",
+  "version": "1.6.0",
+  "name": "Object Storage",
+  "tags": [
+    "storage",
+    "oss",
+    "s3",
+    "minio",
+    "object-storage",
+    "browser"
+  ],
+  "license": "MIT",
+  "releaseNotes": "**Full Changelog**: https://github.com/huangqiang008/dbx-object-storage/compare/v1.4.4...v1.6.0",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/huangqiang008/dbx-object-storage/releases/download/v1.6.0/com.object.browser-1.6.0-darwin-arm64.dbxp",
+      "sha256": "57d50faac051b6ec5b49ada78e3a19f8ae6cf510e5a29ff23f548892cca56c10",
+      "size": 7989047
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/huangqiang008/dbx-object-storage/releases/download/v1.6.0/com.object.browser-1.6.0-windows-x64.dbxp",
+      "sha256": "987d9207e88b4420a7b270a9113d44fd0af4f87f320a5dca25e22313d9c25337",
+      "size": 8480577
+    }
+  ],
+  "permissions": [
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ]
+}
