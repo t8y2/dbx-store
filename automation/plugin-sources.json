@@ -340,6 +340,11 @@
       "repository": "Abeautifulsnow/dbx-observation-studio",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "gzwxh/dbx-jumpserver",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }

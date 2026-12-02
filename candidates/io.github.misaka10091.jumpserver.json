@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.misaka10091.jumpserver",
+  "publisher": "dbx-jumpserver",
+  "version": "0.1.2",
+  "releaseNotes": "兼容 JumpServer v3.10.24 与 v4.10.x：账号按 permed_accounts[].alias 提交，修复 v3.10.24 令牌创建；新增 @INPUT 手动输入、按协议回退代理端口（mysql_port 等）；令牌有效期改为服务端控制。",
+  "permissions": ["host.storage", "host.connections:read", "host.connections:edit"],
+  "source": "https://github.com/gzwxh/dbx-jumpserver/tree/v0.1.2",
+  "targets": [
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/gzwxh/dbx-jumpserver/releases/download/v0.1.2/io.github.misaka10091.jumpserver-0.1.2-darwin-x64.dbxp",
+      "sha256": "6d7bcfc45c86b5be9f8b3676d3bd0bc76941e625ea2727ff61b1b99fda26134d",
+      "size": 4871413
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/gzwxh/dbx-jumpserver/releases/download/v0.1.2/io.github.misaka10091.jumpserver-0.1.2-linux-arm64.dbxp",
+      "sha256": "0fddc3dbc6a0886d73191c6380514971abb0727b9a571268f884469b540ef3dc",
+      "size": 4674745
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/gzwxh/dbx-jumpserver/releases/download/v0.1.2/io.github.misaka10091.jumpserver-0.1.2-linux-x64.dbxp",
+      "sha256": "8faffdd3607219daf30a472b71e903c9850dd18cf3fb1c76418e91e380906aa3",
+      "size": 4977939
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/gzwxh/dbx-jumpserver/releases/download/v0.1.2/io.github.misaka10091.jumpserver-0.1.2-windows-x64.dbxp",
+      "sha256": "ea20400ddc3de2730322cfa0a7dd3eb6241e16ecf9ff1be77438f9a7e1d3c9ce",
+      "size": 4895694
+    }
+  ]
+}
