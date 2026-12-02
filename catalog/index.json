@@ -323,10 +323,10 @@
     {
       "id": "cando.gameisland",
       "name": "游戏岛 Game Island",
-      "description": "十款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（1 人 + 3 AI 同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋六款亲子游戏。零网络权限，存档保存在本机。",
+      "description": "十三款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（1 人 + 3 AI 同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋 / 象棋 / 围棋 / 投矛战争九款亲子游戏。零网络权限，存档保存在本机。",
       "publisher": "cando",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/cando.gameisland/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/cando.gameisland/0.2.0/icon.svg",
       "tags": [
         "game",
         "offline",
@@ -338,8 +338,22 @@
       "source": "https://github.com/CDThings/gameisland",
       "homepage": "",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-02T04:25:55.116Z",
+          "releaseNotes": "v0.2.0 同步上游游戏岛优化：掼蛋 v2.53 适老化三轮（大字模式 cardScale + 牌面默认放大 + 牌池放大镜/顶栏双层化/轮到绿环·最新白环）+ 三款新亲子游戏（象棋 / 围棋 / 双人投矛战争，shared 同构引擎，纯函数零网络）。十三款纯离线游戏，仅 host.storage 权限。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/cando.gameisland/0.2.0/cando.gameisland-0.2.0-universal.dbxp",
+              "sha256": "0aa86eb2d53ad55882c233c4ed41b128fb469a93adf23b19a7f551a26b351037",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 129250
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-11-29T18:05:56.155Z",
@@ -358,7 +372,7 @@
       "localizations": {
         "zh-CN": {
           "name": "游戏岛",
-          "description": "十款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（人机同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋六款亲子游戏。零网络权限，存档保存在本机。"
+          "description": "十三款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（人机同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋 / 象棋 / 围棋 / 投矛战争九款亲子游戏。零网络权限，存档保存在本机。"
         }
       }
     },
