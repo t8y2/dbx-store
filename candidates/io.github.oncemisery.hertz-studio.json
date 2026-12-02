@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.oncemisery.hertz-studio",
+  "publisher": "oncemisery",
+  "version": "0.3.11",
+  "name": "Hertz Studio Standard",
+  "description": "Local-first music service and player: library scanning, native playback, playlists, word-level lyrics and an immersive 3D stage, all running on your own machine. Users who need online music must download the DBX Full edition separately: https://github.com/onceMisery/hertz-studio/releases",
+  "tags": [
+    "music",
+    "player",
+    "lyrics",
+    "audio",
+    "local-first"
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage",
+    "host.workbench"
+  ],
+  "homepage": "https://github.com/onceMisery/hertz-studio",
+  "license": "MIT",
+  "localizations": {
+    "zh-CN": {
+      "name": "Hertz Studio Standard",
+      "description": "本地优先的音乐服务与播放器：曲库扫描、原生出声、歌单、逐字歌词与沉浸式 3D 舞台，全部跑在你自己的机器上。Standard 版不编译任何商业音乐平台的协议与账号。 需要在线音乐的需要自行下载 DBX Full 版本：https://github.com/onceMisery/hertz-studio/releases"
+    }
+  },
+  "icon": "https://raw.githubusercontent.com/onceMisery/hertz-studio/hertz-plugin-standard-v0.3.11/plugin/assets/plugin.svg",
+  "source": "https://github.com/onceMisery/hertz-studio/tree/hertz-plugin-standard-v0.3.11",
+  "releaseNotes": "## Hertz Studio DBX Standard 0.3.11\n\n正式版本号 `0.3.11`，源码基线为 GitHub master 最新提交 [`29459985`](https://github.com/onceMisery/hertz-studio/commit/29459985504face7f352d6ba947d8f440172a805)。该提交在独立版 0.3.11（`2a619b6`）之后，额外包含播放页统一沉浸双栏、队列页重做与设置高级分组等 UI 更新。这是 DBX 商店的未签名候选，签名由 DBX 侧维护者完成。\n\n### 安装\n\n需要 DBX `>= 0.6.35`。下载对应平台的 `.dbxp`，从 DBX 插件管理中安装。插件 ID 为 `io.github.oncemisery.hertz-studio`。\n\n| 平台 | 文件 |\n| --- | --- |\n| Windows x64 | `io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp` |\n| Linux x64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp` |\n| Linux arm64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp` |\n| macOS x64 | `io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp` |\n| macOS Apple Silicon | `io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp` |\n\n### 本次更新（商店 0.3.7 → 0.3.11）\n\n- **音质管线**：新增合格品质管线与输出控制，固定 EQ 过渡更平滑，预览与响度对比采用不可变源。\n- **播放页**：统一沉浸双栏版面（左封套 / 右歌词），顶栏可切换「艺术封套 / 黑胶唱盘」与「双语注释」，窄屏保留封面 / 歌词页签。\n- **队列页**：新增「正在播放」卡（封面 / 进度 / 上下首），行内补封面、当前行电平条与悬停移出，头部加入随机播放队列。\n- **播放栏与侧栏**：播放栏精简并补齐设置分类，侧栏与内容页重做，修复沉浸歌词滚动与定位。\n- **设置**：「高级外观与设备」与「专业」拆成分块卡片，六段 EQ 折叠面板与频段网格重排。\n- **播客与阅读**：播客默认搜索、阅读全文。\n- **应用内更新**：独立版支持检查、下载与安装更新（不影响插件形态）。\n\nStandard 保留本地 / WebDAV、Jamendo、ccMixter 与公开播客；Jamendo 需要用户配置自己的 client_id。\n\n插件自带 `bin/dbx-plugin-hertz`，通过 stdio JSON-RPC 与宿主通信。本 Release 提供五个平台的未签名候选及 `release-candidates.json`，DBX Store 上架还需要维护者审核和签名。\n\n验证：由 release dbx plugin 工作流构建五个目标。本次为未签名候选，不证明真实商店签名、净系统安装或全部宿主图形界面旅程。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/onceMisery/hertz-studio/releases/download/hertz-plugin-standard-v0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp",
+      "sha256": "67eca1a8c93ae32fa28b84678401a4ce9cdfe1f420f96d053c7f4d26b6ef8685",
+      "size": 15561536
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/onceMisery/hertz-studio/releases/download/hertz-plugin-standard-v0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp",
+      "sha256": "9942f39b5f7675feb1a3fc9458f4e6b26f35fd13d31518d8b95f5aed8bf2c20d",
+      "size": 16751633
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/onceMisery/hertz-studio/releases/download/hertz-plugin-standard-v0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp",
+      "sha256": "1afc1f54db89f4700caa2e057c7443fd0845a720ddc5940aca8da9b97bcbe6fe",
+      "size": 17385489
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/onceMisery/hertz-studio/releases/download/hertz-plugin-standard-v0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp",
+      "sha256": "fd5e0ab56972cfc289aa2294de261c223a7e05b761c7a25aa48ae90f608726ec",
+      "size": 17685776
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/onceMisery/hertz-studio/releases/download/hertz-plugin-standard-v0.3.11/io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp",
+      "sha256": "b611c6e4683d1c70288afe8b9040fb24010cf08ca24c56d5d554f921e632e8e9",
+      "size": 15342178
+    }
+  ]
+}
