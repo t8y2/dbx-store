@@ -16012,7 +16012,7 @@
       "description": "Local-first music service and player: library scanning, native playback, playlists, word-level lyrics and an immersive 3D stage, all running on your own machine. Users who need online music must download the DBX Full edition separately: https://github.com/onceMisery/hertz-studio/releases",
       "publisher": "oncemisery",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.7/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/icon.svg",
       "tags": [
         "music",
         "player",
@@ -16025,11 +16025,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/onceMisery/hertz-studio/tree/hertz-plugin-standard-v0.3.7",
+      "source": "https://github.com/onceMisery/hertz-studio/tree/hertz-plugin-standard-v0.3.11",
       "homepage": "https://github.com/onceMisery/hertz-studio",
       "license": "MIT",
-      "latestVersion": "0.3.7",
+      "latestVersion": "0.3.11",
       "versions": [
+        {
+          "version": "0.3.11",
+          "releasedAt": "2026-12-03T08:43:13.003Z",
+          "releaseNotes": "## Hertz Studio DBX Standard 0.3.11\n\n正式版本号 `0.3.11`，源码基线为 GitHub master 最新提交 [`29459985`](https://github.com/onceMisery/hertz-studio/commit/29459985504face7f352d6ba947d8f440172a805)。该提交在独立版 0.3.11（`2a619b6`）之后，额外包含播放页统一沉浸双栏、队列页重做与设置高级分组等 UI 更新。这是 DBX 商店的未签名候选，签名由 DBX 侧维护者完成。\n\n### 安装\n\n需要 DBX `>= 0.6.35`。下载对应平台的 `.dbxp`，从 DBX 插件管理中安装。插件 ID 为 `io.github.oncemisery.hertz-studio`。\n\n| 平台 | 文件 |\n| --- | --- |\n| Windows x64 | `io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp` |\n| Linux x64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp` |\n| Linux arm64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp` |\n| macOS x64 | `io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp` |\n| macOS Apple Silicon | `io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp` |\n\n### 本次更新（商店 0.3.7 → 0.3.11）\n\n- **音质管线**：新增合格品质管线与输出控制，固定 EQ 过渡更平滑，预览与响度对比采用不可变源。\n- **播放页**：统一沉浸双栏版面（左封套 / 右歌词），顶栏可切换「艺术封套 / 黑胶唱盘」与「双语注释」，窄屏保留封面 / 歌词页签。\n- **队列页**：新增「正在播放」卡（封面 / 进度 / 上下首），行内补封面、当前行电平条与悬停移出，头部加入随机播放队列。\n- **播放栏与侧栏**：播放栏精简并补齐设置分类，侧栏与内容页重做，修复沉浸歌词滚动与定位。\n- **设置**：「高级外观与设备」与「专业」拆成分块卡片，六段 EQ 折叠面板与频段网格重排。\n- **播客与阅读**：播客默认搜索、阅读全文。\n- **应用内更新**：独立版支持检查、下载与安装更新（不影响插件形态）。\n\nStandard 保留本地 / WebDAV、Jamendo、ccMixter 与公开播客；Jamendo 需要用户配置自己的 client_id。\n\n插件自带 `bin/dbx-plugin-hertz`，通过 stdio JSON-RPC 与宿主通信。本 Release 提供五个平台的未签名候选及 `release-candidates.json`，DBX Store 上架还需要维护者审核和签名。\n\n验证：由 release dbx plugin 工作流构建五个目标。本次为未签名候选，不证明真实商店签名、净系统安装或全部宿主图形界面旅程。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp",
+              "sha256": "463040c38d759b050ac7c3b710ab51c55edc6b34ed86c7588f0c61f12b02e3c2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15578095
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp",
+              "sha256": "a399649000d4ed64788dcfb8d18883eef29ccf8db04e29f198bd7d47d2406f06",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16768190
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp",
+              "sha256": "49135826c06687fd2dd65865cacb64d8109b6484a90af53cb3275927213968a9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17402048
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp",
+              "sha256": "33bbe3fde4a4c07940397c513b4779728fa8bb35f0be517ae220c6c11f31572c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17702332
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp",
+              "sha256": "3ad7a6559ea80703ce485c86e303b83c875e4e06e9cc5c07702a6403515a00e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15358741
+            }
+          ]
+        },
         {
           "version": "0.3.7",
           "releasedAt": "2026-11-23T07:23:37.452Z",
