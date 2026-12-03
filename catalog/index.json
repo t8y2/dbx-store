@@ -2127,7 +2127,7 @@
       "description": "HTTP and gRPC API testing workbench for DBX.",
       "publisher": "jlian",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/icon.svg",
       "tags": [
         "api",
         "http",
@@ -2137,11 +2137,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.4",
+      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.5",
       "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
       "license": "MIT",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-03T08:28:58.775Z",
+          "releaseNotes": "新增\n- 支持 WebSocket 请求：连接、发送、接收、断开，自定义握手头与子协议，消息时间线按方向、序号与大小展示。\n- 支持 SSE 事件流：按 event / id / retry / 多行 data 逐条展示，可随时终止。\n- 请求期望事件流、服务端却返回普通响应时给出说明，不再静默按 HTTP 展示。\n- 接口列表支持按名称搜索，命中结果截取上下文。\n- 流式响应时间线支持清空已显示的消息。\n- gRPC 流式会话采集并展示响应 header 与 trailer。\n\n调整\n- 导出弹窗只允许勾选 HTTP 请求，WS 与 gRPC 展示但不可选。\n- WS 地址栏回车在已连接时改为重连到新地址，断开仍由按钮承担。\n- request/cancel 对已建立的长连接按「用户主动终止」收尾。\n- 统一操作按钮图标与取消文案。\n\n修复\n- 修复切换请求或关闭工作台时长连接残留、并发名额被占满的问题。\n- 修复 gRPC 建流期间切换方法后流无人认领。\n- 修复关闭标签页时 gRPC 会话未断开。\n- 修复流式请求的拨号与 TLS 握手超时不受超时设置约束。\n- 修复并发调整推送超时时队列的数据竞争。\n- 修复初始化完成后切换语言未刷新翻译。\n- 修复输入法回车误触发命令、追加行后焦点丢失。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-arm64.dbxp",
+              "sha256": "732bd4d8c3cbbd9ddc2c603ed896731a513f5c61314902396a6b51d571ee0393",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10587183
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-x64.dbxp",
+              "sha256": "f4006b84fd0399c1aee86bbf78f4f1db29747816fd9a9949ad8f5965b722c3f6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11055851
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-arm64.dbxp",
+              "sha256": "0a77f6a1e5c0d5c11d5c644c7dabcf0fc941e6ea3e0da97187020625896cb184",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10508587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-x64.dbxp",
+              "sha256": "c9710b7dab902cc36c81275be9c7ea7607ac37dab7462882c2a123053dba024b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11168170
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-windows-x64.dbxp",
+              "sha256": "ff0d6556603381bd0f3648985468ff91356e0d438975bdde5a56f609c256e7fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11312994
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-12-01T12:55:06.438Z",
