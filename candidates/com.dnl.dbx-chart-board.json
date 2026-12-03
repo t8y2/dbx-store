@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "com.dnl.dbx-chart-board",
+  "publisher": "dnl",
+  "version": "0.2.1",
+  "name": "ChatBoard",
+  "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
+  "icon": "https://raw.githubusercontent.com/linCoder96/dbx-chart-board/v0.2.1/assets/plugin.svg",
+  "tags": ["dashboard", "visualization", "ai", "mcp"],
+  "permissions": ["host.connections:read", "host.data:read", "host.storage", "host.ai"],
+  "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
+  "homepage": "https://github.com/linCoder96/dbx-chart-board",
+  "license": "Apache-2.0",
+  "releaseNotes": "ChatBoard 0.2.1: session result cache with diff rendering (no full re-query on board switch), optional per-board auto refresh, per-card PNG export, drag-to-place card layout, 7 MCP tools (idempotent add_card; new update_card/create_board/rename_board/remove_board), card health feedback so agents can self-check and repair, and in-place result-view onboarding when no board matches the query connection. Cards still bind strictly to the result connection.\n\nNew: Chat mode in the card dialog uses the host AI (default model) to generate a read-only SQL statement from a plain-language description, filled back into the SQL box for review before running.\n\nStore note: 0.2.1 adds the host.ai permission. It is used only by the optional Chat mode to call ai.listModels / ai.generateText. The host asks for confirmation before every generation, and the plugin receives plain text only (no tools, no file writes, no credentials). SQL execution still goes through host.data:read with per-connection consent.",
+  "localizations": {
+    "zh-CN": {
+      "name": "对话图表看板",
+      "description": "用对话直接生成图表的 DBX 看板插件：对 Agent 说一句话，即通过 MCP 把查询结果变成可保存的数据卡片。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.1/com.dnl.dbx-chart-board-0.2.1-darwin-arm64.dbxp",
+      "sha256": "2f462b49b536b4a5d6fa51e01071f57d92bec94e335dcbc5654558a866b0484b",
+      "size": 40734255
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.1/com.dnl.dbx-chart-board-0.2.1-linux-x64.dbxp",
+      "sha256": "db1f8a278ea67ac5e12c5f48a6fcbf07f967cfe7e5395075ef9aa78fc62efd4b",
+      "size": 51742771
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.1/com.dnl.dbx-chart-board-0.2.1-windows-x64.dbxp",
+      "sha256": "b5f48d677542880b9df360cf891024231fce0a486ae4ff53771ae34c1fac4214",
+      "size": 54833869
+    }
+  ]
+}
