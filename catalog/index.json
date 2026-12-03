@@ -3953,24 +3953,38 @@
     {
       "id": "com.naivemap.dbx-postgis-raster-viewer",
       "name": "PostGIS Raster Viewer",
-      "description": "Raster result view for PostGIS: client-side WKB decode, image rendering, pixel-value grid and per-band statistics.",
+      "description": "Raster view for PostGIS: client-side WKB decode, image rendering, pixel-value grid, per-band statistics and histograms.",
       "publisher": "naivemap",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/icon.svg",
       "tags": [
         "raster",
         "postgis"
       ],
       "permissions": [
-        "host.workbench",
+        "host.connections:read",
         "host.data:read",
-        "host.connections:read"
+        "host.workbench"
       ],
-      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.1.0",
+      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-03T08:33:58.326Z",
+          "releaseNotes": "Added band histograms and a custom contrast stretch option.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/com.naivemap.dbx-postgis-raster-viewer-0.2.0-universal.dbxp",
+              "sha256": "a5dc8f738a9cf29f60e7c3a48aa01eb9a2ed5425eb518760e0e2bc6c6828c472",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 53227
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-27T03:54:10.955Z",
