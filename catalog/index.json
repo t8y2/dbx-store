@@ -4011,7 +4011,7 @@
         "host.data:read",
         "host.workbench"
       ],
-      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
+      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.2.0",
       "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "license": "MIT",
       "latestVersion": "0.2.0",
@@ -18449,7 +18449,7 @@
         "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus",
+      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.1",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
       "latestVersion": "0.4.1",

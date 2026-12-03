@@ -17,7 +17,7 @@
     "host.events",
     "host.storage"
   ],
-  "source": "https://github.com/xinmengzou/dbx-plugin-s3plus",
+  "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.1",
   "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
   "license": "Apache-2.0",
   "latestVersion": "0.4.1",
