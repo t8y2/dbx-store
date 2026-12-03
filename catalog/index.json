@@ -2127,7 +2127,7 @@
       "description": "HTTP and gRPC API testing workbench for DBX.",
       "publisher": "jlian",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/icon.svg",
       "tags": [
         "api",
         "http",
@@ -2137,11 +2137,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.4",
+      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.5",
       "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
       "license": "MIT",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-03T08:28:58.775Z",
+          "releaseNotes": "新增\n- 支持 WebSocket 请求：连接、发送、接收、断开，自定义握手头与子协议，消息时间线按方向、序号与大小展示。\n- 支持 SSE 事件流：按 event / id / retry / 多行 data 逐条展示，可随时终止。\n- 请求期望事件流、服务端却返回普通响应时给出说明，不再静默按 HTTP 展示。\n- 接口列表支持按名称搜索，命中结果截取上下文。\n- 流式响应时间线支持清空已显示的消息。\n- gRPC 流式会话采集并展示响应 header 与 trailer。\n\n调整\n- 导出弹窗只允许勾选 HTTP 请求，WS 与 gRPC 展示但不可选。\n- WS 地址栏回车在已连接时改为重连到新地址，断开仍由按钮承担。\n- request/cancel 对已建立的长连接按「用户主动终止」收尾。\n- 统一操作按钮图标与取消文案。\n\n修复\n- 修复切换请求或关闭工作台时长连接残留、并发名额被占满的问题。\n- 修复 gRPC 建流期间切换方法后流无人认领。\n- 修复关闭标签页时 gRPC 会话未断开。\n- 修复流式请求的拨号与 TLS 握手超时不受超时设置约束。\n- 修复并发调整推送超时时队列的数据竞争。\n- 修复初始化完成后切换语言未刷新翻译。\n- 修复输入法回车误触发命令、追加行后焦点丢失。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-arm64.dbxp",
+              "sha256": "732bd4d8c3cbbd9ddc2c603ed896731a513f5c61314902396a6b51d571ee0393",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10587183
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-x64.dbxp",
+              "sha256": "f4006b84fd0399c1aee86bbf78f4f1db29747816fd9a9949ad8f5965b722c3f6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11055851
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-arm64.dbxp",
+              "sha256": "0a77f6a1e5c0d5c11d5c644c7dabcf0fc941e6ea3e0da97187020625896cb184",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10508587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-x64.dbxp",
+              "sha256": "c9710b7dab902cc36c81275be9c7ea7607ac37dab7462882c2a123053dba024b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11168170
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-windows-x64.dbxp",
+              "sha256": "ff0d6556603381bd0f3648985468ff91356e0d438975bdde5a56f609c256e7fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11312994
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-12-01T12:55:06.438Z",
@@ -3911,24 +3953,38 @@
     {
       "id": "com.naivemap.dbx-postgis-raster-viewer",
       "name": "PostGIS Raster Viewer",
-      "description": "Raster result view for PostGIS: client-side WKB decode, image rendering, pixel-value grid and per-band statistics.",
+      "description": "Raster view for PostGIS: client-side WKB decode, image rendering, pixel-value grid, per-band statistics and histograms.",
       "publisher": "naivemap",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/icon.svg",
       "tags": [
         "raster",
         "postgis"
       ],
       "permissions": [
-        "host.workbench",
+        "host.connections:read",
         "host.data:read",
-        "host.connections:read"
+        "host.workbench"
       ],
-      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.1.0",
+      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-03T08:33:58.326Z",
+          "releaseNotes": "Added band histograms and a custom contrast stretch option.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/com.naivemap.dbx-postgis-raster-viewer-0.2.0-universal.dbxp",
+              "sha256": "a5dc8f738a9cf29f60e7c3a48aa01eb9a2ed5425eb518760e0e2bc6c6828c472",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 53227
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-27T03:54:10.955Z",
@@ -4146,29 +4202,52 @@
     {
       "id": "com.object.browser",
       "name": "Object Storage",
-      "description": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, AWS S3, R2, COS, OBS, B2...). Server-side pagination with list virtualization, chunked upload, presigned URL sharing, file preview (Office / 3D / HTML / Markdown), transfer task center with failed-download retry, and multi-select batch delete / download / copy / move.",
+      "description": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, AWS S3, R2, COS, OBS, B2...). Server-side pagination with list virtualization, chunked upload, presigned URL sharing, file preview, multi-select batch operations, connection-level object prefix, and MCP tools for AI agents.",
       "publisher": "huangqiang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.4.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/icon.svg",
       "tags": [
         "storage",
         "oss",
         "s3",
         "minio",
         "object-storage",
-        "browser"
+        "browser",
+        "mcp",
+        "ai-tools"
       ],
       "permissions": [
-        "host.events",
-        "host.filesystem",
+        "host.workbench",
         "host.storage",
-        "host.workbench"
+        "host.events",
+        "host.filesystem"
       ],
-      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.4.0",
+      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
       "homepage": "https://github.com/huangqiang008/dbx-object-storage",
       "license": "MIT",
-      "latestVersion": "1.4.4",
+      "latestVersion": "1.6.0",
       "versions": [
+        {
+          "version": "1.6.0",
+          "releasedAt": "2026-12-03T08:19:10.770Z",
+          "releaseNotes": "v1.6.0: MCP tool bridge with 12 tools (browse/read/write/full) for DBX built-in AI and external dbx-mcp clients; connection-level object prefix for RAM sub-account subfolder permissions; oss_search pagination with next_marker. Requires DBX >= 0.6.57 for the mcp contribution.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/com.object.browser-1.6.0-darwin-arm64.dbxp",
+              "sha256": "1653696411f3d9b25bcc88a027e4e2d342e3a4eca3795da7f7c3d9076a422575",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7991768
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/com.object.browser-1.6.0-windows-x64.dbxp",
+              "sha256": "cb681b384d526a341c9d14b0edba24199d2e075ebf1083797b5ceb87b052d960",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8483305
+            }
+          ]
+        },
         {
           "version": "1.4.4",
           "releasedAt": "2026-11-23T06:47:43.569Z",
@@ -4285,7 +4364,7 @@
       "localizations": {
         "zh-CN": {
           "name": "对象存储",
-          "description": "阿里云 OSS 与 S3 兼容服务（MinIO、AWS S3、R2、COS、OBS、B2 等）通用对象存储浏览器。服务端分页 + 列表虚拟化、分片上传、预签名链接分享、文件预览（Office / 3D / HTML / Markdown）、传输任务中心（失败下载一键重试）、多选批量删除/下载/复制/移动。"
+          "description": "通用对象存储浏览器：支持阿里云 OSS 与 S3 兼容服务（MinIO、AWS S3、R2、COS、OBS、B2 等）。大目录服务端分页、分片上传、预签名分享、文件预览、多选批量操作、连接级对象前缀，并向 AI 贡献 MCP 工具。"
         }
       }
     },
@@ -5753,10 +5832,10 @@
     {
       "id": "com.zsky1.apifox",
       "name": "apifox-polaris-api",
-      "description": "apifox (com.zsky1.apifox) — a community fork of an upstream polaris-api derivative with read-only pull of Apifox API tree and environments (never writes back to Apifox). It is not an update to the upstream plugin; version numbers are a separate line. It keeps upstream's native reqwest sidecar but drops the multi-tab workbench in favour of a file-first .http editor: the .http / .rest file on disk is the only source of truth (a wpa-workspace.json next to it decides which files are mounted), so the same file opened in IDEA, VS Code or DBX holds the same requests. In-place source editing with syntax highlighting, JSON folding, a request outline and autosave (atomic write, per-request paragraph replacement — the rest of the file is never rewritten, and a concurrent external edit aborts the save instead of clobbering it). One-click ▶ per request; per-interface call history in _history/ and full request/response snapshots in _results/ (10 per interface, older ones rotated); multipart/form-data bodies with byte-exact file parts; streamed text/event-stream (SSE) responses and WebSocket sessions in the same tab as HTTP. Pre-request and post-response scripts (Apifox / Postman style pm.*, CryptoJS, pm.test) run inside the sidecar's embedded QuickJS, never in the UI iframe, with a deliberately narrow API: no network, no filesystem, no process access.",
+      "description": "apifox-polaris-api (com.zsky1.apifox) is a DBX API client built around one idea: the .http file on disk is the only source of truth. Requests go out through a local Rust sidecar (reqwest), so there are no browser CORS, mixed-content or forbidden-header limits.\n\nWork with requests: the sidebar is a folder -> .http file -> ### request tree; mount files from the sidebar or drag them into the window; edit as a form or in place in the .http source with highlighting and autosave. Click the green play button to send one request, \"run all\" to execute a file in order with response chaining, or stop to really abort. multipart/form-data forms, SSE streams and WebSocket sessions live in the same tab. Each call is recorded in _history/ (last 10 per request) with a full request/response snapshot in _results/ (last 10 per request).\n\nOrganize: drag a request onto another folder or .http file, or drag it up/down to reorder; the edit dialog renames and picks a target folder/file in one step. The whole source segment - comments, identity lines and scripts - travels unchanged.\n\nApifox is read-only: open the Apifox panel, enter Project ID and Access Token, test the connection, then pull. The plugin merges the API tree, internal list and OpenAPI export into local Apifox-*.http files; local edits never write back to Apifox, and requests moved out are remembered so a re-pull does not duplicate them.\n\nPre/post scripts live in the .http file and run in the sidecar's embedded QuickJS (pm.*, CryptoJS, pm.test); they have no network, filesystem or process access, and their logs appear in the Scripts tab. Variables come from @name lines and http-client.env.json / private env files.\n\nA community fork of polaris-api (Apache-2.0); independent since 0.3.0, with upstream attribution in NOTICE.",
       "publisher": "zsky1",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/icon.svg",
       "tags": [
         "http",
         "api",
@@ -5774,8 +5853,50 @@
       "source": "https://github.com/zsky1/apifox-polaris-api",
       "homepage": "https://github.com/zsky1/apifox-polaris-api",
       "license": "Apache-2.0",
-      "latestVersion": "1.1.3",
+      "latestVersion": "1.1.5",
       "versions": [
+        {
+          "version": "1.1.5",
+          "releasedAt": "2026-12-03T08:12:45.820Z",
+          "releaseNotes": "1.1.5 — 重写 README 与商店介绍：不再照搬上游文案，改成按功能和操作直接说明「现在能做什么、怎么上手」。插件功能与 1.1.4 完全相同，没有行为变更；因商店详情展示的是元数据里的介绍，故发此版本让新介绍生效。\n\nEnglish: 1.1.5 rewrites the README and the store description: instead of copying the upstream text, both now describe what the plugin actually does and how to use it. Plugin behaviour is identical to 1.1.4 — no functional change. A new version is needed only because the marketplace shows the description from the listing metadata.\n\n1.1.4 — 接口可以移动到其它文件夹（其它 .http 文件）。点接口行的 ✎ 弹窗里新增「目标文件夹 / 文件」下拉，选好即改名并搬移；也可以直接把接口拖到别的文件夹头或别的文件里，同文件内照旧拖动调顺序。搬移走的是整段原文（含手写注释、空行、@interface_id、脚本），不重新序列化；搬出 Apifox-*.http 的接口会记一份墓碑，下次从 Apifox 拉取时跳过它，不会重复出现。\n\n1.1.3 — 新增「前置 / 后置脚本」，并修掉 1.1.1 起每个请求都报「请求失败：r is not defined」的界面 bug。1.1.1 / 1.1.2 只是本地自测构建，没有对外发布，所以商店版本从 1.1.0 直接到 1.1.3。\n\n前置 / 后置脚本：\n- 请求编辑区新增「前置脚本 / 后置脚本」两个标签，正文随 .http 文件保存（前置 `{% ... %}` 写在请求行之前，后置 `> {% ... %}` 写在 Body 之后）。\n- 脚本在 sidecar 内嵌的 QuickJS 里执行，UI iframe 不 eval 任何用户代码（沙箱 CSP 仍然禁 eval）。\n- 兼容 Apifox / Postman 的常用写法：pm.request.url / .method / .body / .body.raw、pm.request.headers.get / upsert / set / add / remove、pm.response.code / .status / .text / .json()、pm.globals / pm.environment / pm.variables 读写、CryptoJS.MD5 / SHA1 / SHA256 / HmacMD5 / HmacSHA256（含 enc.Hex / enc.Base64）、require('crypto-js')、client.test / pm.test / pm.expect、console.log。\n- 前置脚本可以改写 URL、请求头、正文，并把变量写回（globals 常驻插件状态，environment 写回 http-client.env.json）；后置脚本可以断言、读响应，结果列在响应区「脚本」标签里（日志 / 断言 / 错误，报错带行号与对应源码行）。\n- 沙箱刻意做窄：没有网络、没有文件与进程访问、没有 Promise / 异步，只有上面这些 API；脚本抛错只记录，不阻断请求（前置报错时请求按原文照发，界面会明确提示）。\n\n修复：\n- 请求成功后界面抛 ReferenceError: r is not defined，把已经拿到的响应丢掉并显示「请求失败」（1.1.1 / 1.1.2 引入的界面作用域 bug）。\n- pm.request.body.raw 取不到正文、headers.upsert({key, value}) 被当成字符串等脚本兼容问题。\n- 新增 tools/send-path.test.mjs：把发送链路抽到 node:vm 里真跑一遍，防止同类回归。\n\n衍生关系与署名（与 1.1.0 相同，未变更）：本插件是社区 fork，基于 nianshengmei/warren-polaris-api v1.0.0（其上游为 misxzaiz/polaris-api v0.2.0，两者均为 Apache-2.0），上游版权与改动清单见包内 NOTICE；使用独立插件 ID、可执行文件、存储键、事件名与默认目录，与上游插件互不覆盖。\n\nEnglish: 1.1.3 adds pre-request / post-response scripts (Apifox / Postman style pm.* and CryptoJS) executed inside the sidecar's embedded QuickJS — the UI never evals user code — and fixes the UI scoping bug that made every request report \"r is not defined\" after it had already been sent. 1.1.1 and 1.1.2 were local-only builds, so the store goes 1.1.0 -> 1.1.3.\n\nFork provenance (unchanged since 1.1.0): a community fork based on nianshengmei/warren-polaris-api v1.0.0, itself derived from misxzaiz/polaris-api v0.2.0 (both Apache-2.0); upstream copyright and the list of changes are in the packaged NOTICE. Separate plugin ID, binary, storage keys, event names and default directories.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-darwin-arm64.dbxp",
+              "sha256": "a5b6571474d84813f3e925fe087ab364e430cfcef9615a57aaa889d7612a218d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2417955
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-darwin-x64.dbxp",
+              "sha256": "bcbe1efdd862520fc0942c5d8a4b17d9f54d1963e5293f094e4ed54edabfb966",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2578786
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-linux-arm64.dbxp",
+              "sha256": "68e4aca68f075769d2286e40d67da974a1c68266ad10d97363a2c6d85e9a5d80",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2592222
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-linux-x64.dbxp",
+              "sha256": "b433eecd27e5c0838ac1c2a94ddb537aaae4dd9e9f5aafd5713ca40aae79289c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2707525
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-windows-x64.dbxp",
+              "sha256": "b22afd8daac7232417ea7f6f13a77ba8ba7a9240536c405510f30f13a5116c2d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2662404
+            }
+          ]
+        },
         {
           "version": "1.1.3",
           "releasedAt": "2026-12-01T13:19:22.308Z",
@@ -5864,7 +5985,7 @@
       "localizations": {
         "zh-CN": {
           "name": "apifox-polaris-api",
-          "description": "apifox（com.zsky1.apifox）——在上游 fork 之上支持从 Apifox 只读拉取接口树与环境的 API 请求客户端（不回写 Apifox）；不是上游插件的新版本，版本号独立演进。保留上游的 Rust reqwest sidecar，但把多 tab 工作台换成「文件即真源」的 .http 编辑器：磁盘上的 .http / .rest 文件是唯一真源（同目录的 wpa-workspace.json 只决定挂载哪些文件），同一份文件在 IDEA、VS Code、DBX 里看到的是同一批请求。原位源码编辑：语法高亮、JSON 折叠、请求目录、自动保存（原子写、按请求段落替换，不整文件重写；外部改过就放弃本次保存而不是覆盖）。每个请求左侧 ▶ 一点即发；按接口记录调用历史（_history/，每接口最近 10 条）与完整请求/响应快照（_results/，每接口最近 10 份，更早的轮转）；multipart/form-data 支持原样字节的文件分片；SSE 流式响应与 WebSocket 会话和 HTTP 共用同一个 tab；前置 / 后置脚本（Apifox 写法：pm.request / pm.response / CryptoJS / pm.test）在 sidecar 内嵌的 QuickJS 里执行，UI 不 eval 任何用户代码，只提供受限 API（无网络、无文件、无进程）。"
+          "description": "apifox-polaris-api（com.zsky1.apifox）——把磁盘上的 .http 文件当作唯一真源的 DBX API 请求客户端；请求由本机 Rust sidecar（reqwest）发出，没有浏览器的 CORS / 混合内容 / 禁发头限制。\n\n侧栏就是「文件夹 → .http 文件 → ### 接口」目录：从侧栏挂载文件或把文件拖进窗口；既能填表单，也能直接改 .http 源码（高亮 + 自动保存）。点请求左侧的 ▶ 发一条，工具条「▶▶ 全部运行」顺序跑整个文件并支持前序响应引用，运行中「■ 停止」会真断连接。multipart 表单、SSE 流式响应、WebSocket 长连接都在同一个 tab；每次调用记进 _history/（每接口 10 条），完整快照存 _results/（每接口 10 份）。\n\n接口位置随便调：拖到别的文件夹 / .http 文件里，或在同一个文件里上下拖调顺序；点 ✎ 可以一边改名一边选目标文件夹 / 文件。搬移时注释、身份行、脚本整段原样保留。\n\nApifox 只读：点侧栏「⇅ Apifox」填 Project ID 和 Access Token，测试连接后拉取；插件从接口树、内部列表、OpenAPI 导出三处择优写成 Apifox-*.http，本地改动绝不回写 Apifox，搬出去的接口下次拉取不会重复出现。\n\n前置 / 后置脚本写在 .http 里，由 sidecar 内嵌 QuickJS 执行（pm.* / CryptoJS / pm.test），无网络、无文件、无进程访问，日志在响应区「脚本」标签；变量来自 @name 与 http-client.env.json。\n\n本项目是 polaris-api 的社区 fork（Apache-2.0），自 0.3.0 起独立演进，上游署名见 NOTICE。"
         }
       }
     },
@@ -18225,10 +18346,10 @@
     {
       "id": "io.github.xinmengzou.s3plus",
       "name": "S3 Browser Plus",
-      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser: share links as signed or permanent direct URLs, plus upload, preview, and connection enhancements.",
+      "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser: browse buckets and objects with folder trees and prefix search, upload files, folders, and clipboard images, download singly or as ZIP, preview text, media, and archives in a slide-in details drawer, manage rename, delete, and version history, inspect bucket info, and share links as signed or permanent direct URLs. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, and other S3-compatible services.",
       "publisher": "xinmengzou",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -18241,11 +18362,60 @@
         "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.0",
+      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.1",
       "versions": [
+        {
+          "version": "0.4.1",
+          "releasedAt": "2026-12-03T08:36:18.947Z",
+          "releaseNotes": "Object preview is now an Aliyun-console-style details drawer instead of a fixed side pane: it slides over a full-width object list, opens from the row details button, double-click, context menu, or the toolbar, closes via the X button, an outside click, or Escape, and offers previous/next navigation across the listed files. Inside the drawer the file name, the bucket-less relative path, and the ETag are one-click copyable, a 24-hour presigned link can be quick-copied without opening the share dialog, and download, share, version history, rename, and delete sit at the bottom. Breadcrumbs now read s3://bucket/path — the redundant S3 root node is gone and bucket-pinned connections show the bucket name immediately. The Share dialog no longer breaks its layout on very long object names (wider dialog, two-line name clamp, no horizontal scrolling), and the 'Public URL base' connection field is renamed 'Custom domain' with a clearer description.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-darwin-arm64.dbxp",
+              "sha256": "dbba58a87656fe4facd83b973b359f73f2ba37bc8d36449d3251fc7946f50210",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6501043
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-darwin-x64.dbxp",
+              "sha256": "d327b5806c70d040d0b016d08324bec3f8741d260e5113c6d93ad7a68cdd5cec",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6853818
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-linux-arm64.dbxp",
+              "sha256": "2f16aa865aced313213367da51f8d7199ccc5e8b03d2e4a1700fcee2bc0beb21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6410432
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-linux-x64.dbxp",
+              "sha256": "c5bd2f2e55d56a2434c4ca43a40e7e2c76936c72eafdbfd521d9ff6165ffad1c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6860445
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-windows-arm64.dbxp",
+              "sha256": "ede6b000c9bf3afed298f361cd76e533e033c2e750d040668fe7684b04479be2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6377395
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-windows-x64.dbxp",
+              "sha256": "df35a32e0476b0e3172d217ce67986f1ea46e70a91f7cf23a5b8ffb9bc78817f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6866996
+            }
+          ]
+        },
         {
           "version": "0.4.0",
           "releasedAt": "2026-12-01T12:54:41.448Z",
@@ -18397,7 +18567,7 @@
       "localizations": {
         "zh-CN": {
           "name": "S3 Browser Plus",
-          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：分享支持签名链接与永久直链，上传、预览与连接表单持续增强。"
+          "description": "S3 兼容对象存储浏览器，S3 Browser 社区增强版：目录树与前缀搜索浏览桶和对象，上传文件、文件夹与剪贴板图片，单文件或 ZIP 打包下载，以侧滑详情抽屉预览文本、媒体与归档，重命名、删除与版本历史管理，只读桶信息，分享支持签名链接与永久直链。兼容 AWS S3、阿里云 OSS、腾讯云 COS、Cloudflare R2、MinIO 等 S3 兼容服务。"
         }
       }
     },
