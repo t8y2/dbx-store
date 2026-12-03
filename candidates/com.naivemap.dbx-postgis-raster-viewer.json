@@ -15,7 +15,7 @@
     "host.data:read",
     "host.workbench"
   ],
-  "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
+  "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.2.0",
   "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
   "license": "MIT",
   "releaseNotes": "Added band histograms and a custom contrast stretch option.",
