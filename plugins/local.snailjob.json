@@ -1,0 +1,42 @@
+{
+  "id": "local.snailjob",
+  "name": "SnailJob",
+  "description": "Manage SnailJob schedules, workflows, retries and alerts in DBX. Inspect execution logs and monitor nodes from the workbench or through DBX MCP.",
+  "publisher": "wuyunkang",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/wuyunkang/dbx-snailjob/v0.2.2/assets/snailjob.svg",
+  "tags": [
+    "snailjob",
+    "scheduler",
+    "workflow",
+    "monitoring",
+    "mcp"
+  ],
+  "permissions": [],
+  "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.2",
+  "homepage": "https://github.com/wuyunkang/dbx-snailjob",
+  "license": "MIT",
+  "latestVersion": "0.2.2",
+  "versions": [
+    {
+      "version": "0.2.2",
+      "releasedAt": "2026-12-03T08:48:25.699Z",
+      "releaseNotes": "Initial DBX Store submission for Windows x64. Includes the SnailJob workbench and 64 tools for DBX MCP and built-in AI.",
+      "artifacts": [
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.2/local.snailjob-0.2.2-windows-x64.dbxp",
+          "sha256": "200b83f0e30ec9cd9fb3fb847be159f6b3c535f63595930068d607a23fa52c62",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6524900
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "SnailJob",
+      "description": "在 DBX 中管理 SnailJob 调度任务、工作流、重试和告警，通过工作台或 DBX MCP 查看执行日志、监控节点。"
+    }
+  }
+}
