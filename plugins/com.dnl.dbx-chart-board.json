@@ -4,7 +4,7 @@
   "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
   "publisher": "dnl",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/linCoder96/dbx-chart-board/v0.2.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/linCoder96/dbx-chart-board/v0.2.1/assets/plugin.svg",
   "tags": [
     "dashboard",
     "visualization",
@@ -14,12 +14,13 @@
   "permissions": [
     "host.connections:read",
     "host.data:read",
-    "host.storage"
+    "host.storage",
+    "host.ai"
   ],
-  "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.0",
+  "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
   "homepage": "https://github.com/linCoder96/dbx-chart-board",
   "license": "Apache-2.0",
-  "latestVersion": "0.2.0",
+  "latestVersion": "0.2.1",
   "versions": [
     {
       "version": "0.1.0",
@@ -60,6 +61,34 @@
           "sha256": "fcefd42b387ccdffa8052511ff61c969429b4be9c76c4c45ee4a1c6460a924cf",
           "signingKeyId": "dbx-store-release-2026",
           "size": 54824221
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "releasedAt": "2026-12-04T07:31:12.679Z",
+      "releaseNotes": "ChatBoard 0.2.1: session result cache with diff rendering (no full re-query on board switch), optional per-board auto refresh, per-card PNG export, drag-to-place card layout, 7 MCP tools (idempotent add_card; new update_card/create_board/rename_board/remove_board), card health feedback so agents can self-check and repair, and in-place result-view onboarding when no board matches the query connection. Cards still bind strictly to the result connection.\n\nNew: Chat mode in the card dialog uses the host AI (default model) to generate a read-only SQL statement from a plain-language description, filled back into the SQL box for review before running.\n\nStore note: 0.2.1 adds the host.ai permission. It is used only by the optional Chat mode to call ai.listModels / ai.generateText. The host asks for confirmation before every generation, and the plugin receives plain text only (no tools, no file writes, no credentials). SQL execution still goes through host.data:read with per-connection consent.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-darwin-arm64.dbxp",
+          "sha256": "06342cda2eb37094529d88bfd7cfe38344e9500c655af2e90349a7c9807c15be",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 40734974
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-linux-x64.dbxp",
+          "sha256": "c5f65fad7965d34a5dfaf1ec424b205ae415aa325dce2c33240520ef4805084b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 51743485
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-windows-x64.dbxp",
+          "sha256": "98abb4ade93def4f1405e064cfb3fb03fb91882b28e7b01589d3e76e34f8c88b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 54834590
         }
       ]
     }
