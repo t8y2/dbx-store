@@ -20166,6 +20166,50 @@
       }
     },
     {
+      "id": "local.archery.nativebridge",
+      "name": "Archery Native Workbench",
+      "description": "Use DBX native MySQL and Redis queries with Archery SQL review workflows. Windows x64 uses native process integration for on-demand bridge lifecycle.",
+      "publisher": "lyj5812",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/local.archery.nativebridge/0.3.4/icon.svg",
+      "tags": [
+        "Archery",
+        "MySQL",
+        "Redis",
+        "SQL review"
+      ],
+      "permissions": [
+        "host.binary",
+        "host.workbench"
+      ],
+      "source": "https://github.com/lyj5812/dbx-plugin-archery-native/tree/v0.3.4",
+      "homepage": "https://github.com/lyj5812/dbx-plugin-archery-native",
+      "license": "Apache-2.0",
+      "latestVersion": "0.3.4",
+      "versions": [
+        {
+          "version": "0.3.4",
+          "releasedAt": "2026-12-04T08:30:23.389Z",
+          "releaseNotes": "Declare host.binary and disclose Windows PowerShell, scheduled task, DBX launch and shortcut integration. Also fix Archery libra LEFT() compatibility.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/local.archery.nativebridge/0.3.4/local.archery.nativebridge-0.3.4-windows-x64.dbxp",
+              "sha256": "4a0633e99fae0324bcc870bb134675ed21e8ba02991c13cf516f0b0207547637",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8681389
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Archery 原生工作台",
+          "description": "在 DBX 中使用 Archery 的 MySQL、Redis 原生查询和 SQL 审核流程；Windows x64 使用原生能力按需管理桥接生命周期。"
+        }
+      }
+    },
+    {
       "id": "local.es.studio",
       "name": "ES Studio",
       "description": "Professional Elasticsearch management workbench for DBX.",
