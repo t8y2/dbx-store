@@ -4,7 +4,7 @@
   "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
   "publisher": "lwai",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/lukelwai/dbx-md-notes/0.8.12/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/lukelwai/dbx-md-notes/1.0.0/assets/plugin.svg",
   "tags": [
     "md",
     "notes",
@@ -18,7 +18,7 @@
   "source": "https://github.com/lukelwai/dbx-md-notes",
   "homepage": "https://github.com/lukelwai/dbx-md-notes",
   "license": "Apache-2.0",
-  "latestVersion": "0.8.12",
+  "latestVersion": "1.0.0",
   "versions": [
     {
       "version": "0.7.1",
@@ -255,6 +255,48 @@
           "sha256": "c6a515b5f5717455bc8c3f72527338a8ec0c128905b1ad69cec830fb7f99a095",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5475849
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "releasedAt": "2026-12-01T13:48:11.353Z",
+      "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。\n\n商店补充：本次为大版本更新。首次启动时笔记索引会自动迁移为 SQLite（存储目录下 `.mdnotes/notes.db`），笔记正文的 .md 文件不会被修改或移动，旧索引文件保留以便回退。升级前请先用插件「更多」菜单中的「备份全部为 zip」做一次整库备份；如果升级后笔记列表异常，正文文件仍在存储目录中，请检查存储目录配置。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-arm64.dbxp",
+          "sha256": "6ab7d85c3db528fcdf489beef4cf43226488a9775e38ba79fa202691a83f2455",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8709076
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-x64.dbxp",
+          "sha256": "95a9160b2c231cff336bdc5b74385e6e1028793da52edcb4a3d885f0ebad5133",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 9120856
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-arm64.dbxp",
+          "sha256": "79ca0e4c4333aefd11b2f62f0dd20f6c109bf2bdbbd8d0052e887fba4cee9586",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8277865
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-x64.dbxp",
+          "sha256": "2cc75fa35961476d3649df99fd2d9ee7571b9eb2a973cf126243c49d871ef4dc",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8909634
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-windows-x64.dbxp",
+          "sha256": "8fe259ad34db2a0a7c81e6b65c3e2b3b57dedc0a0b850e69e5384efe90f4ee28",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 9076845
         }
       ]
     }

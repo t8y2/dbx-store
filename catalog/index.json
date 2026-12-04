@@ -127,7 +127,7 @@
       "description": "Back up and restore PostgreSQL databases with pg_dump / pg_restore / psql: custom, tar, directory and plain SQL dumps, schema/table selection, role backup, version checks, progress, backup history and an optional full schema reset before restore.",
       "publisher": "alvinades98",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/icon.png",
       "tags": [
         "postgresql",
         "backup",
@@ -142,8 +142,50 @@
       "source": "https://github.com/alvinades98/dbx-pg-restore",
       "homepage": "https://github.com/alvinades98/dbx-pg-restore",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.2",
+      "latestVersion": "0.4.3",
       "versions": [
+        {
+          "version": "0.4.3",
+          "releasedAt": "2026-12-01T12:54:03.144Z",
+          "releaseNotes": "Fix: Backup / Restore did nothing in DBX v0.6.74+ — the sandboxed plugin frame no longer allows form submission, so the action now runs directly from the button click. Duplicate submissions are now prevented by tracking the button state.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-arm64.dbxp",
+              "sha256": "38ab2ac5e8a6d0704f2e4daa43f17d443e09fa453f82bb8f2e2d66ab310fa7ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 423231
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-darwin-x64.dbxp",
+              "sha256": "8c28764ededf644e39a76a60279cf2661930969743d6d73223bf6a33a5587acf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450177
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-arm64.dbxp",
+              "sha256": "ae2c146e42e4d0c02bcb7e39cd3203471d294cd24e013bda01abefc0dcf4a6e0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 450063
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-linux-x64.dbxp",
+              "sha256": "39a31b6cfee99671c659f9b79ac6846744ebe527f6907500d4e23688400c606e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 475323
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/alvinades98.pg-backup-restore/0.4.3/alvinades98.pg-backup-restore-0.4.3-windows-x64.dbxp",
+              "sha256": "a0784dc9aa70eb4a1ca13c545620bfc6c340e180cfba416fa4e7e91a2e3fcb9e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 410360
+            }
+          ]
+        },
         {
           "version": "0.4.2",
           "releasedAt": "2026-11-01T16:37:11.869Z",
@@ -281,10 +323,10 @@
     {
       "id": "cando.gameisland",
       "name": "游戏岛 Game Island",
-      "description": "十款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（1 人 + 3 AI 同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋六款亲子游戏。零网络权限，存档保存在本机。",
+      "description": "十三款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（1 人 + 3 AI 同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋 / 象棋 / 围棋 / 投矛战争九款亲子游戏。零网络权限，存档保存在本机。",
       "publisher": "cando",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/cando.gameisland/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/cando.gameisland/0.2.0/icon.svg",
       "tags": [
         "game",
         "offline",
@@ -296,8 +338,22 @@
       "source": "https://github.com/CDThings/gameisland",
       "homepage": "",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-02T04:25:55.116Z",
+          "releaseNotes": "v0.2.0 同步上游游戏岛优化：掼蛋 v2.53 适老化三轮（大字模式 cardScale + 牌面默认放大 + 牌池放大镜/顶栏双层化/轮到绿环·最新白环）+ 三款新亲子游戏（象棋 / 围棋 / 双人投矛战争，shared 同构引擎，纯函数零网络）。十三款纯离线游戏，仅 host.storage 权限。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/cando.gameisland/0.2.0/cando.gameisland-0.2.0-universal.dbxp",
+              "sha256": "0aa86eb2d53ad55882c233c4ed41b128fb469a93adf23b19a7f551a26b351037",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 129250
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-11-29T18:05:56.155Z",
@@ -316,7 +372,7 @@
       "localizations": {
         "zh-CN": {
           "name": "游戏岛",
-          "description": "十款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（人机同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋六款亲子游戏。零网络权限，存档保存在本机。"
+          "description": "十三款纯离线小游戏：掼蛋 / 牛牛 / 德州扑克 / 麻将四张牌桌（人机同屏），打地鼠 / 小猫钓鱼 / 扫雷 / 跳棋 / 飞行棋 / 五子棋 / 象棋 / 围棋 / 投矛战争九款亲子游戏。零网络权限，存档保存在本机。"
         }
       }
     },
@@ -1446,7 +1502,7 @@
       "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
       "publisher": "dnl",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/icon.svg",
       "tags": [
         "dashboard",
         "visualization",
@@ -1454,14 +1510,72 @@
         "mcp"
       ],
       "permissions": [
+        "host.connections:read",
         "host.data:read",
-        "host.storage"
+        "host.storage",
+        "host.ai"
       ],
-      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.1.0",
+      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
       "homepage": "https://github.com/linCoder96/dbx-chart-board",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2026-12-04T07:31:12.679Z",
+          "releaseNotes": "ChatBoard 0.2.1: session result cache with diff rendering (no full re-query on board switch), optional per-board auto refresh, per-card PNG export, drag-to-place card layout, 7 MCP tools (idempotent add_card; new update_card/create_board/rename_board/remove_board), card health feedback so agents can self-check and repair, and in-place result-view onboarding when no board matches the query connection. Cards still bind strictly to the result connection.\n\nNew: Chat mode in the card dialog uses the host AI (default model) to generate a read-only SQL statement from a plain-language description, filled back into the SQL box for review before running.\n\nStore note: 0.2.1 adds the host.ai permission. It is used only by the optional Chat mode to call ai.listModels / ai.generateText. The host asks for confirmation before every generation, and the plugin receives plain text only (no tools, no file writes, no credentials). SQL execution still goes through host.data:read with per-connection consent.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-darwin-arm64.dbxp",
+              "sha256": "06342cda2eb37094529d88bfd7cfe38344e9500c655af2e90349a7c9807c15be",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40734974
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-linux-x64.dbxp",
+              "sha256": "c5f65fad7965d34a5dfaf1ec424b205ae415aa325dce2c33240520ef4805084b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51743485
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-windows-x64.dbxp",
+              "sha256": "98abb4ade93def4f1405e064cfb3fb03fb91882b28e7b01589d3e76e34f8c88b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54834590
+            }
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-01T13:19:47.219Z",
+          "releaseNotes": "ChatBoard 0.2.0: every ChatBoard connection is now an isolated board library (per-connection namespacing, in-place storage migration to chart-board:v2); board-level default datasource with per-card override; add query results to a board from the result toolbar (strict same-source); board rename in the topbar; MCP add_card targets the active library, remove_card searches all; cross-platform packages for windows-x64 / darwin-arm64 / linux-x64.\n\nStore note: 0.2.0 adds the host.connections:read permission. It is used only to list your DBX connections (id, name, type and connected state — never credentials or hosts) in the board-level and per-card datasource pickers; query execution still goes through host.data:read with DBX's own per-connection consent. Known issue in 0.2.0: in the card dialog, the \"查询并智能生成\" preview runs its query on the board's default datasource instead of the datasource selected in the dialog (cards saved from the dialog use the correct one); a fix is planned for 0.2.1.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-darwin-arm64.dbxp",
+              "sha256": "40d4871288bdf3428b9b81ff17a14ecfadb0a90f685e60b4242bf579cc3541ad",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40724486
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-linux-x64.dbxp",
+              "sha256": "d6b2d150dccc5b9477d918ecff28e8eb6665c1689187023ce2559ace1e87254d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51733063
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/com.dnl.dbx-chart-board-0.2.0-windows-x64.dbxp",
+              "sha256": "fcefd42b387ccdffa8052511ff61c969429b4be9c76c4c45ee4a1c6460a924cf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54824221
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-25T04:11:59.417Z",
@@ -1705,6 +1819,51 @@
         "zh-CN": {
           "name": "Markdown 编辑器",
           "description": "DBX 工作台内的所见即所得 Markdown 编辑器：富文本 / 源码双模、原样保存、公式与图表、导出 HTML / Word / 长图。基于 iml-editor-lite（MIT）。"
+        }
+      }
+    },
+    {
+      "id": "com.jeesite.erm",
+      "name": "ERMaster",
+      "description": "ERMaster is a database ER modeling tool for viewing and editing ERMaster .erm diagrams in DBX. Design once, export everywhere: generate DDL for multiple database dialects plus HTML model reports, Excel workbooks and images (SVG/PNG).",
+      "publisher": "jeesite",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.0/icon.svg",
+      "tags": [
+        "database",
+        "erm",
+        "modeling",
+        "ddl",
+        "workbench"
+      ],
+      "permissions": [
+        "host.workbench",
+        "host.storage"
+      ],
+      "source": "https://github.com/thinkgem/ermaster/tree/v1.0.0",
+      "homepage": "https://github.com/thinkgem/ermaster",
+      "license": "GPL-3.0",
+      "latestVersion": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-03T08:51:34.733Z",
+          "releaseNotes": "Initial release: view and edit .erm models, more SQL dialects, HTML/Excel/SVG/PNG export, project mode and bilingual UI.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.0/com.jeesite.erm-1.0.0-universal.dbxp",
+              "sha256": "5f62ec1c109df9b1a3b961c33209cb3c404e03d9eacc89a5bf4575e0c28bf2d7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 719877
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "ERMaster 建模",
+          "description": "ERMaster 是一款数据库 ER 建模工具，可在 DBX 中查看和编辑 ERMaster 的 .erm 关系图；一处设计，多方导出——可导出多种数据库方言的 DDL，以及 HTML 模型报告、Excel 工作簿和 SVG/PNG 图片。"
         }
       }
     },
@@ -2042,7 +2201,7 @@
       "description": "HTTP and gRPC API testing workbench for DBX.",
       "publisher": "jlian",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/icon.svg",
       "tags": [
         "api",
         "http",
@@ -2052,11 +2211,95 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.3",
+      "source": "https://github.com/MosaicAccount/dbx-plugin-api-tester/tree/v0.1.5",
       "homepage": "https://github.com/MosaicAccount/dbx-plugin-api-tester",
       "license": "MIT",
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-03T08:28:58.775Z",
+          "releaseNotes": "新增\n- 支持 WebSocket 请求：连接、发送、接收、断开，自定义握手头与子协议，消息时间线按方向、序号与大小展示。\n- 支持 SSE 事件流：按 event / id / retry / 多行 data 逐条展示，可随时终止。\n- 请求期望事件流、服务端却返回普通响应时给出说明，不再静默按 HTTP 展示。\n- 接口列表支持按名称搜索，命中结果截取上下文。\n- 流式响应时间线支持清空已显示的消息。\n- gRPC 流式会话采集并展示响应 header 与 trailer。\n\n调整\n- 导出弹窗只允许勾选 HTTP 请求，WS 与 gRPC 展示但不可选。\n- WS 地址栏回车在已连接时改为重连到新地址，断开仍由按钮承担。\n- request/cancel 对已建立的长连接按「用户主动终止」收尾。\n- 统一操作按钮图标与取消文案。\n\n修复\n- 修复切换请求或关闭工作台时长连接残留、并发名额被占满的问题。\n- 修复 gRPC 建流期间切换方法后流无人认领。\n- 修复关闭标签页时 gRPC 会话未断开。\n- 修复流式请求的拨号与 TLS 握手超时不受超时设置约束。\n- 修复并发调整推送超时时队列的数据竞争。\n- 修复初始化完成后切换语言未刷新翻译。\n- 修复输入法回车误触发命令、追加行后焦点丢失。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-arm64.dbxp",
+              "sha256": "732bd4d8c3cbbd9ddc2c603ed896731a513f5c61314902396a6b51d571ee0393",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10587183
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-darwin-x64.dbxp",
+              "sha256": "f4006b84fd0399c1aee86bbf78f4f1db29747816fd9a9949ad8f5965b722c3f6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11055851
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-arm64.dbxp",
+              "sha256": "0a77f6a1e5c0d5c11d5c644c7dabcf0fc941e6ea3e0da97187020625896cb184",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10508587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-linux-x64.dbxp",
+              "sha256": "c9710b7dab902cc36c81275be9c7ea7607ac37dab7462882c2a123053dba024b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11168170
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.5/com.jlian.apitester-0.1.5-windows-x64.dbxp",
+              "sha256": "ff0d6556603381bd0f3648985468ff91356e0d438975bdde5a56f609c256e7fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11312994
+            }
+          ]
+        },
+        {
+          "version": "0.1.4",
+          "releasedAt": "2026-12-01T12:55:06.438Z",
+          "releaseNotes": "Global variables and multiple environments arrive: {{var}} templates in HTTP URLs, query strings, headers and bodies, and in gRPC targets, metadata and messages, are expanded before sending; undefined variables are named and blocked instead of being sent literally; secret values stay masked; and environments import from Postman environment JSON or .env and export back to either format. Collections now import from OpenAPI 3.0/3.1, Swagger 2.0 (JSON or YAML) and Postman v2.1 with a preview of folders, requests and skipped items, duplicate handling that never overwrites, and limits of 2 MB and 1000 requests; the whole sidebar, a folder or a single request exports to OpenAPI 3.0 or Postman v2.1, with gRPC requests skipped and reported. HTTP failures now tell invalid input apart from redirect, network, DNS, TLS and timeout problems, gRPC certificate errors are classified as TLS instead of connection, text responses are decoded by charset (GBK/GB18030/Latin-1), and CONNECT tunnel requests no longer time out while waiting for a response body.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-darwin-arm64.dbxp",
+              "sha256": "f0d4afdd53d2e65765cd27017bb59f26eaaf62b13b3b1badaa3bffaba3125b21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10329433
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-darwin-x64.dbxp",
+              "sha256": "b8aed1cbdddd3658079d83869ab12c7a220049ede5c3ac0b3796961d4841728c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10796336
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-linux-arm64.dbxp",
+              "sha256": "a89fb83223ade6575c18021c102453cb94901ccdeb6768ad37efe69b1d108141",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10255625
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-linux-x64.dbxp",
+              "sha256": "6353cb2f6823fef7c32b0a9683b8b3f44d285647cae5ae72b1bbb2976514d62f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 10905893
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.jlian.apitester/0.1.4/com.jlian.apitester-0.1.4-windows-x64.dbxp",
+              "sha256": "5d00a3cdd42ac5305c8d5a2b37ba7f2ee79cbaff95095d161a124f1b814aa02d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 11056900
+            }
+          ]
+        },
         {
           "version": "0.1.3",
           "releasedAt": "2026-11-29T16:45:16.066Z",
@@ -2763,7 +3006,7 @@
       "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/0.8.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/icon.svg",
       "tags": [
         "md",
         "notes",
@@ -2777,8 +3020,50 @@
       "source": "https://github.com/lukelwai/dbx-md-notes",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
-      "latestVersion": "0.8.12",
+      "latestVersion": "1.0.0",
       "versions": [
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-01T13:48:11.353Z",
+          "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。\n\n商店补充：本次为大版本更新。首次启动时笔记索引会自动迁移为 SQLite（存储目录下 `.mdnotes/notes.db`），笔记正文的 .md 文件不会被修改或移动，旧索引文件保留以便回退。升级前请先用插件「更多」菜单中的「备份全部为 zip」做一次整库备份；如果升级后笔记列表异常，正文文件仍在存储目录中，请检查存储目录配置。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-arm64.dbxp",
+              "sha256": "6ab7d85c3db528fcdf489beef4cf43226488a9775e38ba79fa202691a83f2455",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8709076
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-darwin-x64.dbxp",
+              "sha256": "95a9160b2c231cff336bdc5b74385e6e1028793da52edcb4a3d885f0ebad5133",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9120856
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-arm64.dbxp",
+              "sha256": "79ca0e4c4333aefd11b2f62f0dd20f6c109bf2bdbbd8d0052e887fba4cee9586",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8277865
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-linux-x64.dbxp",
+              "sha256": "2cc75fa35961476d3649df99fd2d9ee7571b9eb2a973cf126243c49d871ef4dc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8909634
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/com.lwai.mdnotes-1.0.0-windows-x64.dbxp",
+              "sha256": "8fe259ad34db2a0a7c81e6b65c3e2b3b57dedc0a0b850e69e5384efe90f4ee28",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9076845
+            }
+          ]
+        },
         {
           "version": "0.8.12",
           "releasedAt": "2026-11-07T13:08:10.810Z",
@@ -3031,7 +3316,7 @@
       "description": "轻量待办（Todo）插件：分组管理任务，支持优先级、起止时间、子任务与里程碑、完成度进度条，以及列表 / 日历双视图。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.21/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/icon.svg",
       "tags": [
         "todo",
         "task",
@@ -3043,8 +3328,50 @@
       "source": "https://github.com/lukelwai/dbx-todo",
       "homepage": "https://github.com/lukelwai/dbx-todo",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.21",
+      "latestVersion": "0.1.23",
       "versions": [
+        {
+          "version": "0.1.23",
+          "releasedAt": "2026-12-01T12:54:25.629Z",
+          "releaseNotes": "新增主题功能，支持亮色、暗色切换。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-arm64.dbxp",
+              "sha256": "70f1088e61593c5947c57fc5077e407b9843180d7793dbe1dd7ad34e7954b6a2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5601344
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-darwin-x64.dbxp",
+              "sha256": "0cab46a9b71e0bb1ea3f6e1226355731c948f5b25dc02313145f4301f5a710c5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5801041
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-arm64.dbxp",
+              "sha256": "950d6a4277b3e3208d53b42b45303370bf60d2cb0f005f442c62f8545526da8d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5289700
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-linux-x64.dbxp",
+              "sha256": "0099281b4a50d6a4bb28b343ce90b8db9fcc7a2527ab53d90d8d164881599afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5650852
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.23/com.lwai.todo-0.1.23-windows-x64.dbxp",
+              "sha256": "3fb3d95310dc372350e44cef4caf968c7dfaa9801796e4a305497f277c8a67b4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5720564
+            }
+          ]
+        },
         {
           "version": "0.1.21",
           "releasedAt": "2026-11-18T14:49:59.740Z",
@@ -3700,24 +4027,38 @@
     {
       "id": "com.naivemap.dbx-postgis-raster-viewer",
       "name": "PostGIS Raster Viewer",
-      "description": "Raster result view for PostGIS: client-side WKB decode, image rendering, pixel-value grid and per-band statistics.",
+      "description": "Raster view for PostGIS: client-side WKB decode, image rendering, pixel-value grid, per-band statistics and histograms.",
       "publisher": "naivemap",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/icon.svg",
       "tags": [
         "raster",
         "postgis"
       ],
       "permissions": [
-        "host.workbench",
+        "host.connections:read",
         "host.data:read",
-        "host.connections:read"
+        "host.workbench"
       ],
-      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.1.0",
+      "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.2.0",
       "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-03T08:33:58.326Z",
+          "releaseNotes": "Added band histograms and a custom contrast stretch option.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.2.0/com.naivemap.dbx-postgis-raster-viewer-0.2.0-universal.dbxp",
+              "sha256": "a5dc8f738a9cf29f60e7c3a48aa01eb9a2ed5425eb518760e0e2bc6c6828c472",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 53227
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-27T03:54:10.955Z",
@@ -3935,29 +4276,52 @@
     {
       "id": "com.object.browser",
       "name": "Object Storage",
-      "description": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, AWS S3, R2, COS, OBS, B2...). Server-side pagination with list virtualization, chunked upload, presigned URL sharing, file preview (Office / 3D / HTML / Markdown), transfer task center with failed-download retry, and multi-select batch delete / download / copy / move.",
+      "description": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, AWS S3, R2, COS, OBS, B2...). Server-side pagination with list virtualization, chunked upload, presigned URL sharing, file preview, multi-select batch operations, connection-level object prefix, and MCP tools for AI agents.",
       "publisher": "huangqiang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.4.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/icon.svg",
       "tags": [
         "storage",
         "oss",
         "s3",
         "minio",
         "object-storage",
-        "browser"
+        "browser",
+        "mcp",
+        "ai-tools"
       ],
       "permissions": [
-        "host.events",
-        "host.filesystem",
+        "host.workbench",
         "host.storage",
-        "host.workbench"
+        "host.events",
+        "host.filesystem"
       ],
-      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.4.0",
+      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
       "homepage": "https://github.com/huangqiang008/dbx-object-storage",
       "license": "MIT",
-      "latestVersion": "1.4.4",
+      "latestVersion": "1.6.0",
       "versions": [
+        {
+          "version": "1.6.0",
+          "releasedAt": "2026-12-03T08:19:10.770Z",
+          "releaseNotes": "v1.6.0: MCP tool bridge with 12 tools (browse/read/write/full) for DBX built-in AI and external dbx-mcp clients; connection-level object prefix for RAM sub-account subfolder permissions; oss_search pagination with next_marker. Requires DBX >= 0.6.57 for the mcp contribution.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/com.object.browser-1.6.0-darwin-arm64.dbxp",
+              "sha256": "1653696411f3d9b25bcc88a027e4e2d342e3a4eca3795da7f7c3d9076a422575",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7991768
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/com.object.browser-1.6.0-windows-x64.dbxp",
+              "sha256": "cb681b384d526a341c9d14b0edba24199d2e075ebf1083797b5ceb87b052d960",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8483305
+            }
+          ]
+        },
         {
           "version": "1.4.4",
           "releasedAt": "2026-11-23T06:47:43.569Z",
@@ -4074,7 +4438,7 @@
       "localizations": {
         "zh-CN": {
           "name": "对象存储",
-          "description": "阿里云 OSS 与 S3 兼容服务（MinIO、AWS S3、R2、COS、OBS、B2 等）通用对象存储浏览器。服务端分页 + 列表虚拟化、分片上传、预签名链接分享、文件预览（Office / 3D / HTML / Markdown）、传输任务中心（失败下载一键重试）、多选批量删除/下载/复制/移动。"
+          "description": "通用对象存储浏览器：支持阿里云 OSS 与 S3 兼容服务（MinIO、AWS S3、R2、COS、OBS、B2 等）。大目录服务端分页、分片上传、预签名分享、文件预览、多选批量操作、连接级对象前缀，并向 AI 贡献 MCP 工具。"
         }
       }
     },
@@ -5542,10 +5906,10 @@
     {
       "id": "com.zsky1.apifox",
       "name": "apifox-polaris-api",
-      "description": "apifox (com.zsky1.apifox) — a community fork of an upstream polaris-api derivative with read-only pull of Apifox API tree and environments (never writes back to Apifox). It is not an update to the upstream plugin; version numbers are a separate line. It keeps upstream's native reqwest sidecar but drops the multi-tab workbench in favour of a file-first .http editor: the .http / .rest file on disk is the only source of truth (a wpa-workspace.json next to it decides which files are mounted), so the same file opened in IDEA, VS Code or DBX holds the same requests. In-place source editing with syntax highlighting, JSON folding, a request outline and autosave (atomic write, per-request paragraph replacement — the rest of the file is never rewritten, and a concurrent external edit aborts the save instead of clobbering it). One-click ▶ per request; per-interface call history in _history/ and full request/response snapshots in _results/ (10 per interface, older ones rotated); multipart/form-data bodies with byte-exact file parts; streamed text/event-stream (SSE) responses and WebSocket sessions in the same tab as HTTP.",
+      "description": "apifox-polaris-api (com.zsky1.apifox) is a DBX API client built around one idea: the .http file on disk is the only source of truth. Requests go out through a local Rust sidecar (reqwest), so there are no browser CORS, mixed-content or forbidden-header limits.\n\nWork with requests: the sidebar is a folder -> .http file -> ### request tree; mount files from the sidebar or drag them into the window; edit as a form or in place in the .http source with highlighting and autosave. Click the green play button to send one request, \"run all\" to execute a file in order with response chaining, or stop to really abort. multipart/form-data forms, SSE streams and WebSocket sessions live in the same tab. Each call is recorded in _history/ (last 10 per request) with a full request/response snapshot in _results/ (last 10 per request).\n\nOrganize: drag a request onto another folder or .http file, or drag it up/down to reorder; the edit dialog renames and picks a target folder/file in one step. The whole source segment - comments, identity lines and scripts - travels unchanged.\n\nApifox is read-only: open the Apifox panel, enter Project ID and Access Token, test the connection, then pull. The plugin merges the API tree, internal list and OpenAPI export into local Apifox-*.http files; local edits never write back to Apifox, and requests moved out are remembered so a re-pull does not duplicate them.\n\nPre/post scripts live in the .http file and run in the sidecar's embedded QuickJS (pm.*, CryptoJS, pm.test); they have no network, filesystem or process access, and their logs appear in the Scripts tab. Variables come from @name lines and http-client.env.json / private env files.\n\nA community fork of polaris-api (Apache-2.0); independent since 0.3.0, with upstream attribution in NOTICE.",
       "publisher": "zsky1",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/icon.svg",
       "tags": [
         "http",
         "api",
@@ -5560,11 +5924,95 @@
         "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/zsky1/apifox-polaris-api/tree/v1.1.0",
+      "source": "https://github.com/zsky1/apifox-polaris-api",
       "homepage": "https://github.com/zsky1/apifox-polaris-api",
       "license": "Apache-2.0",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.5",
       "versions": [
+        {
+          "version": "1.1.5",
+          "releasedAt": "2026-12-03T08:12:45.820Z",
+          "releaseNotes": "1.1.5 — 重写 README 与商店介绍：不再照搬上游文案，改成按功能和操作直接说明「现在能做什么、怎么上手」。插件功能与 1.1.4 完全相同，没有行为变更；因商店详情展示的是元数据里的介绍，故发此版本让新介绍生效。\n\nEnglish: 1.1.5 rewrites the README and the store description: instead of copying the upstream text, both now describe what the plugin actually does and how to use it. Plugin behaviour is identical to 1.1.4 — no functional change. A new version is needed only because the marketplace shows the description from the listing metadata.\n\n1.1.4 — 接口可以移动到其它文件夹（其它 .http 文件）。点接口行的 ✎ 弹窗里新增「目标文件夹 / 文件」下拉，选好即改名并搬移；也可以直接把接口拖到别的文件夹头或别的文件里，同文件内照旧拖动调顺序。搬移走的是整段原文（含手写注释、空行、@interface_id、脚本），不重新序列化；搬出 Apifox-*.http 的接口会记一份墓碑，下次从 Apifox 拉取时跳过它，不会重复出现。\n\n1.1.3 — 新增「前置 / 后置脚本」，并修掉 1.1.1 起每个请求都报「请求失败：r is not defined」的界面 bug。1.1.1 / 1.1.2 只是本地自测构建，没有对外发布，所以商店版本从 1.1.0 直接到 1.1.3。\n\n前置 / 后置脚本：\n- 请求编辑区新增「前置脚本 / 后置脚本」两个标签，正文随 .http 文件保存（前置 `{% ... %}` 写在请求行之前，后置 `> {% ... %}` 写在 Body 之后）。\n- 脚本在 sidecar 内嵌的 QuickJS 里执行，UI iframe 不 eval 任何用户代码（沙箱 CSP 仍然禁 eval）。\n- 兼容 Apifox / Postman 的常用写法：pm.request.url / .method / .body / .body.raw、pm.request.headers.get / upsert / set / add / remove、pm.response.code / .status / .text / .json()、pm.globals / pm.environment / pm.variables 读写、CryptoJS.MD5 / SHA1 / SHA256 / HmacMD5 / HmacSHA256（含 enc.Hex / enc.Base64）、require('crypto-js')、client.test / pm.test / pm.expect、console.log。\n- 前置脚本可以改写 URL、请求头、正文，并把变量写回（globals 常驻插件状态，environment 写回 http-client.env.json）；后置脚本可以断言、读响应，结果列在响应区「脚本」标签里（日志 / 断言 / 错误，报错带行号与对应源码行）。\n- 沙箱刻意做窄：没有网络、没有文件与进程访问、没有 Promise / 异步，只有上面这些 API；脚本抛错只记录，不阻断请求（前置报错时请求按原文照发，界面会明确提示）。\n\n修复：\n- 请求成功后界面抛 ReferenceError: r is not defined，把已经拿到的响应丢掉并显示「请求失败」（1.1.1 / 1.1.2 引入的界面作用域 bug）。\n- pm.request.body.raw 取不到正文、headers.upsert({key, value}) 被当成字符串等脚本兼容问题。\n- 新增 tools/send-path.test.mjs：把发送链路抽到 node:vm 里真跑一遍，防止同类回归。\n\n衍生关系与署名（与 1.1.0 相同，未变更）：本插件是社区 fork，基于 nianshengmei/warren-polaris-api v1.0.0（其上游为 misxzaiz/polaris-api v0.2.0，两者均为 Apache-2.0），上游版权与改动清单见包内 NOTICE；使用独立插件 ID、可执行文件、存储键、事件名与默认目录，与上游插件互不覆盖。\n\nEnglish: 1.1.3 adds pre-request / post-response scripts (Apifox / Postman style pm.* and CryptoJS) executed inside the sidecar's embedded QuickJS — the UI never evals user code — and fixes the UI scoping bug that made every request report \"r is not defined\" after it had already been sent. 1.1.1 and 1.1.2 were local-only builds, so the store goes 1.1.0 -> 1.1.3.\n\nFork provenance (unchanged since 1.1.0): a community fork based on nianshengmei/warren-polaris-api v1.0.0, itself derived from misxzaiz/polaris-api v0.2.0 (both Apache-2.0); upstream copyright and the list of changes are in the packaged NOTICE. Separate plugin ID, binary, storage keys, event names and default directories.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-darwin-arm64.dbxp",
+              "sha256": "a5b6571474d84813f3e925fe087ab364e430cfcef9615a57aaa889d7612a218d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2417955
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-darwin-x64.dbxp",
+              "sha256": "bcbe1efdd862520fc0942c5d8a4b17d9f54d1963e5293f094e4ed54edabfb966",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2578786
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-linux-arm64.dbxp",
+              "sha256": "68e4aca68f075769d2286e40d67da974a1c68266ad10d97363a2c6d85e9a5d80",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2592222
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-linux-x64.dbxp",
+              "sha256": "b433eecd27e5c0838ac1c2a94ddb537aaae4dd9e9f5aafd5713ca40aae79289c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2707525
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.5/com.zsky1.apifox-1.1.5-windows-x64.dbxp",
+              "sha256": "b22afd8daac7232417ea7f6f13a77ba8ba7a9240536c405510f30f13a5116c2d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2662404
+            }
+          ]
+        },
+        {
+          "version": "1.1.3",
+          "releasedAt": "2026-12-01T13:19:22.308Z",
+          "releaseNotes": "1.1.3 — 新增「前置 / 后置脚本」，并修掉 1.1.1 起每个请求都报「请求失败：r is not defined」的界面 bug。1.1.1 / 1.1.2 只是本地自测构建，没有对外发布，所以商店版本从 1.1.0 直接到 1.1.3。\n\n前置 / 后置脚本：\n- 请求编辑区新增「前置脚本 / 后置脚本」两个标签，正文随 .http 文件保存（前置 `{% ... %}` 写在请求行之前，后置 `> {% ... %}` 写在 Body 之后）。\n- 脚本在 sidecar 内嵌的 QuickJS 里执行，UI iframe 不 eval 任何用户代码（沙箱 CSP 仍然禁 eval）。\n- 兼容 Apifox / Postman 的常用写法：pm.request.url / .method / .body / .body.raw、pm.request.headers.get / upsert / set / add / remove、pm.response.code / .status / .text / .json()、pm.globals / pm.environment / pm.variables 读写、CryptoJS.MD5 / SHA1 / SHA256 / HmacMD5 / HmacSHA256（含 enc.Hex / enc.Base64）、require('crypto-js')、client.test / pm.test / pm.expect、console.log。\n- 前置脚本可以改写 URL、请求头、正文，并把变量写回（globals 常驻插件状态，environment 写回 http-client.env.json）；后置脚本可以断言、读响应，结果列在响应区「脚本」标签里（日志 / 断言 / 错误，报错带行号与对应源码行）。\n- 沙箱刻意做窄：没有网络、没有文件与进程访问、没有 Promise / 异步，只有上面这些 API；脚本抛错只记录，不阻断请求（前置报错时请求按原文照发，界面会明确提示）。\n\n修复：\n- 请求成功后界面抛 ReferenceError: r is not defined，把已经拿到的响应丢掉并显示「请求失败」（1.1.1 / 1.1.2 引入的界面作用域 bug）。\n- pm.request.body.raw 取不到正文、headers.upsert({key, value}) 被当成字符串等脚本兼容问题。\n- 新增 tools/send-path.test.mjs：把发送链路抽到 node:vm 里真跑一遍，防止同类回归。\n\n衍生关系与署名（与 1.1.0 相同，未变更）：本插件是社区 fork，基于 nianshengmei/warren-polaris-api v1.0.0（其上游为 misxzaiz/polaris-api v0.2.0，两者均为 Apache-2.0），上游版权与改动清单见包内 NOTICE；使用独立插件 ID、可执行文件、存储键、事件名与默认目录，与上游插件互不覆盖。\n\nEnglish: 1.1.3 adds pre-request / post-response scripts (Apifox / Postman style pm.* and CryptoJS) executed inside the sidecar's embedded QuickJS — the UI never evals user code — and fixes the UI scoping bug that made every request report \"r is not defined\" after it had already been sent. 1.1.1 and 1.1.2 were local-only builds, so the store goes 1.1.0 -> 1.1.3.\n\nFork provenance (unchanged since 1.1.0): a community fork based on nianshengmei/warren-polaris-api v1.0.0, itself derived from misxzaiz/polaris-api v0.2.0 (both Apache-2.0); upstream copyright and the list of changes are in the packaged NOTICE. Separate plugin ID, binary, storage keys, event names and default directories.\n\n商店补充（用户须知）：前置 / 后置脚本在 sidecar 内同步执行，当前版本没有设置执行时间与内存上限——脚本里的死循环或无界分配会卡死插件 sidecar，需要重启插件；`pm.globals` 以明文保存在插件本地存储（`host.storage`）且在同一插件的所有工作区之间共享，`pm.environment` 明文写回工作区的 `http-client.env.json`。另沿用 1.1.0 的说明：Apifox Access Token 以明文保存在 `host.storage`，仅随 apifox/* 调用发往所配置的 API Base URL。\n\nStore note: pre-/post-scripts run synchronously in the sidecar with no CPU-time or memory cap in this version — an infinite loop or unbounded allocation in a script hangs the plugin sidecar until the plugin is restarted. `pm.globals` is stored in plaintext in plugin host storage and shared across all workspaces of this plugin; `pm.environment` is written in plaintext to the workspace's http-client.env.json. As in 1.1.0: the Apifox Access Token is stored in plaintext in host.storage and sent only to the configured API Base URL with apifox/* calls.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/com.zsky1.apifox-1.1.3-darwin-arm64.dbxp",
+              "sha256": "7e6e2d040cc955bff1223a753ab0c971c6fa43b14c3108917839ca995e14676d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2406215
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/com.zsky1.apifox-1.1.3-darwin-x64.dbxp",
+              "sha256": "38e9a00f875771a393631842fda5d742258e52e69241c816f9170f3daa7feaec",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2566271
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/com.zsky1.apifox-1.1.3-linux-arm64.dbxp",
+              "sha256": "4fd1282506ee89e996555dcf2bf7622a169e1d3befe3657eab7fb0680e5bd173",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2579577
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/com.zsky1.apifox-1.1.3-linux-x64.dbxp",
+              "sha256": "523e2bb74881aec579318ec2f5054b5061112b700eed30fb84ad5af9a51251dd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2695011
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zsky1.apifox/1.1.3/com.zsky1.apifox-1.1.3-windows-x64.dbxp",
+              "sha256": "ad14b0c263c7a90f4ce9aba95458a7dae1153a573dbaf16cbd44c1839cb029df",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2649806
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "releasedAt": "2026-11-29T17:43:40.947Z",
@@ -5611,7 +6059,46 @@
       "localizations": {
         "zh-CN": {
           "name": "apifox-polaris-api",
-          "description": "apifox（com.zsky1.apifox）——在上游 fork 之上支持从 Apifox 只读拉取接口树与环境的 API 请求客户端（不回写 Apifox）；不是上游插件的新版本，版本号独立演进。保留上游的 Rust reqwest sidecar，但把多 tab 工作台换成「文件即真源」的 .http 编辑器：磁盘上的 .http / .rest 文件是唯一真源（同目录的 wpa-workspace.json 只决定挂载哪些文件），同一份文件在 IDEA、VS Code、DBX 里看到的是同一批请求。原位源码编辑：语法高亮、JSON 折叠、请求目录、自动保存（原子写、按请求段落替换，不整文件重写；外部改过就放弃本次保存而不是覆盖）。每个请求左侧 ▶ 一点即发；按接口记录调用历史（_history/，每接口最近 10 条）与完整请求/响应快照（_results/，每接口最近 10 份，更早的轮转）；multipart/form-data 支持原样字节的文件分片；SSE 流式响应与 WebSocket 会话和 HTTP 共用同一个 tab。"
+          "description": "apifox-polaris-api（com.zsky1.apifox）——把磁盘上的 .http 文件当作唯一真源的 DBX API 请求客户端；请求由本机 Rust sidecar（reqwest）发出，没有浏览器的 CORS / 混合内容 / 禁发头限制。\n\n侧栏就是「文件夹 → .http 文件 → ### 接口」目录：从侧栏挂载文件或把文件拖进窗口；既能填表单，也能直接改 .http 源码（高亮 + 自动保存）。点请求左侧的 ▶ 发一条，工具条「▶▶ 全部运行」顺序跑整个文件并支持前序响应引用，运行中「■ 停止」会真断连接。multipart 表单、SSE 流式响应、WebSocket 长连接都在同一个 tab；每次调用记进 _history/（每接口 10 条），完整快照存 _results/（每接口 10 份）。\n\n接口位置随便调：拖到别的文件夹 / .http 文件里，或在同一个文件里上下拖调顺序；点 ✎ 可以一边改名一边选目标文件夹 / 文件。搬移时注释、身份行、脚本整段原样保留。\n\nApifox 只读：点侧栏「⇅ Apifox」填 Project ID 和 Access Token，测试连接后拉取；插件从接口树、内部列表、OpenAPI 导出三处择优写成 Apifox-*.http，本地改动绝不回写 Apifox，搬出去的接口下次拉取不会重复出现。\n\n前置 / 后置脚本写在 .http 里，由 sidecar 内嵌 QuickJS 执行（pm.* / CryptoJS / pm.test），无网络、无文件、无进程访问，日志在响应区「脚本」标签；变量来自 @name 与 http-client.env.json。\n\n本项目是 polaris-api 的社区 fork（Apache-2.0），自 0.3.0 起独立演进，上游署名见 NOTICE。"
+        }
+      }
+    },
+    {
+      "id": "dbx-mybatis-tool",
+      "name": "dbx-mybatis-tool",
+      "description": "Community fork of MyBatis SQL Fill (sunsugary, Apache-2.0): paste MyBatis DEBUG logs or mapper XML to get executable SQL, adding a mapper-XML dynamic SQL engine and custom log-format templates.",
+      "publisher": "tycoon",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/dbx-mybatis-tool/1.0.1/icon.svg",
+      "tags": [
+        "sql",
+        "mybatis"
+      ],
+      "permissions": [],
+      "source": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
+      "homepage": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
+      "license": "Apache-2.0",
+      "latestVersion": "1.0.1",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-01T13:40:19.237Z",
+          "releaseNotes": "Based on MyBatis SQL Fill by sunsugary (Apache-2.0); adds mapper XML → SQL, custom log formats.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/dbx-mybatis-tool/1.0.1/dbx-mybatis-tool-1.0.1-universal.dbxp",
+              "sha256": "eadb8e73937b64d74686d0a802ec5df473abe54c91206af5c8c3f2069e615965",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22050
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "MyBatis工具箱",
+          "description": "基于 sunsugary 的 MyBatis SQL Fill（Apache-2.0）的社区分支：粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL；新增 mapper XML 动态 SQL 引擎与自定义日志格式模板。"
         }
       }
     },
@@ -10160,6 +10647,82 @@
       }
     },
     {
+      "id": "io.dbx.observation-studio",
+      "name": "DBX Observation Studio",
+      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
+      "publisher": "runstone",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/icon.svg",
+      "tags": [
+        "observability",
+        "debugging",
+        "performance",
+        "audit",
+        "sql"
+      ],
+      "permissions": [
+        "host.observe:queries",
+        "host.observe:connections",
+        "host.observe:ai",
+        "host.observe:transfers",
+        "host.observe:plugins"
+      ],
+      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.1",
+      "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
+      "license": "MIT",
+      "latestVersion": "0.3.1",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "releasedAt": "2026-12-01T13:19:23.238Z",
+          "releaseNotes": "First store submission. Same workbench as 0.3.0: a live throughput band over 120 one-second buckets with a real time axis; eight vital KPI cards with the quantile cards moved into their own domain cards; counted stream filter chips plus a two-minute density strip; and an audit page rebuilt as a flight recorder, with a line-numbered foldable JSONL tape and an export confirmation that states the event count and size.\n\nStore note: the \"reconnect\" action named in the description does not work in DBX desktop — this plugin owns no connections, so the host rejects reopen requests. Privacy: the panel reads raw SQL text, AI tool-call arguments/results and AI replies from the host observation bus without redaction; everything stays in memory (no storage writes) and the plugin makes no network requests — data leaves the panel only when you export or copy it, and exports/copies include observed SQL and AI content, so treat them as sensitive.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-darwin-arm64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-darwin-x64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-linux-arm64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-linux-x64.dbxp",
+              "sha256": "acf610a22b4706298b0f6dfd39a4380b996fd3d090fe5a95f0e2b020173027cc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/io.dbx.observation-studio-0.3.1-windows-x64.dbxp",
+              "sha256": "ea9416c8ccd8e248dea14baef282a40afa55cbe6943ff0eae1278a124bc617dd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 52306
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX 观测工作台",
+          "description": "宿主观测事件流的调试、性能分析与审计面板：带两分钟吞吐带的实时事件流、事件覆盖晶格、可配置诊断发现、一键 Markdown 报告、离线捕获回放、查询与 AI 工具调用耗时、宿主侧开销、在途任务、一键重连，以及 JSONL 审计导出。"
+        }
+      }
+    },
+    {
       "id": "io.dbx.password",
       "name": "Password Manager",
       "description": "Organize local passwords in nested groups. Vault always AES-GCM encrypted; optional Argon2id master password.",
@@ -10473,7 +11036,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -10481,19 +11044,61 @@
         "remote"
       ],
       "permissions": [
-        "host.events",
+        "host.ai",
         "host.binary",
-        "host.filesystem",
-        "host.workbench",
-        "host.storage",
         "host.clipboard:read",
-        "host.ai"
+        "host.events",
+        "host.filesystem",
+        "host.storage",
+        "host.workbench"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.1",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.3",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-04T07:39:59.226Z",
+          "releaseNotes": "Fixes command-history corruption after recalling and editing a command with the arrow keys, imports zsh/bash timestamps with aligned metadata, and stops recording password/OTP/selection prompt answers. RDP/VNC/Telnet connections without a saved password are no longer dialed as SSH, and plugin corner radii now follow the host --radius so tabs, popovers and panels match DBX.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-arm64.dbxp",
+              "sha256": "83ca39bf604d23a9a72ea5b658d9ef303e4873ab8804ac513771d08f912e3246",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16093662
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-x64.dbxp",
+              "sha256": "2b8174ff46afce384f2c2aff4bd45e4a96e0278dfd7dabe164367dcb851bf1f2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16772736
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-arm64.dbxp",
+              "sha256": "bec3b24283d64b5c340f345a5bc06a69f18ab70a87df1db2959a9ea72ea8f168",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17449058
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-x64.dbxp",
+              "sha256": "6388defbb221f72a839008c89ab896376a2c38c1edbcc10eec081c95d96bba66",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17941012
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-windows-x64.dbxp",
+              "sha256": "1d1d951c60f47ae068c0deefa722f63eb3f45c3f53df45b3ea4f3c9876107856",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15680714
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-11-23T05:40:38.307Z",
@@ -10581,9 +11186,11 @@
       ],
       "localizations": {
         "zh-CN": {
+          "name": "RemoteX",
           "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
+          "name": "RemoteX",
           "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
@@ -10814,7 +11421,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.17/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -10833,8 +11440,50 @@
       "source": "https://github.com/jinpy666/dbx-plugin-ssh",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.17",
+      "latestVersion": "0.7.18",
       "versions": [
+        {
+          "version": "0.7.18",
+          "releasedAt": "2026-12-01T13:55:26.806Z",
+          "releaseNotes": "0.7.18 — first stable release after 0.7.17, collecting beta.1–beta.3.\n\nNew: Docker container management in a floating window (container list/detail, log / files / terminal / resource tabs with CPU and memory dashboards); much faster SFTP (parallel directory-download lanes, concurrent uploads, streamed tar extraction with stall detection and cleanup); faster session setup plus a per-connection latency indicator (keepalive probe every 5 s); monitoring split view for up to 20 connections with batch command execution and remembered layouts; per-connection settings for 'commands after connect' (startup_commands — not run on read-only connections) and 'disable auto input'; sudo follows directory symlinks; Chinese descriptions for about 161 shell commands in completion; single-file UI 26.87 MB → 20.93 MB.\n\nFixes: Docker panel terminal theme follow, log-tab layout, monitor panel font scaling, MCP visual-terminal input and echo.\n\nImportant change: the MCP tool ssh_multi_exec was removed (16 → 15 tools; it now returns a migration hint — use parallel ssh_exec or the workbench batch command). External agents that relied on the old tool need to migrate.\n\nOpt-out switches for the new connect path: DBX_SSH_SERIAL_SHELL_PROBE, DBX_SSH_DISABLE_KEY_PREFETCH.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/io.dbx.ssh-0.7.18-darwin-arm64.dbxp",
+              "sha256": "9723f963a1f1274b986500cf5d2d190987fc3b790cb07d4ce5cf7af71fb6345f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19861628
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/io.dbx.ssh-0.7.18-darwin-x64.dbxp",
+              "sha256": "bddd394b4c568914b37dc111e067fed8b727ca20f4997240ead9ae18b3057511",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20579799
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/io.dbx.ssh-0.7.18-linux-arm64.dbxp",
+              "sha256": "c36624a828705084e882ff18862c96a22a25d37c81380da33ded5954d3e1c886",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21188015
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/io.dbx.ssh-0.7.18-linux-x64.dbxp",
+              "sha256": "91ea6cb334584cee54b3da35ac36ba3522938c170e09edeefbfc3bd3caf2c352",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21755364
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/io.dbx.ssh-0.7.18-windows-x64.dbxp",
+              "sha256": "db190b6d8f80f89f698f234380d9a61b4702c2f527c9c3e4a40bf0f682655a9d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19506715
+            }
+          ]
+        },
         {
           "version": "0.7.17",
           "releasedAt": "2026-11-29T16:51:30.878Z",
@@ -13494,7 +14143,7 @@
       "description": "Open Windows remote desktops inside DBX with a native Rust (IronRDP) sidecar.",
       "publisher": "caizong10",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/icon.svg",
       "tags": [
         "rdp",
         "remote-desktop",
@@ -13505,11 +14154,46 @@
         "host.events",
         "host.binary"
       ],
-      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.8",
+      "source": "https://github.com/caizong10/dbx-plugin-rdp/tree/v0.2.9",
       "homepage": "https://github.com/caizong10/dbx-plugin-rdp",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.8",
+      "latestVersion": "0.2.9",
       "versions": [
+        {
+          "version": "0.2.9",
+          "releasedAt": "2026-12-01T12:54:56.060Z",
+          "releaseNotes": "修复多服务器并连时局部画面与首屏缓慢；分辨率与缩放改为一次原子应用，避免重复重连；新连接默认 1920×1080 / 150%；启用 RemoteFX 降低带宽；推流与输入按会话隔离；标题旁新增实时延迟徽标。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-arm64.dbxp",
+              "sha256": "6bf896e0d5c8ae9e3bb4f01253782349c800ffe54402ad0d29ab0597364d628a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3094424
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-darwin-x64.dbxp",
+              "sha256": "bd4aa02ad68e408ec34c9eb05e7731a5556e27136a52c144e4b56bd5e18afe36",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3327154
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-linux-x64.dbxp",
+              "sha256": "d94f346eff034ee18be0efd138255a0034bfbb54ff13abe6418c3e020de4f33f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3460942
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caizong10.rdp/0.2.9/io.github.caizong10.rdp-0.2.9-windows-x64.dbxp",
+              "sha256": "bcd455164da2ff3f0a90fcc503ee5dbf6526ea9bfbfd02208923a34ef7e51a85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3439716
+            }
+          ]
+        },
         {
           "version": "0.2.8",
           "releasedAt": "2026-11-05T12:50:08.834Z",
@@ -13619,7 +14303,7 @@
       "localizations": {
         "zh-CN": {
           "name": "RDP 远程桌面",
-          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动：实时画面、键鼠与快捷键、文本与文件剪贴板双向同步（Windows 文件/文件夹复制）、断线自动重连。提供 windows-x64 / linux-x64 / darwin-x64 / darwin-arm64 四个构建。"
+          "description": "在 DBX 工作台内打开 Windows 远程桌面，由原生 Rust（IronRDP）sidecar 驱动。"
         }
       }
     },
@@ -13761,6 +14445,120 @@
         "zh-CN": {
           "name": "Redis BSON 编解码",
           "description": "将 Redis BSON 二进制解码为保留类型的 Extended JSON，并支持自定义外部程序。"
+        }
+      }
+    },
+    {
+      "id": "io.github.cn-hao.db-sidekit",
+      "name": "DB Sidekit",
+      "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
+      "publisher": "cn-hao",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/icon.svg",
+      "tags": [
+        "mysql",
+        "schema",
+        "database"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.26",
+      "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
+      "license": "MIT",
+      "latestVersion": "0.9.26",
+      "versions": [
+        {
+          "version": "0.9.26",
+          "releasedAt": "2026-12-04T07:34:11.813Z",
+          "releaseNotes": "本次更新简化了设置弹窗，并改进了结构对比的 SQL 生成和批量选择。\n\n1. 简化设置弹窗，移除多余边框和说明文字。关闭「按库名模板预选」时隐藏模板输入框。\n2. 界面字体跟随 DBX 设置，移除内置第三方字体。\n3. 结构对比结果使用同一个按钮切换「全选」和「全不选」。\n4. 开启删除选项后，多余表、字段、索引等变更会生成可执行 SQL。该选项默认关闭。请在执行前确认删除范围。\n\n兼容 DBX 0.6.0 及以上版本。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-arm64.dbxp",
+              "sha256": "4a8cab9a8aa661aa9f99e421b63244cadbfe850d8c9f84b07c3df9ac32129f89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6589229
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-x64.dbxp",
+              "sha256": "03c60ae439f2f89e3c3615f96087226f3d4ea17a133a20d434f047ec83200aa4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7034255
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-arm64.dbxp",
+              "sha256": "bcbfa5b442f4339091169fb6045b666dd3afe19de407dc0b196954f4e223e8ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6367801
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-x64.dbxp",
+              "sha256": "b34a4683031eda3db8d79a7149fb05aea14a37bafe0c5d80f63ecf2e9c937aae",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6943411
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-windows-x64.dbxp",
+              "sha256": "1349005b27111b5baa88d78a9ca88e51c86f7c78f790856213e52d9a8fce5330",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7098205
+            }
+          ]
+        },
+        {
+          "version": "0.9.12",
+          "releasedAt": "2026-12-02T04:12:22.059Z",
+          "releaseNotes": "Initial DBX Store submission for DB Sidekit. Compare MySQL schemas with local SQL files and review the generated migration SQL.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-darwin-arm64.dbxp",
+              "sha256": "a9ef7131bbcb4e4895bae00da529fec7a6d03669903aa57a89328d8f07c14528",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6588345
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-darwin-x64.dbxp",
+              "sha256": "a9f6184afe03b44a1953a1695aebf8390b459e413936483903d0601c8ffb17dc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7031799
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-linux-arm64.dbxp",
+              "sha256": "c9a3ff15bfb86d57927e34c6a6a735f12df60f6cb3be660b23bc7b844d926899",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6366016
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-linux-x64.dbxp",
+              "sha256": "379b5f2f2b0bba86932962371898b89a4b103958022d98fe45ea735a430dd07a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6942016
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-windows-x64.dbxp",
+              "sha256": "ee55424778a48c65542560446e8a9bac958a7853fd146e66a4fb468bbb51df6e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7096164
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DB Sidekit",
+          "description": "数据库工具应用集合，提供本地 SQL 与数据库结构对比、变更脚本生成。"
         }
       }
     },
@@ -15132,7 +15930,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -15145,11 +15943,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.12.0",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.13.2",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.13.1",
+      "latestVersion": "0.13.2",
       "versions": [
+        {
+          "version": "0.13.2",
+          "releasedAt": "2026-12-01T12:55:04.350Z",
+          "releaseNotes": "Active Choices cascade parameters: branch dropdown and dynamically refreshed module multi-select backed by Jenkins native form/Stapler option endpoints; filterable multi-select with select-all, clear, selected count and keyboard navigation; 60-second per-job option cache, stale-value reconciliation and faster branch switching. Also stops tracking internal docs in the public repository.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-arm64.dbxp",
+              "sha256": "41b92e9d3065c8deb29350438fb81cb0a72d9e8fcac8aa31f475ab423dcc3724",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5000431
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-darwin-x64.dbxp",
+              "sha256": "9720f9a27d55d0c6260a0c7ec165aa1ceb253a0cc207f6d1833ab8a25627901e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5254532
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-arm64.dbxp",
+              "sha256": "7946cd641e8e5e4e315b4b879cf334a88ead5c64e13485bcdf7a3d6dd21f98fa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4985811
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-linux-x64.dbxp",
+              "sha256": "6af3227b8ff44ce18e7258813bb2b9026fdbe49df3ad2a625fa9693ba0778c05",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5321236
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.13.2/io.github.nixing178.jenkins-0.13.2-windows-x64.dbxp",
+              "sha256": "4fee0469099abbd60629ccff61df6da6457dc7b3c305cd4c313fe84e2206467a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5358832
+            }
+          ]
+        },
         {
           "version": "0.13.1",
           "releasedAt": "2026-11-13T02:50:36.930Z",
@@ -15332,7 +16172,7 @@
       "description": "Local-first music service and player: library scanning, native playback, playlists, word-level lyrics and an immersive 3D stage, all running on your own machine. Users who need online music must download the DBX Full edition separately: https://github.com/onceMisery/hertz-studio/releases",
       "publisher": "oncemisery",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.7/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/icon.svg",
       "tags": [
         "music",
         "player",
@@ -15345,11 +16185,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/onceMisery/hertz-studio/tree/hertz-plugin-standard-v0.3.7",
+      "source": "https://github.com/onceMisery/hertz-studio/tree/hertz-plugin-standard-v0.3.11",
       "homepage": "https://github.com/onceMisery/hertz-studio",
       "license": "MIT",
-      "latestVersion": "0.3.7",
+      "latestVersion": "0.3.11",
       "versions": [
+        {
+          "version": "0.3.11",
+          "releasedAt": "2026-12-03T08:43:13.003Z",
+          "releaseNotes": "## Hertz Studio DBX Standard 0.3.11\n\n正式版本号 `0.3.11`，源码基线为 GitHub master 最新提交 [`29459985`](https://github.com/onceMisery/hertz-studio/commit/29459985504face7f352d6ba947d8f440172a805)。该提交在独立版 0.3.11（`2a619b6`）之后，额外包含播放页统一沉浸双栏、队列页重做与设置高级分组等 UI 更新。这是 DBX 商店的未签名候选，签名由 DBX 侧维护者完成。\n\n### 安装\n\n需要 DBX `>= 0.6.35`。下载对应平台的 `.dbxp`，从 DBX 插件管理中安装。插件 ID 为 `io.github.oncemisery.hertz-studio`。\n\n| 平台 | 文件 |\n| --- | --- |\n| Windows x64 | `io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp` |\n| Linux x64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp` |\n| Linux arm64 | `io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp` |\n| macOS x64 | `io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp` |\n| macOS Apple Silicon | `io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp` |\n\n### 本次更新（商店 0.3.7 → 0.3.11）\n\n- **音质管线**：新增合格品质管线与输出控制，固定 EQ 过渡更平滑，预览与响度对比采用不可变源。\n- **播放页**：统一沉浸双栏版面（左封套 / 右歌词），顶栏可切换「艺术封套 / 黑胶唱盘」与「双语注释」，窄屏保留封面 / 歌词页签。\n- **队列页**：新增「正在播放」卡（封面 / 进度 / 上下首），行内补封面、当前行电平条与悬停移出，头部加入随机播放队列。\n- **播放栏与侧栏**：播放栏精简并补齐设置分类，侧栏与内容页重做，修复沉浸歌词滚动与定位。\n- **设置**：「高级外观与设备」与「专业」拆成分块卡片，六段 EQ 折叠面板与频段网格重排。\n- **播客与阅读**：播客默认搜索、阅读全文。\n- **应用内更新**：独立版支持检查、下载与安装更新（不影响插件形态）。\n\nStandard 保留本地 / WebDAV、Jamendo、ccMixter 与公开播客；Jamendo 需要用户配置自己的 client_id。\n\n插件自带 `bin/dbx-plugin-hertz`，通过 stdio JSON-RPC 与宿主通信。本 Release 提供五个平台的未签名候选及 `release-candidates.json`，DBX Store 上架还需要维护者审核和签名。\n\n验证：由 release dbx plugin 工作流构建五个目标。本次为未签名候选，不证明真实商店签名、净系统安装或全部宿主图形界面旅程。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-arm64.dbxp",
+              "sha256": "463040c38d759b050ac7c3b710ab51c55edc6b34ed86c7588f0c61f12b02e3c2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15578095
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-darwin-x64.dbxp",
+              "sha256": "a399649000d4ed64788dcfb8d18883eef29ccf8db04e29f198bd7d47d2406f06",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16768190
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-arm64.dbxp",
+              "sha256": "49135826c06687fd2dd65865cacb64d8109b6484a90af53cb3275927213968a9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17402048
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-linux-x64.dbxp",
+              "sha256": "33bbe3fde4a4c07940397c513b4779728fa8bb35f0be517ae220c6c11f31572c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17702332
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.oncemisery.hertz-studio/0.3.11/io.github.oncemisery.hertz-studio-0.3.11-windows-x64.dbxp",
+              "sha256": "3ad7a6559ea80703ce485c86e303b83c875e4e06e9cc5c07702a6403515a00e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15358741
+            }
+          ]
+        },
         {
           "version": "0.3.7",
           "releasedAt": "2026-11-23T07:23:37.452Z",
@@ -17666,10 +18548,10 @@
     {
       "id": "io.github.xinmengzou.s3plus",
       "name": "S3 Browser Plus",
-      "description": "S3-compatible object storage plugin for DBX, a community fork of S3 Browser with upload, preview, and connection-form enhancements.",
+      "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser: browse buckets and objects with folder trees and prefix search, upload files, folders, and clipboard images, download singly or as ZIP, preview text, media, and archives in a slide-in details drawer, manage rename, delete, and version history, inspect bucket info, and share links as signed or permanent direct URLs. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, and other S3-compatible services.",
       "publisher": "xinmengzou",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.3.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -17677,16 +18559,114 @@
         "object-storage"
       ],
       "permissions": [
-        "host.events",
         "host.binary",
         "host.clipboard:read",
+        "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.2.1",
+      "source": "https://github.com/xinmengzou/dbx-plugin-s3plus/tree/v0.4.1",
       "homepage": "https://github.com/xinmengzou/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.4.1",
       "versions": [
+        {
+          "version": "0.4.1",
+          "releasedAt": "2026-12-03T08:36:18.947Z",
+          "releaseNotes": "Object preview is now an Aliyun-console-style details drawer instead of a fixed side pane: it slides over a full-width object list, opens from the row details button, double-click, context menu, or the toolbar, closes via the X button, an outside click, or Escape, and offers previous/next navigation across the listed files. Inside the drawer the file name, the bucket-less relative path, and the ETag are one-click copyable, a 24-hour presigned link can be quick-copied without opening the share dialog, and download, share, version history, rename, and delete sit at the bottom. Breadcrumbs now read s3://bucket/path — the redundant S3 root node is gone and bucket-pinned connections show the bucket name immediately. The Share dialog no longer breaks its layout on very long object names (wider dialog, two-line name clamp, no horizontal scrolling), and the 'Public URL base' connection field is renamed 'Custom domain' with a clearer description.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-darwin-arm64.dbxp",
+              "sha256": "dbba58a87656fe4facd83b973b359f73f2ba37bc8d36449d3251fc7946f50210",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6501043
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-darwin-x64.dbxp",
+              "sha256": "d327b5806c70d040d0b016d08324bec3f8741d260e5113c6d93ad7a68cdd5cec",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6853818
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-linux-arm64.dbxp",
+              "sha256": "2f16aa865aced313213367da51f8d7199ccc5e8b03d2e4a1700fcee2bc0beb21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6410432
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-linux-x64.dbxp",
+              "sha256": "c5bd2f2e55d56a2434c4ca43a40e7e2c76936c72eafdbfd521d9ff6165ffad1c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6860445
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-windows-arm64.dbxp",
+              "sha256": "ede6b000c9bf3afed298f361cd76e533e033c2e750d040668fe7684b04479be2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6377395
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.1/io.github.xinmengzou.s3plus-0.4.1-windows-x64.dbxp",
+              "sha256": "df35a32e0476b0e3172d217ce67986f1ea46e70a91f7cf23a5b8ffb9bc78817f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6866996
+            }
+          ]
+        },
+        {
+          "version": "0.4.0",
+          "releasedAt": "2026-12-01T12:54:41.448Z",
+          "releaseNotes": "Share links now offer three types: signed URLs (unchanged default, 1h/24h/7d), unsigned endpoint direct links, and permanent custom-domain direct links — the plugin never changes bucket ACLs, so whether a direct link opens is decided by the bucket's own access policy. Set the new optional Public URL base connection field for buckets served by a custom domain or CDN. Clipboard image uploads keep the 24-hour signed Markdown as default and add a copyable permanent-link row. Credentials scoped to a single directory inside a bucket now pass connection verification: the probe listing carries the base path prefix, and the bucket field explains directory-level permissions. This release also ships host-aware download limits (8 GiB streaming on newer DBX hosts, 256 MiB otherwise) and a refreshed plugin icon and description.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-arm64.dbxp",
+              "sha256": "9b34b35f1a08619ab12d24bc26573c94686b5273e2b0e78b29a1e641c39b9c78",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6499294
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-darwin-x64.dbxp",
+              "sha256": "bb0aa0d7014ba48b3977ded87bd9fd1c11deb51655fdd7d33df95e1eb1462b0e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6852077
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-arm64.dbxp",
+              "sha256": "8558e4098d24f295995a5f5edba56354a86d6a8016970be64ae9ea0e8ea18482",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6408686
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-linux-x64.dbxp",
+              "sha256": "4ded126324266096211a7ae10ba97d9511ad49c953aa42b2297da683e2b35b21",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6858703
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-arm64.dbxp",
+              "sha256": "dcb813cd572d395c42d2bfcb5c8da4d9639c2d019a1ddb7bb701ea7001b69359",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6375650
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.xinmengzou.s3plus/0.4.0/io.github.xinmengzou.s3plus-0.4.0-windows-x64.dbxp",
+              "sha256": "7a233eb245293653ee6041a8d80404e945c864bc056fe9af26679ea1b2dbe5e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6865262
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-11-29T17:03:39.262Z",
@@ -17789,7 +18769,7 @@
       "localizations": {
         "zh-CN": {
           "name": "S3 Browser Plus",
-          "description": "S3 兼容对象存储插件，S3 Browser 社区增强版：上传体验、预览面板与连接表单增强。"
+          "description": "S3 兼容对象存储浏览器，S3 Browser 社区增强版：目录树与前缀搜索浏览桶和对象，上传文件、文件夹与剪贴板图片，单文件或 ZIP 打包下载，以侧滑详情抽屉预览文本、媒体与归档，重命名、删除与版本历史管理，只读桶信息，分享支持签名链接与永久直链。兼容 AWS S3、阿里云 OSS、腾讯云 COS、Cloudflare R2、MinIO 等 S3 兼容服务。"
         }
       }
     },
@@ -18078,10 +19058,10 @@
     {
       "id": "io.github.yuzhi.modbus",
       "name": "Modbus TCP",
-      "description": "Read and write Modbus TCP registers on PLCs, gateways and remote IO at the host and port you enter (502 by default), down to the raw TX/RX frames of every request.",
+      "description": "Read and write Modbus TCP registers on PLCs, gateways and remote IO couplers, connecting to the host and port you enter (502 by default). Devices and address ranges are configured inside the workbench, with polling and inline writes that only send on Enter.",
       "publisher": "yuzhi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/icon.svg",
       "tags": [
         "modbus",
         "modbus-tcp",
@@ -18091,13 +19071,56 @@
         "scada"
       ],
       "permissions": [
+        "host.ai",
         "host.storage"
       ],
-      "source": "https://github.com/bobocha214/dbx-plugin-modbus/tree/v0.2.2",
+      "source": "https://github.com/bobocha214/dbx-plugin-modbus/tree/v0.3.0",
       "homepage": "https://github.com/bobocha214/dbx-plugin-modbus",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "releasedAt": "2026-12-01T13:19:17.287Z",
+          "releaseNotes": "v0.3.0 更新：修复运行一段时间后持续报错的问题——轮询不再清除重连定时器，掉线设备按 1→30 秒退避重连，不再每个周期重新拨号，避免重连风暴耗尽 PLC/网关连接数；设备探测复用同一条连接；MBAP 失步（事务 id 不匹配、协议 id 错误、响应截断）改为丢弃旧连接后重试一次，Modbus 异常响应仍不重试。新增 host.ai 权限，工作台 AI 推荐与 DBX Agent 可用；modbus_read 增加 connectionId 声明并接通宿主绑定到当前聚焦设备的会话。五个工具开放到外部 DBX MCP server：读取与列出设备为只读（access: read），写入、创建设备、配置设备为可写（access: write），所有写工具额外要求显式 confirm: true；写入仅支持线圈与保持寄存器。设备定义在工作台与 sidecar 间双向同步，MCP 创建的设备在下次打开工作台时可见；设备页新增刷新按钮，停留在设备页时每 5 秒自动同步，AI 在页面打开期间创建的设备会直接出现，保存改为合并推送不会抹掉它，删除设备会一并删除镜像定义。地址按 PLC 文档编号显示：保持寄存器从 40001、输入寄存器从 30001、离散输入从 10001、线圈从 00001 起，输入框仍填 0 起的协议地址，AI 结果附带 plcAddress。最低宿主版本提升到 DBX ≥ 0.6.31。\n\nv0.3.0 delivers a fix for the errors that appeared after a device had been running for a while: the polling loop no longer clears the reconnect timer, so a dropped device retries on a 1→30 s backoff instead of redialling every tick — no more reconnect storms exhausting the PLC's connection slots. The dial probe reuses one socket, and out-of-sync MBAP frames (mismatched transaction id, wrong protocol id, truncated response) are retried once on a fresh connection; Modbus exception responses are still never retried. It also adds host.ai and wires modbus_read to the host-bound, currently focused workbench device, so the DBX Agent reads the right device. Five tools are exposed on the external DBX MCP server: modbus_read and modbus_list_devices are read-only (access: read), while modbus_write, modbus_create_device and modbus_configure_device are writable (access: write). Every mutating tool also requires an explicit confirm: true, and writes are limited to coils and holding registers. Device definitions mirror between the workbench and the sidecar, so MCP-created devices show up on the next workbench load; the device page also offers a refresh button and re-reads the mirror every five seconds, so a device the AI creates while the page is open appears on its own. Workbench saves merge into the mirror instead of replacing it, and deleting a device removes its mirrored definition. Addresses now read the way PLC documentation numbers them: holding registers from 40001, input registers from 30001, discrete inputs from 10001 and coils from 00001, while the start field still takes the zero-based protocol address and AI read results carry a plcAddress. The minimum host version is now DBX ≥ 0.6.31.\n\nStore note: the new host.ai permission covers only the workbench's AI prompt chips and the MCP tools; the plugin itself never calls a model API and has no external endpoints. When the MCP tools are exposed to the host dbx-mcp server (external tools), a caller can obtain the device list (name, host, port, unit ID, timeouts, byte/word order), register reads with raw request/response frames, and — through the write-class tools, which require confirm — write coils/holding registers and create or re-configure devices (which opens a TCP connection to the given host:port and probes holding register 0).",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/io.github.yuzhi.modbus-0.3.0-darwin-arm64.dbxp",
+              "sha256": "fcb8608c42595a365a2763ed2f9a9d3cd6e534615cf7323a1b2ee4a387e9bc60",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 445231
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/io.github.yuzhi.modbus-0.3.0-darwin-x64.dbxp",
+              "sha256": "029dbf130c9130e39dec8065cf806db53416a3b69588ca915ae5e98807f92b1c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 471673
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/io.github.yuzhi.modbus-0.3.0-linux-arm64.dbxp",
+              "sha256": "bceb9d73955cb50560dbb0f327e094fea9b670a5c3c0078c825c7024741487ee",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 468877
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/io.github.yuzhi.modbus-0.3.0-linux-x64.dbxp",
+              "sha256": "66527350e9a97292b81703d31032c82e997a7385bc5d7a4d398760b559291bb8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 493485
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.modbus/0.3.0/io.github.yuzhi.modbus-0.3.0-windows-x64.dbxp",
+              "sha256": "c569ab8ecf051ca826b2db7d19f492fe78c99f0ab650e14b2399b77e84111b63",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 404024
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:47:11.880Z",
@@ -18228,7 +19251,7 @@
       "localizations": {
         "zh-CN": {
           "name": "Modbus TCP",
-          "description": "读写 PLC、网关与远程 IO 上的 Modbus TCP 寄存器，连接你填写的 host:port（默认 502），可查看每次读写的原始 TX/RX 报文。"
+          "description": "读写 PLC、网关与远程 IO 上的 Modbus TCP 寄存器，主动连接你填写的 host:port（默认 502）；设备与地址范围都在工作台里配置，支持周期轮询与双击内联写入（只有回车才会发送）。"
         }
       }
     },
@@ -19303,6 +20326,48 @@
         "zh-CN": {
           "name": "Windows 原生远程桌面 (mstsc)",
           "description": "在 DBX 连接树中管理 Windows 远程桌面，双击条目发起连接。"
+        }
+      }
+    },
+    {
+      "id": "local.snailjob",
+      "name": "SnailJob",
+      "description": "Manage SnailJob schedules, workflows, retries and alerts in DBX. Inspect execution logs and monitor nodes from the workbench or through DBX MCP.",
+      "publisher": "wuyunkang",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/local.snailjob/0.2.2/icon.svg",
+      "tags": [
+        "snailjob",
+        "scheduler",
+        "workflow",
+        "monitoring",
+        "mcp"
+      ],
+      "permissions": [],
+      "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.2",
+      "homepage": "https://github.com/wuyunkang/dbx-snailjob",
+      "license": "MIT",
+      "latestVersion": "0.2.2",
+      "versions": [
+        {
+          "version": "0.2.2",
+          "releasedAt": "2026-12-03T08:48:25.699Z",
+          "releaseNotes": "Initial DBX Store submission for Windows x64. Includes the SnailJob workbench and 64 tools for DBX MCP and built-in AI.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.2/local.snailjob-0.2.2-windows-x64.dbxp",
+              "sha256": "200b83f0e30ec9cd9fb3fb847be159f6b3c535f63595930068d607a23fa52c62",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6524900
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "SnailJob",
+          "description": "在 DBX 中管理 SnailJob 调度任务、工作流、重试和告警，通过工作台或 DBX MCP 查看执行日志、监控节点。"
         }
       }
     },
