@@ -1,29 +1,4 @@
 {
-  "schemaVersion": 1,
-  "id": "local.archery.nativebridge",
-  "publisher": "lyj5812",
-  "version": "0.3.2",
-  "name": "Archery Native Workbench",
-  "description": "Use DBX native MySQL and Redis queries with Archery SQL review workflows.",
-  "icon": "https://raw.githubusercontent.com/lyj5812/dbx-plugin-archery-native/v0.3.2/assets/plugin.svg",
-  "tags": ["Archery", "MySQL", "Redis", "SQL review"],
-  "permissions": ["host.workbench"],
-  "source": "https://github.com/lyj5812/dbx-plugin-archery-native/tree/v0.3.2",
-  "homepage": "https://github.com/lyj5812/dbx-plugin-archery-native",
-  "license": "Apache-2.0",
-  "releaseNotes": "Initial Marketplace candidate: Archery MySQL and Redis native bridges, DBX native query integration, SQL review workflows, and Windows lifecycle management.",
-  "localizations": {
-    "zh-CN": {
-      "name": "Archery 原生工作台",
-      "description": "在 DBX 中使用 Archery 的 MySQL、Redis 原生查询和 SQL 审核流程。"
-    }
-  },
-  "targets": [
-    {
-      "target": "windows-x64",
-      "url": "https://github.com/lyj5812/dbx-plugin-archery-native/releases/download/v0.3.2/local.archery.nativebridge-0.3.2-windows-x64.dbxp",
-      "sha256": "e2c47d018eb3dc0b988b853e5546ade8328e53f38a0b3523f03dacd26c2260d2",
-      "size": 8677166
-    }
-  ]
+  "plugin": {"id":"local.archery.nativebridge","publisher":"lyj5812","version":"0.3.3","name":"Archery Native Workbench","description":"Use DBX native MySQL and Redis queries with Archery SQL review workflows.","permissions":["host.workbench"]},
+  "artifacts": [{"target":"windows-x64","url":"local.archery.nativebridge-0.3.3-windows-x64.dbxp","sha256":"230b7bac03152df7daca13ac14e0de6ee44d9e25460e5c3bea4ec4d21da3cec9","size":8677742}]
 }
