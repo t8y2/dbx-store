@@ -4,14 +4,14 @@
   "publisher": "lyj5812",
   "version": "0.3.4",
   "name": "Archery Native Workbench",
-  "description": "Use DBX native MySQL and Redis queries with Archery SQL review workflows.",
+  "description": "Use DBX native MySQL and Redis queries with Archery SQL review workflows. Windows x64 uses native process integration for on-demand bridge lifecycle.",
   "icon": "https://raw.githubusercontent.com/lyj5812/dbx-plugin-archery-native/v0.3.4/assets/plugin.svg",
   "tags": ["Archery", "MySQL", "Redis", "SQL review"],
-  "permissions": ["host.workbench"],
+  "permissions": ["host.binary", "host.workbench"],
   "source": "https://github.com/lyj5812/dbx-plugin-archery-native/tree/v0.3.4",
   "homepage": "https://github.com/lyj5812/dbx-plugin-archery-native",
   "license": "Apache-2.0",
-  "releaseNotes": "Fix Archery libra compatibility by rewriting DBX LEFT(text, length) preview expressions to SUBSTRING(text, 1, length).",
-  "localizations": {"zh-CN": {"name": "Archery 原生工作台", "description": "在 DBX 中使用 Archery 的 MySQL、Redis 原生查询和 SQL 审核流程。"}},
-  "targets": [{"target":"windows-x64","url":"https://github.com/lyj5812/dbx-plugin-archery-native/releases/download/v0.3.4/local.archery.nativebridge-0.3.4-windows-x64.dbxp","sha256":"374f4843d1e5e1c08d7deb490b1be765e3c3c9923c471520059ac5c9b68faff1","size":8678289}]
+  "releaseNotes": "Declare host.binary and disclose Windows PowerShell, scheduled task, DBX launch and shortcut integration. Also fix Archery libra LEFT() compatibility.",
+  "localizations": {"zh-CN": {"name": "Archery 原生工作台", "description": "在 DBX 中使用 Archery 的 MySQL、Redis 原生查询和 SQL 审核流程；Windows x64 使用原生能力按需管理桥接生命周期。"}},
+  "targets": [{"target":"windows-x64","url":"https://github.com/lyj5812/dbx-plugin-archery-native/releases/download/v0.3.4/local.archery.nativebridge-0.3.4-windows-x64.dbxp","sha256":"d0385cf9e1e4e068332fa5522431f8ec77259f2a7ec2f8a51a0b3803e1ce9883","size":8678303}]
 }
