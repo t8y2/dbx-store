@@ -1502,7 +1502,7 @@
       "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
       "publisher": "dnl",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/icon.svg",
       "tags": [
         "dashboard",
         "visualization",
@@ -1512,13 +1512,42 @@
       "permissions": [
         "host.connections:read",
         "host.data:read",
-        "host.storage"
+        "host.storage",
+        "host.ai"
       ],
-      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.0",
+      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
       "homepage": "https://github.com/linCoder96/dbx-chart-board",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2026-12-04T07:31:12.679Z",
+          "releaseNotes": "ChatBoard 0.2.1: session result cache with diff rendering (no full re-query on board switch), optional per-board auto refresh, per-card PNG export, drag-to-place card layout, 7 MCP tools (idempotent add_card; new update_card/create_board/rename_board/remove_board), card health feedback so agents can self-check and repair, and in-place result-view onboarding when no board matches the query connection. Cards still bind strictly to the result connection.\n\nNew: Chat mode in the card dialog uses the host AI (default model) to generate a read-only SQL statement from a plain-language description, filled back into the SQL box for review before running.\n\nStore note: 0.2.1 adds the host.ai permission. It is used only by the optional Chat mode to call ai.listModels / ai.generateText. The host asks for confirmation before every generation, and the plugin receives plain text only (no tools, no file writes, no credentials). SQL execution still goes through host.data:read with per-connection consent.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-darwin-arm64.dbxp",
+              "sha256": "06342cda2eb37094529d88bfd7cfe38344e9500c655af2e90349a7c9807c15be",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40734974
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-linux-x64.dbxp",
+              "sha256": "c5f65fad7965d34a5dfaf1ec424b205ae415aa325dce2c33240520ef4805084b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51743485
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/com.dnl.dbx-chart-board-0.2.1-windows-x64.dbxp",
+              "sha256": "98abb4ade93def4f1405e064cfb3fb03fb91882b28e7b01589d3e76e34f8c88b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54834590
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "releasedAt": "2026-12-01T13:19:47.219Z",
@@ -11007,7 +11036,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11015,19 +11044,61 @@
         "remote"
       ],
       "permissions": [
-        "host.events",
+        "host.ai",
         "host.binary",
-        "host.filesystem",
-        "host.workbench",
-        "host.storage",
         "host.clipboard:read",
-        "host.ai"
+        "host.events",
+        "host.filesystem",
+        "host.storage",
+        "host.workbench"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.1",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.3",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-04T07:39:59.226Z",
+          "releaseNotes": "Fixes command-history corruption after recalling and editing a command with the arrow keys, imports zsh/bash timestamps with aligned metadata, and stops recording password/OTP/selection prompt answers. RDP/VNC/Telnet connections without a saved password are no longer dialed as SSH, and plugin corner radii now follow the host --radius so tabs, popovers and panels match DBX.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-arm64.dbxp",
+              "sha256": "83ca39bf604d23a9a72ea5b658d9ef303e4873ab8804ac513771d08f912e3246",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16093662
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-x64.dbxp",
+              "sha256": "2b8174ff46afce384f2c2aff4bd45e4a96e0278dfd7dabe164367dcb851bf1f2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16772736
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-arm64.dbxp",
+              "sha256": "bec3b24283d64b5c340f345a5bc06a69f18ab70a87df1db2959a9ea72ea8f168",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17449058
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-x64.dbxp",
+              "sha256": "6388defbb221f72a839008c89ab896376a2c38c1edbcc10eec081c95d96bba66",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17941012
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-windows-x64.dbxp",
+              "sha256": "1d1d951c60f47ae068c0deefa722f63eb3f45c3f53df45b3ea4f3c9876107856",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15680714
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-11-23T05:40:38.307Z",
@@ -11115,9 +11186,11 @@
       ],
       "localizations": {
         "zh-CN": {
+          "name": "RemoteX",
           "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
+          "name": "RemoteX",
           "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
@@ -14381,7 +14454,7 @@
       "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
       "publisher": "cn-hao",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/icon.svg",
       "tags": [
         "mysql",
         "schema",
@@ -14392,11 +14465,53 @@
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.12",
+      "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.26",
       "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
       "license": "MIT",
-      "latestVersion": "0.9.12",
+      "latestVersion": "0.9.26",
       "versions": [
+        {
+          "version": "0.9.26",
+          "releasedAt": "2026-12-04T07:34:11.813Z",
+          "releaseNotes": "本次更新简化了设置弹窗，并改进了结构对比的 SQL 生成和批量选择。\n\n1. 简化设置弹窗，移除多余边框和说明文字。关闭「按库名模板预选」时隐藏模板输入框。\n2. 界面字体跟随 DBX 设置，移除内置第三方字体。\n3. 结构对比结果使用同一个按钮切换「全选」和「全不选」。\n4. 开启删除选项后，多余表、字段、索引等变更会生成可执行 SQL。该选项默认关闭。请在执行前确认删除范围。\n\n兼容 DBX 0.6.0 及以上版本。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-arm64.dbxp",
+              "sha256": "4a8cab9a8aa661aa9f99e421b63244cadbfe850d8c9f84b07c3df9ac32129f89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6589229
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-x64.dbxp",
+              "sha256": "03c60ae439f2f89e3c3615f96087226f3d4ea17a133a20d434f047ec83200aa4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7034255
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-arm64.dbxp",
+              "sha256": "bcbfa5b442f4339091169fb6045b666dd3afe19de407dc0b196954f4e223e8ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6367801
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-x64.dbxp",
+              "sha256": "b34a4683031eda3db8d79a7149fb05aea14a37bafe0c5d80f63ecf2e9c937aae",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6943411
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-windows-x64.dbxp",
+              "sha256": "1349005b27111b5baa88d78a9ca88e51c86f7c78f790856213e52d9a8fce5330",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7098205
+            }
+          ]
+        },
         {
           "version": "0.9.12",
           "releasedAt": "2026-12-02T04:12:22.059Z",
@@ -19143,27 +19258,71 @@
     {
       "id": "io.github.yuzhi.opcua",
       "name": "OPC UA",
-      "description": "Browse the OPC UA address space and read or write node values on the endpoint you enter (4840 by default); certificates verified by default, writes sent only by the Write button.",
+      "description": "Browse the OPC UA address space of PLCs and servers, then read and write node values. A saved connection is a named workspace: host, port, user name and the trust-any-certificate switch are configured per device inside the workbench. Server certificates are verified by default and the trust switch can only be changed by a human there. Device passwords are never written to disk — they stay in the sidecar process memory for the session, and no MCP tool accepts password, secret or trust_insecure (the user name is a plain identifier and may be passed). Writes require confirm: true and are read back and compared before being reported as verified.",
       "publisher": "yuzhi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/icon.svg",
       "tags": [
         "opcua",
         "opc-ua",
         "plc",
         "industrial",
         "iot",
-        "scada"
+        "scada",
+        "mcp",
+        "ai"
       ],
       "permissions": [
         "host.connections:read",
         "host.workbench"
       ],
-      "source": "https://github.com/bobocha214/dbx-plugin-opcua/tree/v0.2.2",
+      "source": "https://github.com/bobocha214/dbx-plugin-opcua/tree/v0.3.3",
       "homepage": "https://github.com/bobocha214/dbx-plugin-opcua",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.3.3",
       "versions": [
+        {
+          "version": "0.3.3",
+          "releasedAt": "2026-12-04T07:44:21.209Z",
+          "releaseNotes": "v0.3.3 更新说明（第二轮安全审阅的修复，含 0.3.2 的离线可用性与 0.3.1 的安全修复）：\n\n设备与连接\n- 改连接目标即清除内存密码：主机、端口、用户名或「信任任意证书」任一变化，侧车立刻丢弃该设备的内存密码（返回 passwordCleared），之后不会再把它发到新端点，界面提示「需要密码」并聚焦密码框；只改名称/备注不影响密码。\n- 连接失败不再报成功：device/connect 与 MCP connect_device 在设备不可达时返回 connected:false 和真实原因，不再恒为 true（此前界面会显示已连接并去读根节点）。\n- connection/disconnect 现在按设备会话解析：工作区断开能真正移除 device:<id> 会话并解除绑定，不再残留事件循环。\n\n写入校验\n- 写后回读按数据类型精确比对：Int64/UInt64 走整数精确比较（此前经 f64，9007199254740993 与 ...992 会被误判 verified），Float 按 f32 精度、Double 相对容差 1e-12 比较，逐点输出 comparedAs 说明比较方式。\n\n其它\n- OPC UA 客户端私钥文件权限收紧到 0600（目录仍 0700）。\n- list_devices 不再向模型返回本机绝对路径。\n- add_device 说明改为「不接受 password / secret / trust_insecure」（username 是明文标识，可传）。\n- 设备密码不再 trim，带首尾空格的密码按原样使用。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/io.github.yuzhi.opcua-0.3.3-darwin-arm64.dbxp",
+              "sha256": "739c8e99c71d2997374a47d3bb550eea7fb92b379436ca1c44fd05ce7b537552",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2598266
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/io.github.yuzhi.opcua-0.3.3-darwin-x64.dbxp",
+              "sha256": "305f62b644bfc6fbe6589e43120481d53c9b3a14c866397fbcaf07bef361f8af",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2737642
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/io.github.yuzhi.opcua-0.3.3-linux-arm64.dbxp",
+              "sha256": "afbf2ad1e063e5ce4f0575459ac2ceafa5fb2a60e2441761861343c5f10852cd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2737981
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/io.github.yuzhi.opcua-0.3.3-linux-x64.dbxp",
+              "sha256": "1a6a59f025afda56c198ac408d2e85b36b2417e79728e24616a9f1bdfda9e030",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2867279
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yuzhi.opcua/0.3.3/io.github.yuzhi.opcua-0.3.3-windows-x64.dbxp",
+              "sha256": "58736ffe7f544387765eeed606ba1c0a7a8bf6e20a986e7d67819dd9987ecd49",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2892585
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:47:28.879Z",
@@ -19294,7 +19453,7 @@
       "localizations": {
         "zh-CN": {
           "name": "OPC UA",
-          "description": "浏览 OPC UA 服务器的地址空间并读写节点值，直连你填写的 opc.tcp:// 端点（默认 4840）；证书默认校验，写入需点「写入」按钮才下发。"
+          "description": "浏览 PLC 和 OPC UA 服务器的地址空间，按数据类型读取与写入节点值。新建连接只填工作区名称，主机/端口/凭据按设备在工作台「设备」面板里配置；默认校验证书，信任任意证书只能由人在界面开启。设备密码不落盘（仅侧车内存），MCP 工具不接受 password / secret / trust_insecure（username 是明文标识，可以传）；写入需 confirm，并在写后回读比对才报 verified。"
         }
       }
     },
