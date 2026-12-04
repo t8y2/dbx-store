@@ -14410,7 +14410,7 @@
       "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
       "publisher": "cn-hao",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/icon.svg",
       "tags": [
         "mysql",
         "schema",
@@ -14424,8 +14424,50 @@
       "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.12",
       "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
       "license": "MIT",
-      "latestVersion": "0.9.12",
+      "latestVersion": "0.9.26",
       "versions": [
+        {
+          "version": "0.9.26",
+          "releasedAt": "2026-12-04T07:34:11.813Z",
+          "releaseNotes": "本次更新简化了设置弹窗，并改进了结构对比的 SQL 生成和批量选择。\n\n1. 简化设置弹窗，移除多余边框和说明文字。关闭「按库名模板预选」时隐藏模板输入框。\n2. 界面字体跟随 DBX 设置，移除内置第三方字体。\n3. 结构对比结果使用同一个按钮切换「全选」和「全不选」。\n4. 开启删除选项后，多余表、字段、索引等变更会生成可执行 SQL。该选项默认关闭。请在执行前确认删除范围。\n\n兼容 DBX 0.6.0 及以上版本。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-arm64.dbxp",
+              "sha256": "4a8cab9a8aa661aa9f99e421b63244cadbfe850d8c9f84b07c3df9ac32129f89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6589229
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-darwin-x64.dbxp",
+              "sha256": "03c60ae439f2f89e3c3615f96087226f3d4ea17a133a20d434f047ec83200aa4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7034255
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-arm64.dbxp",
+              "sha256": "bcbfa5b442f4339091169fb6045b666dd3afe19de407dc0b196954f4e223e8ea",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6367801
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-linux-x64.dbxp",
+              "sha256": "b34a4683031eda3db8d79a7149fb05aea14a37bafe0c5d80f63ecf2e9c937aae",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6943411
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.26/io.github.cn-hao.db-sidekit-0.9.26-windows-x64.dbxp",
+              "sha256": "1349005b27111b5baa88d78a9ca88e51c86f7c78f790856213e52d9a8fce5330",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7098205
+            }
+          ]
+        },
         {
           "version": "0.9.12",
           "releasedAt": "2026-12-02T04:12:22.059Z",
