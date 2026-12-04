@@ -14421,7 +14421,7 @@
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.12",
+      "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.26",
       "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
       "license": "MIT",
       "latestVersion": "0.9.26",
