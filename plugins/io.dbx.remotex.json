@@ -4,7 +4,7 @@
   "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
   "publisher": "apolloqi",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.1/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.3/assets/plugin.svg",
   "tags": [
     "ssh",
     "terminal",
@@ -12,18 +12,18 @@
     "remote"
   ],
   "permissions": [
-    "host.events",
+    "host.ai",
     "host.binary",
-    "host.filesystem",
-    "host.workbench",
-    "host.storage",
     "host.clipboard:read",
-    "host.ai"
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
   ],
-  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.1",
+  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.3",
   "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
   "license": "MIT",
-  "latestVersion": "0.1.1",
+  "latestVersion": "0.1.3",
   "versions": [
     {
       "version": "0.1.0",
@@ -108,13 +108,57 @@
           "size": 15663800
         }
       ]
+    },
+    {
+      "version": "0.1.3",
+      "releasedAt": "2026-12-04T07:39:59.226Z",
+      "releaseNotes": "Fixes command-history corruption after recalling and editing a command with the arrow keys, imports zsh/bash timestamps with aligned metadata, and stops recording password/OTP/selection prompt answers. RDP/VNC/Telnet connections without a saved password are no longer dialed as SSH, and plugin corner radii now follow the host --radius so tabs, popovers and panels match DBX.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-arm64.dbxp",
+          "sha256": "83ca39bf604d23a9a72ea5b658d9ef303e4873ab8804ac513771d08f912e3246",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 16093662
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-darwin-x64.dbxp",
+          "sha256": "2b8174ff46afce384f2c2aff4bd45e4a96e0278dfd7dabe164367dcb851bf1f2",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 16772736
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-arm64.dbxp",
+          "sha256": "bec3b24283d64b5c340f345a5bc06a69f18ab70a87df1db2959a9ea72ea8f168",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17449058
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-linux-x64.dbxp",
+          "sha256": "6388defbb221f72a839008c89ab896376a2c38c1edbcc10eec081c95d96bba66",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17941012
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.3/io.dbx.remotex-0.1.3-windows-x64.dbxp",
+          "sha256": "1d1d951c60f47ae068c0deefa722f63eb3f45c3f53df45b3ea4f3c9876107856",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 15680714
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
+      "name": "RemoteX",
       "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
     },
     "zh-TW": {
+      "name": "RemoteX",
       "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
     }
   }
