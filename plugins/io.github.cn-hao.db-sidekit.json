@@ -1,0 +1,72 @@
+{
+  "id": "io.github.cn-hao.db-sidekit",
+  "name": "DB Sidekit",
+  "description": "Compare local SQL schemas with connected MySQL databases and generate migration SQL for review.",
+  "publisher": "cn-hao",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/CN-hao/dbx-plugin-toolbox/956e6392163ab7bbe339dac50f6b26d918be6693/assets/plugin.svg",
+  "tags": [
+    "mysql",
+    "schema",
+    "database"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage"
+  ],
+  "source": "https://github.com/CN-hao/dbx-plugin-toolbox/tree/v0.9.12",
+  "homepage": "https://github.com/CN-hao/dbx-plugin-toolbox",
+  "license": "MIT",
+  "latestVersion": "0.9.12",
+  "versions": [
+    {
+      "version": "0.9.12",
+      "releasedAt": "2026-12-02T04:12:22.059Z",
+      "releaseNotes": "Initial DBX Store submission for DB Sidekit. Compare MySQL schemas with local SQL files and review the generated migration SQL.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-darwin-arm64.dbxp",
+          "sha256": "a9ef7131bbcb4e4895bae00da529fec7a6d03669903aa57a89328d8f07c14528",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6588345
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-darwin-x64.dbxp",
+          "sha256": "a9f6184afe03b44a1953a1695aebf8390b459e413936483903d0601c8ffb17dc",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7031799
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-linux-arm64.dbxp",
+          "sha256": "c9a3ff15bfb86d57927e34c6a6a735f12df60f6cb3be660b23bc7b844d926899",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6366016
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-linux-x64.dbxp",
+          "sha256": "379b5f2f2b0bba86932962371898b89a4b103958022d98fe45ea735a430dd07a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6942016
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.cn-hao.db-sidekit/0.9.12/io.github.cn-hao.db-sidekit-0.9.12-windows-x64.dbxp",
+          "sha256": "ee55424778a48c65542560446e8a9bac958a7853fd146e66a4fb468bbb51df6e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7096164
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "DB Sidekit",
+      "description": "数据库工具应用集合，提供本地 SQL 与数据库结构对比、变更脚本生成。"
+    }
+  }
+}

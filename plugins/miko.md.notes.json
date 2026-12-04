@@ -1,0 +1,78 @@
+{
+  "id": "miko.md.notes",
+  "name": "MIKO.MD 笔记",
+  "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
+  "publisher": "miko",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/mikodream/miko-md-dbx/v0.1.4/assets/plugin.svg",
+  "tags": [
+    "notes",
+    "markdown",
+    "filesystem",
+    "local-first",
+    "knowledge-base"
+  ],
+  "permissions": [
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.4",
+  "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.4",
+  "versions": [
+    {
+      "version": "0.1.4",
+      "releasedAt": "2026-11-29T17:33:22.096Z",
+      "releaseNotes": "新建「MIKO.MD 笔记」连接即可打开笔记工作台：真实 .md 文件与真实子目录，目录树拖拽整理，编辑器 + 实时预览，截图直接粘贴进 _assets，可导入 .md 与整个文件夹，整库 zip 备份/恢复，并以 mdnotes:// 作为虚拟文件系统浏览。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-darwin-arm64.dbxp",
+          "sha256": "9110a24f0f87fb7a4377efaa4ffdcb48d2a085e6082f7ad3977543237e5a6e4e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2049860
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-darwin-x64.dbxp",
+          "sha256": "3b8fbfff67a03217d1be07ec2cf9c111c805ca8567b5fbcceaebd9e96bb343fa",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2145285
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-linux-arm64.dbxp",
+          "sha256": "09396f3e25d8c2b491426766494174fcffef8e424e6a83132f29c685b3745cef",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2058001
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-linux-x64.dbxp",
+          "sha256": "b0f5e95bfb3f54153c6b9dbdc0eb83dbad422da1c5c5e4ac44dac1212711c3bf",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2189014
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/miko.md.notes-0.1.4-windows-x64.dbxp",
+          "sha256": "6c216dadda468d9a3c93f5aa79eb3e683bb014cc134b7789158b9dde54df497d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2238313
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "MIKO.MD 笔记",
+      "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。"
+    },
+    "en": {
+      "name": "MIKO.MD Notes",
+      "description": "Use a local folder as a notebook inside DBX: notes are real .md files, folders are real subdirectories, and the same vault is browsable as the mdnotes:// virtual filesystem. Supports pasting or dropping images, importing existing .md files and whole folders, plus full-vault zip backup and restore."
+    }
+  }
+}

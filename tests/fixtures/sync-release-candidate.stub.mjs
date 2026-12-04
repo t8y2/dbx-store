@@ -2,7 +2,7 @@
 // replace the real script with this stub so they stay offline and can force
 // per-plugin failures. Scenarios are provided through STUB_SCENARIOS, keyed by
 // release tag.
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const args = process.argv.slice(2);
@@ -10,10 +10,13 @@ const option = (name) => args[args.indexOf(name) + 1];
 const tag = option("--tag");
 const repository = option("--repository");
 const output = option("--output");
+const releaseNotesFile = option("--release-notes-file");
 
 const scenarios = JSON.parse(process.env.STUB_SCENARIOS ?? "{}");
 const scenario = scenarios[tag];
 if (!scenario) throw new Error(`stub has no scenario for ${tag}`);
+// Surfaces what the driver handed over as the GitHub release body.
+if (releaseNotesFile) console.log(`Release body for ${tag}: ${(await readFile(releaseNotesFile, "utf8")).length} chars`);
 
 if (scenario.failWrite && !path.isAbsolute(output)) {
   // Simulate a truncated candidate left behind by a failed repository write so
