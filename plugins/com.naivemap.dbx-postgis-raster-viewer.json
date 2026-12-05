@@ -4,7 +4,7 @@
   "description": "Raster view for PostGIS: client-side WKB decode, image rendering, pixel-value grid, per-band statistics and histograms.",
   "publisher": "naivemap",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/naivemap/dbx-postgis-raster-viewer/v0.2.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/naivemap/dbx-postgis-raster-viewer/v0.3.0/assets/plugin.svg",
   "tags": [
     "raster",
     "postgis"
@@ -14,10 +14,10 @@
     "host.data:read",
     "host.workbench"
   ],
-  "source": "https://github.com/naivemap/dbx-postgis-raster-viewer/tree/v0.2.0",
+  "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
   "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
   "license": "MIT",
-  "latestVersion": "0.2.0",
+  "latestVersion": "0.3.0",
   "versions": [
     {
       "version": "0.1.0",
@@ -44,6 +44,20 @@
           "sha256": "a5dc8f738a9cf29f60e7c3a48aa01eb9a2ed5425eb518760e0e2bc6c6828c472",
           "signingKeyId": "dbx-store-release-2026",
           "size": 53227
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "releasedAt": "2026-12-05T17:19:41.108Z",
+      "releaseNotes": "Export the current rendering as PNG (with a .pngw world file) or copy statistics as JSON/Markdown. Histogram bins now match PostGIS ST_Histogram heuristics, statistics are more precise, and decoding, zooming and histogram rendering are faster.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.naivemap.dbx-postgis-raster-viewer/0.3.0/com.naivemap.dbx-postgis-raster-viewer-0.3.0-universal.dbxp",
+          "sha256": "97d6e12a6ad1bbb22a7edac2e2b792416292eb03aef8f1de02e4b495b4c3bbff",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 58682
         }
       ]
     }
