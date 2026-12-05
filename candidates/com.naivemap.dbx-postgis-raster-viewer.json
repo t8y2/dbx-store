@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "com.naivemap.dbx-postgis-raster-viewer",
+  "publisher": "naivemap",
+  "version": "0.3.0",
+  "name": "PostGIS Raster Viewer",
+  "description": "Raster view for PostGIS: client-side WKB decode, image rendering, pixel-value grid, per-band statistics and histograms.",
+  "icon": "https://raw.githubusercontent.com/naivemap/dbx-postgis-raster-viewer/v0.3.0/assets/plugin.svg",
+  "tags": [
+    "raster",
+    "postgis"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.workbench"
+  ],
+  "source": "https://github.com/naivemap/dbx-postgis-raster-viewer",
+  "homepage": "https://github.com/naivemap/dbx-postgis-raster-viewer",
+  "license": "MIT",
+  "releaseNotes": "Export the current rendering as PNG (with a .pngw world file) or copy statistics as JSON/Markdown. Histogram bins now match PostGIS ST_Histogram heuristics, statistics are more precise, and decoding, zooming and histogram rendering are faster.",
+  "targets": [
+    {
+      "target": "universal",
+      "url": "https://github.com/naivemap/dbx-postgis-raster-viewer/releases/download/v0.3.0/com.naivemap.dbx-postgis-raster-viewer-0.3.0-universal.dbxp",
+      "sha256": "0f2d10449be5d1e73d73447b478889f845bc2b97f2719e2b44a9cf89d9148a0d",
+      "size": 57643
+    }
+  ]
+}
