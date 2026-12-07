@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.remotex",
+  "publisher": "apolloqi",
+  "version": "0.1.4",
+  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.4/assets/plugin.svg",
+  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.4",
+  "releaseNotes": "SFTP uploads now run one task per top-level folder with overwrite/rename/cancel prompts, continue past individual failures, and show size, mtime and permission bits in file rows. VNC gains a \"fill window\" zoom mode with scroll/pan, remembers the password in the encrypted plugin store, supports macOS Apple ARD account login, batches compressed frame updates for smoother rendering, detects servers that cannot resize, and stops polling the host clipboard in the background. VNC sessions also reclaim the full workbench width like RDP.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.4/io.dbx.remotex-0.1.4-darwin-arm64.dbxp",
+      "sha256": "a7a274e54c25cee899711a3269910693e7eda3f6f910f1321aa33a4f84144651",
+      "size": 16130559
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.4/io.dbx.remotex-0.1.4-darwin-x64.dbxp",
+      "sha256": "86cd1f6466162678e82dec4e164ac3c89139337d322aa6a4cab907b87bceb236",
+      "size": 16795289
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.4/io.dbx.remotex-0.1.4-linux-arm64.dbxp",
+      "sha256": "b162e19362e6ea022365e8ca59cfd4a5060195207444f2ac41a9400532c554ad",
+      "size": 17474617
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.4/io.dbx.remotex-0.1.4-linux-x64.dbxp",
+      "sha256": "e5019d675903c1ba55cb0ae8231db279bd0a71c2b5e65a3f3000d7bb51f44393",
+      "size": 17982293
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.4/io.dbx.remotex-0.1.4-windows-x64.dbxp",
+      "sha256": "558b4b90c3f044b403a81ef8ce89a96120073cd70af83eda46cddaf3ff877d86",
+      "size": 15699346
+    }
+  ]
+}
