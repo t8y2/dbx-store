@@ -4,7 +4,7 @@
   "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
   "publisher": "apolloqi",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.3/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.4/assets/plugin.svg",
   "tags": [
     "ssh",
     "terminal",
@@ -20,10 +20,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.3",
+  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.4",
   "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
   "license": "MIT",
-  "latestVersion": "0.1.3",
+  "latestVersion": "0.1.4",
   "versions": [
     {
       "version": "0.1.0",
@@ -148,6 +148,48 @@
           "sha256": "1d1d951c60f47ae068c0deefa722f63eb3f45c3f53df45b3ea4f3c9876107856",
           "signingKeyId": "dbx-store-release-2026",
           "size": 15680714
+        }
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "releasedAt": "2026-12-07T03:42:19.633Z",
+      "releaseNotes": "SFTP uploads now run one task per top-level folder with overwrite/rename/cancel prompts, continue past individual failures, and show size, mtime and permission bits in file rows. VNC gains a \"fill window\" zoom mode with scroll/pan, remembers the password in the encrypted plugin store, supports macOS Apple ARD account login, batches compressed frame updates for smoother rendering, detects servers that cannot resize, and stops polling the host clipboard in the background. VNC sessions also reclaim the full workbench width like RDP.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/io.dbx.remotex-0.1.4-darwin-arm64.dbxp",
+          "sha256": "9e666bd22d1dce9bfe393fd4b05186ce58f34015270f74f7d0f18e275ca8ba9a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 16131291
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/io.dbx.remotex-0.1.4-darwin-x64.dbxp",
+          "sha256": "9c56eff20410fd01a53675b02f4bedb994a89ab18c1898dcdc8bbaf000dbfccd",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 16796017
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/io.dbx.remotex-0.1.4-linux-arm64.dbxp",
+          "sha256": "42cf87174fef25ea4f03611307516fdf3d98aeeb704cc11918afbb91c6e78af6",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17475348
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/io.dbx.remotex-0.1.4-linux-x64.dbxp",
+          "sha256": "57de5174c864e865f897d812a520cb7a9597038ef57c34937e403b3f9756ee4d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17983021
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/io.dbx.remotex-0.1.4-windows-x64.dbxp",
+          "sha256": "baa252fc11147a800be4b3370a0bcfa0d0edba904c30e72fa62b967980b7e40d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 15700080
         }
       ]
     }
