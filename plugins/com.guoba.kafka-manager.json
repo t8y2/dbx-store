@@ -1,0 +1,68 @@
+{
+  "id": "com.guoba.kafka-manager",
+  "name": "Kafka Manager",
+  "description": "A fast, low-memory Kafka console for DBX: pin the topics you check every day, search recent messages with JSON highlighting, and pull every partition in parallel instead of one by one.",
+  "publisher": "guoba",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/guoba1/dbx-kafka-manager/v0.6.5/assets/plugin.svg",
+  "tags": [
+    "kafka",
+    "message-queue",
+    "streaming",
+    "devtools",
+    "monitoring"
+  ],
+  "permissions": [
+    "host.workbench",
+    "host.events",
+    "host.storage",
+    "host.connections:read"
+  ],
+  "source": "https://github.com/guoba1/dbx-kafka-manager/tree/v0.6.5",
+  "homepage": "https://github.com/guoba1/dbx-kafka-manager",
+  "license": "MIT",
+  "latestVersion": "0.6.5",
+  "versions": [
+    {
+      "version": "0.6.5",
+      "releasedAt": "2026-12-07T03:37:51.633Z",
+      "releaseNotes": "Favourites with pinning, parallel multi-partition fetching, per-topic consumer lag, resizable columns, and paged loading for very large result sets.",
+      "artifacts": [
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-darwin-x64.dbxp",
+          "sha256": "d90d62405d1a6bce4776764172a3a27c33b2ae811f4fb8d6b749b8b63e2a5585",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7375447
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-linux-arm64.dbxp",
+          "sha256": "20306c83fdb3829fad9227d9b3da4711e7f7f10c04789481ec652fa2124db7e6",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6585559
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-linux-x64.dbxp",
+          "sha256": "590ad585854de82c9a1877886f99d1b764f3b4695fca0b4def128492675703d0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7200802
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-windows-x64.dbxp",
+          "sha256": "2a8b3550d7231471c6c063c40f36d334aa6665f4bd82365ebb9022023ffc7faf",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7200972
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "Kafka Manager",
+      "description": "轻快的 Kafka 控制台：常用 Topic 收藏置顶、多分区并发拉取、消息 JSON 高亮、按 Topic 查消费组 Lag。Go 侧车实现，常驻内存仅几十 MB。"
+    }
+  }
+}

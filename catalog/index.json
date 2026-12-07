@@ -1765,6 +1765,74 @@
       }
     },
     {
+      "id": "com.guoba.kafka-manager",
+      "name": "Kafka Manager",
+      "description": "A fast, low-memory Kafka console for DBX: pin the topics you check every day, search recent messages with JSON highlighting, and pull every partition in parallel instead of one by one.",
+      "publisher": "guoba",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/icon.svg",
+      "tags": [
+        "kafka",
+        "message-queue",
+        "streaming",
+        "devtools",
+        "monitoring"
+      ],
+      "permissions": [
+        "host.workbench",
+        "host.events",
+        "host.storage",
+        "host.connections:read"
+      ],
+      "source": "https://github.com/guoba1/dbx-kafka-manager/tree/v0.6.5",
+      "homepage": "https://github.com/guoba1/dbx-kafka-manager",
+      "license": "MIT",
+      "latestVersion": "0.6.5",
+      "versions": [
+        {
+          "version": "0.6.5",
+          "releasedAt": "2026-12-07T03:37:51.633Z",
+          "releaseNotes": "Favourites with pinning, parallel multi-partition fetching, per-topic consumer lag, resizable columns, and paged loading for very large result sets.",
+          "artifacts": [
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-darwin-x64.dbxp",
+              "sha256": "d90d62405d1a6bce4776764172a3a27c33b2ae811f4fb8d6b749b8b63e2a5585",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7375447
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-linux-arm64.dbxp",
+              "sha256": "20306c83fdb3829fad9227d9b3da4711e7f7f10c04789481ec652fa2124db7e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6585559
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-linux-x64.dbxp",
+              "sha256": "590ad585854de82c9a1877886f99d1b764f3b4695fca0b4def128492675703d0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7200802
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.5/com.guoba.kafka-manager-0.6.5-windows-x64.dbxp",
+              "sha256": "2a8b3550d7231471c6c063c40f36d334aa6665f4bd82365ebb9022023ffc7faf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7200972
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Kafka Manager",
+          "description": "轻快的 Kafka 控制台：常用 Topic 收藏置顶、多分区并发拉取、消息 JSON 高亮、按 Topic 查消费组 Lag。Go 侧车实现，常驻内存仅几十 MB。"
+        }
+      }
+    },
+    {
       "id": "com.huangqiang.mdeditor",
       "name": "Markdown",
       "description": "A WYSIWYG Markdown editor for local files inside DBX, powered by iml-editor-lite (MIT) and Tiptap 2.",
@@ -7318,7 +7386,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.93/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -7335,8 +7403,50 @@
       "source": "https://github.com/jinpy666/dbx-plugin-files",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.93",
+      "latestVersion": "0.1.99",
       "versions": [
+        {
+          "version": "0.1.99",
+          "releasedAt": "2026-12-07T03:35:55.144Z",
+          "releaseNotes": "正式版（0.1.99）。相对 v0.1.93：新增文件「详情」面板与 S3 元数据编辑——files/info 展示校验和、user/system metadata、POSIX 权限位与属主（无 metadata 能力的后端优雅降级），files/setMetadata 可修改 Content-Type、Cache-Control 等头与 x-amz-meta-* 用户元数据（两跳服务端改写，不重传对象）；SFTP 支持权限修改与上传/新建目录权限继承（files/chmod，内置 rclone 升级 v1.75.2-dbx.2）；SSH/SOCKS5 传输层改走 proxy_route 的 runtime.proxy，并修复空 runtime.host 导致的端点解析失败；MCP 两阶段确认 token 绑定签发工具（安全修复，防止单文件删除被放大为递归清理）；修复 PDF 预览 worker 悬空请求与 rcd 环回端口竞争；升级 @file-viewer/* 至 3.3.7 并修正 :type 扩展名语义。文案补齐 7 语言。（#97、#98、#100、#104、#106）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-darwin-arm64.dbxp",
+              "sha256": "d1c436080ab6aa0ee5305817adcdd557d0e90f67bc4606d0de8a1dbcbaa3add6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40123340
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-darwin-x64.dbxp",
+              "sha256": "a41330ea7484f0850ebe1f39242c61a125f7c2fba8e9ce77402c1e812fd9dcda",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 42645754
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-linux-arm64.dbxp",
+              "sha256": "e376aa1cd5dd7babcf1e85a5ee5041109368767630c56e75f0b943238775cdda",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 36502221
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-linux-x64.dbxp",
+              "sha256": "c1882bd7dcf27838a54c58704073e336913d64d75a64839adfd3bcd0cd6a02aa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39448792
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-windows-x64.dbxp",
+              "sha256": "c7629c6f62ca1388f5bb77220fbe980b45917772b2fbdaf252a716f751f0715c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 38819127
+            }
+          ]
+        },
         {
           "version": "0.1.93",
           "releasedAt": "2026-11-17T02:56:19.966Z",
@@ -11523,7 +11633,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.18/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11542,8 +11652,50 @@
       "source": "https://github.com/jinpy666/dbx-plugin-ssh",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.18",
+      "latestVersion": "0.7.19",
       "versions": [
+        {
+          "version": "0.7.19",
+          "releasedAt": "2026-12-07T03:27:59.099Z",
+          "releaseNotes": "正式版，汇总 beta.1～beta.6：只读连接 Quick Sudo 逐条确认 · Docker 面板 sudo 模式与空状态 · sz 下载兼容 lrzsz 0.13.x 与重复定位修复 · 补全菜单交互与删空恢复 · 多格式预览引擎升级\n\n## ✨ 新功能与增强\n\n**🔐 只读连接 Quick Sudo 逐条确认**（beta.6）\n\n- 连接表单新增「只读连接允许 sudo」开关（`allow_read_only_sudo`，默认关闭）。开启后，只读连接不再完全禁用 sudo，终端里正常输入 sudo 命令即可在确认后提权。\n- 检测到 sudo 密码提示时，sidecar 不再直接注入凭据，而是先把即将执行的命令原文交给工作台确认；确认后只放行本次提示，并照常发出 `ssh/auto-sudo` 审计事件。\n- 取消确认、回到 shell 提示符或改为手动输入都会作废本次请求；裸 `Password:` 仍要求 sudo 上下文，通用自定义提示词在只读连接上不会自动应答。\n- 只读边界保持不变：SFTP、Docker、extract 与内部 sudo 写入继续拒绝；工作台 `ssh/exec` 仅在显式携带用户确认标记且连接开启开关时放行。\n\n**🐳 Docker 面板 sudo 模式**（beta.2）\n\n- Docker 浮窗新增显式 sudo 开关（仅 SSH 目标）。未加入 docker 组、但连接已配置 Quick Sudo 时，可直接以 root 查看与操作容器。\n- 一次性命令走 sudo-first（复用连接级 sudoers 白名单，密码只走 stdin）；流式日志与容器终端只接受已预热的 `sudo -n`，密码不进入 PTY 或日志流。\n\n## 🛠️ 修复\n\n- **Docker 容器列表空状态**（beta.3）：列表为空时居中显示容器图标、「没有容器」与说明；筛选无结果时显示「没有匹配当前筛选的容器」及清空筛选提示，七语文案同步。\n- **sz 下载兼容 lrzsz 0.13.x**（beta.2）：修复 ZRPOS 后首个数据块以 ZCRCW 结束并要求 ACK 时传输永久卡在首块的问题，0.12.20 与 0.13.1 均可正常落盘。\n- **sz 下载后重复打开下载目录**（beta.4）：post-ZFIN 容错收尾与正常完成收尾都会触发 `local/reveal`；完成收尾改为一次性，只有真正完成收尾的路径播报并定位目录（#350）。\n- **补全菜单交互**（beta.1）：`↑`/`↓` 切换时高亮项自动滚入可视区并解除 hover 预选；默认高亮第 0 项可由 `Tab` 直接填充；`↑` 召回历史或改写后删空当前行会自动恢复命令建议（`LineTrustTracker`）。\n- **多格式预览引擎升级**（beta.5）：14 个 `@file-viewer/*` 依赖从 `3.1.2` 统一升级至 `3.3.7`，修正 `FileViewerPreview` 向 `:type` 误传原始 MIME 的问题，补齐回归测试。\n\n## ⚠️ 重要变更\n\n- **默认行为不变**：`allow_read_only_sudo` 默认关闭，现有只读连接仍完全禁用 Quick Sudo。需要提权时，在连接设置 → 高级选项 → 开启「只读连接允许 sudo」。\n- **安全提示**：该功能涉及认证与命令执行，属高风险改动。建议先在测试连接上验证，再用于生产；每次确认框展示的是本地提交的命令行原文，请核对后再放行。\n\n---\n\n**验证**：`cargo test` 1613 项通过；`scripts/validate_repo.py` 通过；前端 `vue-tsc` 与 3109 项单测在 beta 阶段通过；本正式版代码与 `0.7.19-beta.6` 一致，仅版本号与 CHANGELOG 变更。\n\n**构建**：五平台 `.dbxp` 与 `release-candidates.json` 由 Release 工作流构建并上传。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/io.dbx.ssh-0.7.19-darwin-arm64.dbxp",
+              "sha256": "e2bcbad9b4e9afd57346db9bed2b1bb2a1048ab1cffcfbe8f47d3f136aae1cb6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20084260
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/io.dbx.ssh-0.7.19-darwin-x64.dbxp",
+              "sha256": "822385bfb017861f12faa4fa4523730dba2784003204ec3a59c1ec3d39500a7a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20779591
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/io.dbx.ssh-0.7.19-linux-arm64.dbxp",
+              "sha256": "68580fba804463b1acf3ce660051c33f5dd6146044d1000d42d92c4a08e16437",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21363601
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/io.dbx.ssh-0.7.19-linux-x64.dbxp",
+              "sha256": "f2bd60d22ed712d2f886d5439808059a1e57370000f64126fd4aa2647c00ebed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21882660
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/io.dbx.ssh-0.7.19-windows-x64.dbxp",
+              "sha256": "bf463ae7eb86a3be9bb87a74eca82e104cb561442d927b86ae8d260e7f5529d0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19699221
+            }
+          ]
+        },
         {
           "version": "0.7.18",
           "releasedAt": "2026-12-01T13:55:26.806Z",
