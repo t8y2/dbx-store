@@ -7318,7 +7318,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.93/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -7335,8 +7335,50 @@
       "source": "https://github.com/jinpy666/dbx-plugin-files",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.93",
+      "latestVersion": "0.1.99",
       "versions": [
+        {
+          "version": "0.1.99",
+          "releasedAt": "2026-12-07T03:35:55.144Z",
+          "releaseNotes": "正式版（0.1.99）。相对 v0.1.93：新增文件「详情」面板与 S3 元数据编辑——files/info 展示校验和、user/system metadata、POSIX 权限位与属主（无 metadata 能力的后端优雅降级），files/setMetadata 可修改 Content-Type、Cache-Control 等头与 x-amz-meta-* 用户元数据（两跳服务端改写，不重传对象）；SFTP 支持权限修改与上传/新建目录权限继承（files/chmod，内置 rclone 升级 v1.75.2-dbx.2）；SSH/SOCKS5 传输层改走 proxy_route 的 runtime.proxy，并修复空 runtime.host 导致的端点解析失败；MCP 两阶段确认 token 绑定签发工具（安全修复，防止单文件删除被放大为递归清理）；修复 PDF 预览 worker 悬空请求与 rcd 环回端口竞争；升级 @file-viewer/* 至 3.3.7 并修正 :type 扩展名语义。文案补齐 7 语言。（#97、#98、#100、#104、#106）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-darwin-arm64.dbxp",
+              "sha256": "d1c436080ab6aa0ee5305817adcdd557d0e90f67bc4606d0de8a1dbcbaa3add6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40123340
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-darwin-x64.dbxp",
+              "sha256": "a41330ea7484f0850ebe1f39242c61a125f7c2fba8e9ce77402c1e812fd9dcda",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 42645754
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-linux-arm64.dbxp",
+              "sha256": "e376aa1cd5dd7babcf1e85a5ee5041109368767630c56e75f0b943238775cdda",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 36502221
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-linux-x64.dbxp",
+              "sha256": "c1882bd7dcf27838a54c58704073e336913d64d75a64839adfd3bcd0cd6a02aa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39448792
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/io.dbx.files-0.1.99-windows-x64.dbxp",
+              "sha256": "c7629c6f62ca1388f5bb77220fbe980b45917772b2fbdaf252a716f751f0715c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 38819127
+            }
+          ]
+        },
         {
           "version": "0.1.93",
           "releasedAt": "2026-11-17T02:56:19.966Z",
