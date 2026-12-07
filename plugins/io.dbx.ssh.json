@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-ssh",
+  "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.19",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
   "license": "MIT",
   "latestVersion": "0.7.19",

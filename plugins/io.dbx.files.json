@@ -18,7 +18,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-files",
+  "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.99",
   "homepage": "https://github.com/jinpy666/dbx-plugin-files",
   "license": "MIT",
   "latestVersion": "0.1.99",

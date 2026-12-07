@@ -7400,7 +7400,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files",
+      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.99",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
       "latestVersion": "0.1.99",
@@ -11691,7 +11691,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-ssh",
+      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.19",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
       "latestVersion": "0.7.19",
