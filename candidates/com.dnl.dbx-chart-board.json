@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "com.dnl.dbx-chart-board",
+  "publisher": "dnl",
+  "version": "0.2.2",
+  "name": "ChatBoard",
+  "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
+  "icon": "https://raw.githubusercontent.com/linCoder96/dbx-chart-board/v0.2.2/assets/plugin.svg",
+  "tags": [
+    "dashboard",
+    "visualization",
+    "ai",
+    "mcp"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage",
+    "host.ai"
+  ],
+  "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.2",
+  "homepage": "https://github.com/linCoder96/dbx-chart-board",
+  "license": "Apache-2.0",
+  "releaseNotes": "ChatBoard 0.2.2: fixes the 0.2.1 workbench startup failure (`Cannot read properties of null (reading 'addEventListener')`) that could leave the dashboard blank — the topbar rebuild had dropped a button the UI still bound, and a stray assignment to an undeclared variable aborted the first render. No permission changes. Packaging now fails on manifest/backend version drift, so a mismatched sidecar identity cannot ship again.",
+  "localizations": {
+    "zh-CN": {
+      "name": "对话图表看板",
+      "description": "用对话直接生成图表的 DBX 看板插件：对 Agent 说一句话，即通过 MCP 把查询结果变成可保存的数据卡片。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.2/com.dnl.dbx-chart-board-0.2.2-darwin-arm64.dbxp",
+      "sha256": "141e6b8a2a9fe133887aa8fedbec33ec25ae8e22c37ecdfb83170ef9bdf7ba84",
+      "size": 40734256
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.2/com.dnl.dbx-chart-board-0.2.2-linux-x64.dbxp",
+      "sha256": "48b2734788897c764091de548721be20d16d4a477a702c50f930ac343ec3e7c1",
+      "size": 51742770
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.2/com.dnl.dbx-chart-board-0.2.2-windows-x64.dbxp",
+      "sha256": "00e7a55107a4c87eff08c6b7d329baf736716055ef7db571c26f9513f0245328",
+      "size": 54833872
+    }
+  ]
+}
