@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "com.guoba.kafka-manager",
+  "publisher": "guoba",
+  "version": "0.6.14",
+  "source": "https://github.com/guoba1/dbx-kafka-manager/tree/v0.6.14",
+  "releaseNotes": "精简侧栏：只保留收藏与主题树；插件显示名带版本号，多版本并存时可区分；修复界面细节与稳定性问题。",
+  "targets": [
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/guoba1/dbx-kafka-manager/releases/download/v0.6.14/com.guoba.kafka-manager-0.6.14-darwin-x64.dbxp",
+      "sha256": "819e3b1460246ed7cebf0db301646db693f04ed27792dc74d4d86cab2a2fbf19",
+      "size": 7383688
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/guoba1/dbx-kafka-manager/releases/download/v0.6.14/com.guoba.kafka-manager-0.6.14-linux-arm64.dbxp",
+      "sha256": "4fff0e5c8f960124f15ffd69e2429804a27d3ae8f812dac4620620e767bde9eb",
+      "size": 6593919
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/guoba1/dbx-kafka-manager/releases/download/v0.6.14/com.guoba.kafka-manager-0.6.14-linux-x64.dbxp",
+      "sha256": "032aab1ea2863f6d00f57c82f03b3129e3fc6e3d504dca524aac47cb9b30996f",
+      "size": 7209044
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/guoba1/dbx-kafka-manager/releases/download/v0.6.14/com.guoba.kafka-manager-0.6.14-windows-x64.dbxp",
+      "sha256": "7c692ef13ddd1e14c382b72faed51f51a4a7767b93a4484c563a70f67e32d5b8",
+      "size": 7209262
+    }
+  ]
+}
