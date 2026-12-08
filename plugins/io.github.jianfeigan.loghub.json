@@ -1,0 +1,76 @@
+{
+  "id": "io.github.jianfeigan.loghub",
+  "name": "OpsHub 日志查询 (MCP)",
+  "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志与链路追踪，并通过只读 MCP 工具供外部 AI 调用。",
+  "publisher": "jianfeigan",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-loghub/v0.1.8/assets/plugin.svg",
+  "tags": [
+    "opshub",
+    "loghub",
+    "logs",
+    "observability",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-loghub/tree/v0.1.8",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.8",
+  "versions": [
+    {
+      "version": "0.1.8",
+      "releasedAt": "2026-12-08T02:50:35.815Z",
+      "releaseNotes": "0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-darwin-arm64.dbxp",
+          "sha256": "fbef8c0a201084cb78ae5ae6936a29f87704d9a6a053ccead43e38ad185acd70",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4339329
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-darwin-x64.dbxp",
+          "sha256": "abed40c970a6fdcbabf74588c1f82d4d5c1970ff203adf938c9e916a9fa8659a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4559164
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-linux-arm64.dbxp",
+          "sha256": "b19692e9d77d94986bc0c6fda8441260ba9bae27ecd59eb3dc3235a28898533a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4330851
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-linux-x64.dbxp",
+          "sha256": "c73d2ca16b9f6cc408d2782edec7bf2d183af029ff860557b58d19921adee042",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4626300
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-windows-x64.dbxp",
+          "sha256": "a14b8dc1ce39b31f7831dd0f3773962da3e81837bb26830fd4a9d3794c726dc4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4619216
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "OpsHub 日志查询 (MCP)",
+      "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志与链路追踪，并通过只读 MCP 工具供外部 AI 调用。"
+    },
+    "en": {
+      "name": "OpsHub Logs (MCP)",
+      "description": "Connect DBX to OpsHub LogHub: browse datasources and services, search logs by keyword and time range, and expose read-only MCP tools to external AI clients."
+    }
+  }
+}
