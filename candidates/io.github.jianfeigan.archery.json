@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jianfeigan.archery",
+  "publisher": "jianfeigan",
+  "version": "0.3.5",
+  "name": "Archery SQL Audit & Query (MCP)",
+  "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-archery/v0.3.5/assets/plugin.svg",
+  "tags": [
+    "archery",
+    "sql",
+    "audit",
+    "query",
+    "mysql",
+    "database",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
+  "license": "Apache-2.0",
+  "releaseNotes": "0.3.5: 商店元数据修复（移除不受支持的 mcpTools 字段），无功能变更。 0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
+  "localizations": {
+    "zh-CN": {
+      "name": "Archery 审核查询 (MCP)",
+      "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、查看慢查日志、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-archery/releases/download/v0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-arm64.dbxp",
+      "sha256": "7c2558e7192bea77bf481af0c2e6818d5cb3754f27aa19b77d5c65408bd9bcc4",
+      "size": 5041535
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-archery/releases/download/v0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-x64.dbxp",
+      "sha256": "f4aba8c474fe736173fb573b4700c4228acf57771d97b5c3dd2a440526bb63f8",
+      "size": 5285625
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-archery/releases/download/v0.3.5/io.github.jianfeigan.archery-0.3.5-linux-arm64.dbxp",
+      "sha256": "b3cf0445cc59d193aa182d2ab1e34caad7121e7eb13a1850ec6bcb23dc62af26",
+      "size": 5026631
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-archery/releases/download/v0.3.5/io.github.jianfeigan.archery-0.3.5-linux-x64.dbxp",
+      "sha256": "d458082d2fde639386f6f245ec96a7fef63781df2246c50e4dbd8279b5825862",
+      "size": 5346350
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-archery/releases/download/v0.3.5/io.github.jianfeigan.archery-0.3.5-windows-x64.dbxp",
+      "sha256": "438eff7712e85dec9dc3e5a7d5d5260ee812bb07ec994f4c04c25d70ab69a9fa",
+      "size": 5373267
+    }
+  ]
+}
