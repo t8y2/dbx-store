@@ -13,7 +13,7 @@
     "calendar"
   ],
   "permissions": [],
-  "source": "https://github.com/lukelwai/dbx-todo",
+  "source": "https://github.com/lukelwai/dbx-todo/tree/v0.1.25",
   "homepage": "https://github.com/lukelwai/dbx-todo",
   "license": "Apache-2.0",
   "latestVersion": "0.1.25",
