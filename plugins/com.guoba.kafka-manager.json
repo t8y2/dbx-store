@@ -18,10 +18,10 @@
     "host.storage",
     "host.connections:read"
   ],
-  "source": "https://github.com/guoba1/dbx-kafka-manager/tree/v0.6.5",
+  "source": "https://github.com/guoba1/dbx-kafka-manager/tree/v0.6.14",
   "homepage": "https://github.com/guoba1/dbx-kafka-manager",
   "license": "MIT",
-  "latestVersion": "0.6.5",
+  "latestVersion": "0.6.14",
   "versions": [
     {
       "version": "0.6.5",
@@ -55,6 +55,41 @@
           "sha256": "2a8b3550d7231471c6c063c40f36d334aa6665f4bd82365ebb9022023ffc7faf",
           "signingKeyId": "dbx-store-release-2026",
           "size": 7200972
+        }
+      ]
+    },
+    {
+      "version": "0.6.14",
+      "releasedAt": "2026-12-08T02:45:56.502Z",
+      "releaseNotes": "精简侧栏：只保留收藏与主题树；插件显示名带版本号，多版本并存时可区分；修复界面细节与稳定性问题。",
+      "artifacts": [
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.14/com.guoba.kafka-manager-0.6.14-darwin-x64.dbxp",
+          "sha256": "d62a15adc94a5a37b91551492ed48abcfefb567698a0b99c07b692ecb3051cd0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7384454
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.14/com.guoba.kafka-manager-0.6.14-linux-arm64.dbxp",
+          "sha256": "106cf186a50bdb289c0bd198342a32bc6ebe43f0045b2953f5a6d15cea8515af",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6594684
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.14/com.guoba.kafka-manager-0.6.14-linux-x64.dbxp",
+          "sha256": "7a6505572c59303e8bc3ddd4fa41377e570b09897597df3ddf66cef1ee694ca6",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7209809
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.guoba.kafka-manager/0.6.14/com.guoba.kafka-manager-0.6.14-windows-x64.dbxp",
+          "sha256": "5533e486565fb2a15c6c81c6cbf4692d3381e0506567ce36be66b2598fb71dd9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7210032
         }
       ]
     }
