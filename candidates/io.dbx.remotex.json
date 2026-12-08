@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.remotex",
+  "publisher": "apolloqi",
+  "version": "0.1.7",
+  "releaseNotes": "SFTP uploads no longer look like they run twice: the transfer row and progress bar follow only the real network bytes, while local buffering/compression shows as a phase label (issue #5). SFTP rows right-align and tighten the size/date/permission columns, and the details icon overlays the permission code on hover instead of reserving width. RDP gains an 'Interactive sign-in' connection option that opens the Windows sign-in screen instead of auto-login, for hosts that hang on 'Please wait' (issue #6). Simplified and Traditional Chinese UI shows the plugin name as 终端远程X.",
+  "localizations": {
+    "zh-CN": {
+      "name": "终端远程X",
+      "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
+    },
+    "zh-TW": {
+      "name": "终端远程X",
+      "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.7/io.dbx.remotex-0.1.7-darwin-arm64.dbxp",
+      "sha256": "a4c345de308f4b49d3c6dd19d9c11ab7a1449532d4f81fbd3aedfc70505b33b6",
+      "size": 16121707
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.7/io.dbx.remotex-0.1.7-darwin-x64.dbxp",
+      "sha256": "87497529cea0eb1a68d5ff0092660b062ac909861c08747d402dae9f73544bf7",
+      "size": 16799484
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.7/io.dbx.remotex-0.1.7-linux-arm64.dbxp",
+      "sha256": "89cfab762d695f7600b59f805e3573afdf72f40c0bab41ca33ecb4452898749f",
+      "size": 17471885
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.7/io.dbx.remotex-0.1.7-linux-x64.dbxp",
+      "sha256": "b401b13bbbae50048994221eaa8ef1397eb2f566bc63f17b47247413e0aed6ca",
+      "size": 17982792
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.7/io.dbx.remotex-0.1.7-windows-x64.dbxp",
+      "sha256": "1389b4c6b4deaefb64b260ef082b8b37da2e7d4c6bd8f9826f06091ed79f2853",
+      "size": 15698628
+    }
+  ]
+}
