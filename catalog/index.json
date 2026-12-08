@@ -1502,7 +1502,7 @@
       "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
       "publisher": "dnl",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/icon.svg",
       "tags": [
         "dashboard",
         "visualization",
@@ -1515,11 +1515,39 @@
         "host.storage",
         "host.ai"
       ],
-      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
+      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.2",
       "homepage": "https://github.com/linCoder96/dbx-chart-board",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.2.2",
       "versions": [
+        {
+          "version": "0.2.2",
+          "releasedAt": "2026-12-08T02:34:38.756Z",
+          "releaseNotes": "ChatBoard 0.2.2: fixes the 0.2.1 workbench startup failure (`Cannot read properties of null (reading 'addEventListener')`) that could leave the dashboard blank — the topbar rebuild had dropped a button the UI still bound, and a stray assignment to an undeclared variable aborted the first render. No permission changes. Packaging now fails on manifest/backend version drift, so a mismatched sidecar identity cannot ship again.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-darwin-arm64.dbxp",
+              "sha256": "ee6c03942603ab04f58fc0ca04792cd0c1a6e6f422afec94bbe8af6b4269f242",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40734974
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-linux-x64.dbxp",
+              "sha256": "39f1b4a89e63b6a6b4531d50185907d46e3d610eeabf0f8baa0bff01961c6eeb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51743483
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-windows-x64.dbxp",
+              "sha256": "6892a4d75475f83f58999cce1deda4b7b9082d41199b6e59fb69443171f276e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54834593
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "releasedAt": "2026-12-04T07:31:12.679Z",
@@ -3074,7 +3102,7 @@
       "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.0.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/icon.svg",
       "tags": [
         "md",
         "notes",
@@ -3088,8 +3116,50 @@
       "source": "https://github.com/lukelwai/dbx-md-notes",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
-      "latestVersion": "1.0.0",
+      "latestVersion": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "releasedAt": "2026-12-08T02:39:05.545Z",
+          "releaseNotes": "本次更新改动较大，建议先对笔记进行备份。\n 1.重构笔记索引为SQLite存储，更新前可以先通过插件进行笔记备份。2.重构编辑引擎新增所见即所得编辑模式。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/com.lwai.mdnotes-1.1.0-darwin-arm64.dbxp",
+              "sha256": "d7b93bd9e069d560c50b10d64cf1733abb739c0b84c14ecfa6b6eaf0059c4eab",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8722116
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/com.lwai.mdnotes-1.1.0-darwin-x64.dbxp",
+              "sha256": "9cff4d1f204e30803df830832766e186c43b301760656bec524dd5fe073ccb82",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9128895
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/com.lwai.mdnotes-1.1.0-linux-arm64.dbxp",
+              "sha256": "f5d2e8efbf0212549d693eb54f9c1ca90fc61c87c2b61d7b5f79cf596dff3d69",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8288626
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/com.lwai.mdnotes-1.1.0-linux-x64.dbxp",
+              "sha256": "0c5c6caa2def8514fbc72669b3f0763ed7adb337f562c954e840e700d22d94a8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8919829
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/com.lwai.mdnotes-1.1.0-windows-x64.dbxp",
+              "sha256": "9e95255736e6deb2b6a890f5b49f4135d4ecc5c1df95a69d5c62bf8e458306a5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9087219
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "releasedAt": "2026-12-01T13:48:11.353Z",
