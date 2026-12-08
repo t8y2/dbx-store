@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jianfeigan.dbapi",
+  "publisher": "jianfeigan",
+  "version": "0.1.2",
+  "name": "DBAPI Query (MCP)",
+  "description": "Connect DBX to a DBAPI admin console: browse and search data APIs, inspect their SQL and parameters, run read-only SQL, call data APIs, and expose read-only MCP tools to external AI clients.",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-dbapi/v0.1.2/assets/plugin.svg",
+  "tags": [
+    "dbapi",
+    "data-api",
+    "bigdata",
+    "sql",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
+  "license": "Apache-2.0",
+  "releaseNotes": "0.1.2: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.1: the read-only gate now validates the rendered SQL (template ${} values are substituted locally first), blocks #-hidden statements and SELECT ... INTO, and redacts credentials from transport error messages; pre-release cleanup of internal endpoints/identifiers. 0.1.0: 首个版本，只读支持 DBAPI 接口列表/搜索、接口详情（SQL+参数）、分组、数据源、只读 SQL 试执行（限 SELECT/SHOW/DESC/EXPLAIN/WITH）与数据接口试调用；6 个 MCP 工具。",
+  "localizations": {
+    "zh-CN": {
+      "name": "DBAPI 查询 (MCP)",
+      "description": "在 DBX 内连接 DBAPI 大数据平台，浏览与检索数据接口、查看接口 SQL 与参数，试执行 SQL 与试调用接口，并通过只读 MCP 工具供外部 AI 使用。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-dbapi/releases/download/v0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-arm64.dbxp",
+      "sha256": "540d518d7b6c6645413c8a70dee2b1658402c733cd3b8d29dd37edca7d436a82",
+      "size": 4341807
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-dbapi/releases/download/v0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-x64.dbxp",
+      "sha256": "69f54e538f9e3e5a67a657708346b040ff4d66e1ef47382214b733a675aa8f89",
+      "size": 4567019
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-dbapi/releases/download/v0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-arm64.dbxp",
+      "sha256": "9765372c93b0a7aac830aa7d37b8499073d3299f353866a94bdbfeda1db9c965",
+      "size": 4333445
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-dbapi/releases/download/v0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-x64.dbxp",
+      "sha256": "a89369288c0c71c55c03f2d2e862e8703db7dfd3c15cf38abe9f592b3a42bf3c",
+      "size": 4633173
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-dbapi/releases/download/v0.1.2/io.github.jianfeigan.dbapi-0.1.2-windows-x64.dbxp",
+      "sha256": "7e347882c66e32b1a88e680026b43e5f5361dafa455a1675acb1a7df7d2ba47a",
+      "size": 4625495
+    }
+  ]
+}
