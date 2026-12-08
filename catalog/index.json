@@ -1502,7 +1502,7 @@
       "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
       "publisher": "dnl",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/icon.svg",
       "tags": [
         "dashboard",
         "visualization",
@@ -1515,11 +1515,39 @@
         "host.storage",
         "host.ai"
       ],
-      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.1",
+      "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.2",
       "homepage": "https://github.com/linCoder96/dbx-chart-board",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.2.2",
       "versions": [
+        {
+          "version": "0.2.2",
+          "releasedAt": "2026-12-08T02:34:38.756Z",
+          "releaseNotes": "ChatBoard 0.2.2: fixes the 0.2.1 workbench startup failure (`Cannot read properties of null (reading 'addEventListener')`) that could leave the dashboard blank — the topbar rebuild had dropped a button the UI still bound, and a stray assignment to an undeclared variable aborted the first render. No permission changes. Packaging now fails on manifest/backend version drift, so a mismatched sidecar identity cannot ship again.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-darwin-arm64.dbxp",
+              "sha256": "ee6c03942603ab04f58fc0ca04792cd0c1a6e6f422afec94bbe8af6b4269f242",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40734974
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-linux-x64.dbxp",
+              "sha256": "39f1b4a89e63b6a6b4531d50185907d46e3d610eeabf0f8baa0bff01961c6eeb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 51743483
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dnl.dbx-chart-board/0.2.2/com.dnl.dbx-chart-board-0.2.2-windows-x64.dbxp",
+              "sha256": "6892a4d75475f83f58999cce1deda4b7b9082d41199b6e59fb69443171f276e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 54834593
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "releasedAt": "2026-12-04T07:31:12.679Z",
