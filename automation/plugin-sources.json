@@ -355,6 +355,26 @@
       "repository": "marvinwenyong/dbx-fs-plugin",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-archery",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-dbapi",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-dss",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-loghub",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }

@@ -1,0 +1,78 @@
+{
+  "id": "io.github.jianfeigan.archery",
+  "name": "Archery 审核查询 (MCP)",
+  "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；并提供 MCP 工具（只读查询 + SQL 工单审核）供外部 AI 调用。",
+  "publisher": "jianfeigan",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-archery/v0.3.4/assets/plugin.svg",
+  "tags": [
+    "archery",
+    "sql",
+    "audit",
+    "query",
+    "mysql",
+    "database",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.4",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
+  "license": "Apache-2.0",
+  "latestVersion": "0.3.4",
+  "versions": [
+    {
+      "version": "0.3.4",
+      "releasedAt": "2026-12-08T02:50:35.806Z",
+      "releaseNotes": "0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search)",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/io.github.jianfeigan.archery-0.3.4-darwin-arm64.dbxp",
+          "sha256": "b8874fb6abc1fd1005943b13424c272a3c3db86fdc6997a4cd847d49ac459b4d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5042183
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/io.github.jianfeigan.archery-0.3.4-darwin-x64.dbxp",
+          "sha256": "efb76909e8957cdf28337361b310d55b87e9a160262cf53414eeef47aa4cd91b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5286277
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/io.github.jianfeigan.archery-0.3.4-linux-arm64.dbxp",
+          "sha256": "452765634cca603d27bdb372f518a2a2b8d42e9915bffb4303bc38467deb1dee",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5027285
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/io.github.jianfeigan.archery-0.3.4-linux-x64.dbxp",
+          "sha256": "858bf571f8697d0af667c604d11b75a69c20527660bb77efc47d284cc78ae3d8",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5347007
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/io.github.jianfeigan.archery-0.3.4-windows-x64.dbxp",
+          "sha256": "4d5fd350d1654f7c0b305bfa47bb03443baf12f052624293b1b77d97b808bace",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5373930
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "en": {
+      "name": "Archery Console (MCP)",
+      "description": "Browse Archery instances, run SQL queries, submit and review SQL release tickets, and inspect history and table structures; MCP tools cover read-only queries plus SQL ticket review (a write action)."
+    },
+    "zh-CN": {
+      "name": "Archery 审核查询 (MCP)",
+      "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
+    }
+  }
+}

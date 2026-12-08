@@ -1,0 +1,77 @@
+{
+  "id": "io.github.jianfeigan.dss",
+  "name": "DSS 查询 (MCP)",
+  "description": "在 DBX 内浏览 DSS 工作空间、数据库、表结构与统计信息（含分区），通过只读 MCP 工具供外部 AI 使用，并支持提交只读 SQL 查询。",
+  "publisher": "jianfeigan",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-dss/v0.2.1/assets/plugin.svg",
+  "tags": [
+    "dss",
+    "datasphere",
+    "hive",
+    "metadata",
+    "bigdata",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dss/tree/v0.2.1",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-dss",
+  "license": "Apache-2.0",
+  "latestVersion": "0.2.1",
+  "versions": [
+    {
+      "version": "0.2.1",
+      "releasedAt": "2026-12-08T02:50:35.814Z",
+      "releaseNotes": "0.2.1: execute_sql now accepts only SQL engines (hive/spark) with a fixed run type, and the read-only guard rejects write keywords anywhere in a statement (e.g. WITH ... INSERT); pre-release cleanup of internal endpoints/identifiers. 0.2.0: 新增 execute_sql 只读 SQL 执行工具（Linkis 提交 + 状态/错误返回 + 结果读取）；工作台新增查询页签。执行数据返回依赖平台为账号开通引擎权限。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/io.github.jianfeigan.dss-0.2.1-darwin-arm64.dbxp",
+          "sha256": "fb8b06204c2373c2f341e25eb4355bc9de0efe33b2cc9c4f242872477760ea2b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4190601
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/io.github.jianfeigan.dss-0.2.1-darwin-x64.dbxp",
+          "sha256": "2ecf7500abaebdfe7011c3964dd42041583512b82df524798fd833c3770f6b33",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4404456
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/io.github.jianfeigan.dss-0.2.1-linux-arm64.dbxp",
+          "sha256": "d777758db4e9c22c4c240c061221ba722edfd6a496a85f6202c63605753b1c41",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4186372
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/io.github.jianfeigan.dss-0.2.1-linux-x64.dbxp",
+          "sha256": "e7550efe8c20c095f2949d0c3cd45040172d65d7ac0dfd4b2cb410dcaee3c7a7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4471529
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/io.github.jianfeigan.dss-0.2.1-windows-x64.dbxp",
+          "sha256": "57f4e3aa3e1206e37a9f19ed48caa5c264ce82f3a1032fbb3bec0e2e44b60c46",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4471860
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "DSS 查询 (MCP)",
+      "description": "在 DBX 内浏览 DSS 工作空间、数据库、表结构与统计信息（含分区），通过只读 MCP 工具供外部 AI 使用，并支持提交只读 SQL 查询。"
+    },
+    "en": {
+      "name": "DSS Query (MCP)",
+      "description": "Browse DSS workspaces, databases, table schemas and statistics inside DBX, and expose read-only MCP tools to external AI clients."
+    }
+  }
+}

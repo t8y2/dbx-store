@@ -1,0 +1,76 @@
+{
+  "id": "io.github.jianfeigan.dbapi",
+  "name": "DBAPI 查询 (MCP)",
+  "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。",
+  "publisher": "jianfeigan",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-dbapi/v0.1.1/assets/plugin.svg",
+  "tags": [
+    "dbapi",
+    "data-api",
+    "bigdata",
+    "sql",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.1",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.1",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "releasedAt": "2026-12-08T02:50:35.813Z",
+      "releaseNotes": "0.1.1: the read-only gate now validates the rendered SQL (template ${} values are substituted locally first), blocks #-hidden statements and SELECT ... INTO, and redacts credentials from transport error messages; pre-release cleanup of internal endpoints/identifiers. 0.1.0: 首个版本，只读支持 DBAPI 接口列表/搜索、接口详情（SQL+参数）、分组、数据源、只读 SQL 试执行（限 SELECT/SHOW/DESC/EXPLAIN/WITH）与数据接口试调用；6 个 MCP 工具。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/io.github.jianfeigan.dbapi-0.1.1-darwin-arm64.dbxp",
+          "sha256": "bd374fb617192de59291490656c487fcd019e45c6266d2d9d281f03a5f417cb8",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4342453
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/io.github.jianfeigan.dbapi-0.1.1-darwin-x64.dbxp",
+          "sha256": "33bd0260a1c6cc50ddfff35dc186337c8dd01380083024f34da691b7dd45218e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4567667
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/io.github.jianfeigan.dbapi-0.1.1-linux-arm64.dbxp",
+          "sha256": "a14695666c8d64fc3412848897af0938e22c8341267d56f92465a2367016e2c0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4334098
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/io.github.jianfeigan.dbapi-0.1.1-linux-x64.dbxp",
+          "sha256": "473bd74f494b6fa77f7f3d8932b61f8a1b2255e42607033f00ddee65d76f98d0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4633821
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/io.github.jianfeigan.dbapi-0.1.1-windows-x64.dbxp",
+          "sha256": "1172aa52ba397c84bdb34a60b98e414a5b2e300c034585c3ca525030371d3476",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4626152
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "DBAPI 查询 (MCP)",
+      "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。"
+    },
+    "en": {
+      "name": "DBAPI Query (MCP)",
+      "description": "Browse DBAPI platform APIs inside DBX, inspect SQL and parameters, run read-only SQL and call data APIs, and expose read-only MCP tools to external AI clients."
+    }
+  }
+}
