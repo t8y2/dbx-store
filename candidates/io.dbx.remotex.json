@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.remotex",
+  "publisher": "apolloqi",
+  "version": "0.1.5",
+  "releaseNotes": "Adds the manifest mcp contribution with external_tools: true, so the official dbx-mcp server and clients such as Cursor can discover RemoteX's 16 tools and call them over saved DBX connections without passwords in tool arguments. Every tool declares a read/write/full access level and a toolset; authorize connections and set the ceiling under Settings → MCP → Capabilities. Requires DBX 0.6.78+ (host_api >= 1.5.0).",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.5/io.dbx.remotex-0.1.5-darwin-arm64.dbxp",
+      "sha256": "6f150f3275f162f3a887b3e701897db52330a5c55d5a13efac97f055da10acc5",
+      "size": 16128916
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.5/io.dbx.remotex-0.1.5-darwin-x64.dbxp",
+      "sha256": "27ca7a8466e5e2a6ff46e9ff2b964c49bb5737ff1580cdd0bcd247093815560a",
+      "size": 16795672
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.5/io.dbx.remotex-0.1.5-linux-arm64.dbxp",
+      "sha256": "782310c40d1f0ffd7079279207c29b28a4849345d48275980ded2d555f0e711d",
+      "size": 17473441
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.5/io.dbx.remotex-0.1.5-linux-x64.dbxp",
+      "sha256": "3a3784b475ccd64f5fc9632a9e37b8d32d7e3978317e51f63b99ce835e12e90e",
+      "size": 17982099
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.5/io.dbx.remotex-0.1.5-windows-x64.dbxp",
+      "sha256": "fcb9649d73adeb764a0f0b30b4144da3d13feed1a3f6004dcc4c55b82c646585",
+      "size": 15700622
+    }
+  ]
+}
