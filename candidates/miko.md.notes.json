@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "miko.md.notes",
+  "publisher": "miko",
+  "version": "0.1.6",
+  "name": "MIKO.MD 笔记",
+  "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
+  "icon": "https://raw.githubusercontent.com/mikodream/miko-md-dbx/v0.1.6/assets/plugin.svg",
+  "tags": [
+    "notes",
+    "markdown",
+    "filesystem",
+    "local-first",
+    "knowledge-base"
+  ],
+  "source": "https://github.com/mikodream/miko-md-dbx",
+  "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
+  "license": "Apache-2.0",
+  "releaseNotes": "## MIKO.MD 笔记 0.1.6\n\n真实 Markdown 笔记库的 DBX 插件：笔记是磁盘上的 `.md` 文件，文件夹是真实子目录，同一份库也能以 `mdnotes://vault/` 浏览。\n\n### 版本变更记录\n\n> 变更范围：`v0.1.5..v0.1.6`\n\n### 新功能\n\n- **ui**: 导出按钮移入工具栏并加入多标签标题栏 (1fabbfc)\n\n### 修复\n\n- **ui**: mock 宿主不支持 openFilesystem 时友好降级 (8cc1a3d)\n\n### 安装\n\n1. 在 DBX 中打开 **插件中心 → 允许安装未签名开发包**；\n2. 下载下表中对应平台的 `.dbxp` 并安装；\n3. 新建连接，类型选「MIKO.MD 笔记」，填笔记库目录。\n\n### 产物\n\n| 平台 | 文件 | 大小 | SHA-256 |\n| --- | --- | --- | --- |\n| `darwin-arm64` | [`miko.md.notes-0.1.6-darwin-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-darwin-arm64.dbxp) | 2,389,090 B | `0cdd43f77a6e754d…` |\n| `darwin-x64` | [`miko.md.notes-0.1.6-darwin-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-darwin-x64.dbxp) | 2,519,142 B | `7ae211dab3aa23d0…` |\n| `linux-arm64` | [`miko.md.notes-0.1.6-linux-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-linux-arm64.dbxp) | 2,315,861 B | `1577bd6691c1596c…` |\n| `linux-x64` | [`miko.md.notes-0.1.6-linux-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-linux-x64.dbxp) | 2,499,408 B | `08181a4dd26c98a2…` |\n| `windows-x64` | [`miko.md.notes-0.1.6-windows-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-windows-x64.dbxp) | 2,541,291 B | `0d14ddb8c9d56dab…` |\n\n插件 `miko.md.notes` 0.1.6，publisher `miko`，权限：host.filesystem、host.storage、host.workbench\n\n### 校验\n\n```bash\nsha256sum -c <<'EOF'\n0cdd43f77a6e754df3ca1c249488a63ed5fd05f08263563abd0e0b43904543ad  miko.md.notes-0.1.6-darwin-arm64.dbxp\n7ae211dab3aa23d04c3b562a94d426840df5fdbed546efed5a20235f7ec947d1  miko.md.notes-0.1.6-darwin-x64.dbxp\n1577bd6691c1596c18d3c5bccfc1c84dce552be987d70a38465a7dbdab06f3f8  miko.md.notes-0.1.6-linux-arm64.dbxp\n08181a4dd26c98a2099de493ccabf4779c2083e713f1ecc0007d6824098f1106  miko.md.notes-0.1.6-linux-x64.dbxp\n0d14ddb8c9d56dabbf53dfdf608364d46cbb0202c274cc7ecd75353b1542a1f9  miko.md.notes-0.1.6-windows-x64.dbxp\nEOF\n```\n\n### 其它资产\n\n- `release-candidates.json` — 供 dbx-store 同步的产物汇总；\n- `SHA256SUMS` — 全部资产的校验和；\n- `miko.md.notes-0.1.6-release.zip` — 本次发版的完整发布包（含以上全部文件、变更记录与 `RELEASE.json`）。\n\n> 候选包未签名；进入官方商店需由 dbx-store 审核并签 Ed25519。",
+  "localizations": {
+    "zh-CN": {
+      "name": "MIKO.MD 笔记",
+      "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。"
+    },
+    "en": {
+      "name": "MIKO.MD Notes",
+      "description": "Use a local folder as a notebook inside DBX: notes are real .md files, folders are real subdirectories, and the same vault is browsable as the mdnotes:// virtual filesystem. Supports pasting or dropping images, importing existing .md files and whole folders, plus full-vault zip backup and restore."
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-darwin-arm64.dbxp",
+      "sha256": "0cdd43f77a6e754df3ca1c249488a63ed5fd05f08263563abd0e0b43904543ad",
+      "size": 2389090
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-darwin-x64.dbxp",
+      "sha256": "7ae211dab3aa23d04c3b562a94d426840df5fdbed546efed5a20235f7ec947d1",
+      "size": 2519142
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-linux-arm64.dbxp",
+      "sha256": "1577bd6691c1596c18d3c5bccfc1c84dce552be987d70a38465a7dbdab06f3f8",
+      "size": 2315861
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-linux-x64.dbxp",
+      "sha256": "08181a4dd26c98a2099de493ccabf4779c2083e713f1ecc0007d6824098f1106",
+      "size": 2499408
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.6/miko.md.notes-0.1.6-windows-x64.dbxp",
+      "sha256": "0d14ddb8c9d56dabbf53dfdf608364d46cbb0202c274cc7ecd75353b1542a1f9",
+      "size": 2541291
+    }
+  ],
+  "permissions": [
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ]
+}
