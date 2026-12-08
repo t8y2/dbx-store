@@ -375,6 +375,11 @@
       "repository": "JianFeiGan/dbx-plugin-loghub",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-zentao",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
