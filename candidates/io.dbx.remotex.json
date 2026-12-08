@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.remotex",
+  "publisher": "apolloqi",
+  "version": "0.1.6",
+  "releaseNotes": "Adds external MCP tools (manifest mcp contribution with external_tools: true) so the official dbx-mcp server and clients such as Cursor can call RemoteX over saved DBX connections without passwords in tool arguments; all 16 tools declare read/write/full access. Simplified and Traditional Chinese UI now shows the plugin name as 终端远程X; every other locale keeps RemoteX. Requires DBX 0.6.78+ (host_api >= 1.5.0).",
+  "localizations": {
+    "zh-CN": {
+      "name": "终端远程X",
+      "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
+    },
+    "zh-TW": {
+      "name": "终端远程X",
+      "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.6/io.dbx.remotex-0.1.6-darwin-arm64.dbxp",
+      "sha256": "627f2afa3e14ba6c3334f57c1601915732b947541b21031e2a506d554157e160",
+      "size": 16128546
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.6/io.dbx.remotex-0.1.6-darwin-x64.dbxp",
+      "sha256": "5d6b8fcb535c11ec7a51c994433a41db91c6ac7d01d6806177ba9e5cc7c6a934",
+      "size": 16795463
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.6/io.dbx.remotex-0.1.6-linux-arm64.dbxp",
+      "sha256": "c050aeb4a61973d6461b5e1148905bf5cec53a12232c5187b8bebab7f1394805",
+      "size": 17472895
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.6/io.dbx.remotex-0.1.6-linux-x64.dbxp",
+      "sha256": "b41c1d4f1ec2decbfa4ebb62aaf7557801fd7b364f512a539041007217fb3e9e",
+      "size": 17982223
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.6/io.dbx.remotex-0.1.6-windows-x64.dbxp",
+      "sha256": "d7e20b2baa7a066fa8abd7fb4fd39b2a7640ce87168cdeea72c4f8bcf82546e4",
+      "size": 15701021
+    }
+  ]
+}
