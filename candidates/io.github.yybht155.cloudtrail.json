@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.yybht155.cloudtrail",
+  "publisher": "yybht155",
+  "version": "0.3.1",
+  "name": "CloudTrail Explorer",
+  "description": "Browse recent AWS CloudTrail management events with local AWS credentials.",
+  "icon": "https://raw.githubusercontent.com/yybht155/dbx-plugin-cloudtrail/v0.3.1/assets/plugin.svg",
+  "tags": [
+    "aws",
+    "cloudtrail",
+    "audit",
+    "observability"
+  ],
+  "permissions": [],
+  "source": "https://github.com/yybht155/dbx-plugin-cloudtrail/tree/v0.3.1",
+  "homepage": "https://github.com/yybht155/dbx-plugin-cloudtrail",
+  "license": "Apache-2.0",
+  "releaseNotes": "Query regional CloudTrail event history using an AWS profile, with paging, event details, and an optional account check.",
+  "localizations": {
+    "zh-CN": {
+      "name": "CloudTrail 事件查询",
+      "description": "使用本机 AWS 配置查询最近的 CloudTrail 管理事件。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/yybht155/dbx-plugin-cloudtrail/releases/download/v0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-arm64.dbxp",
+      "sha256": "cf07f9ad0d1cfb7370b5a24ae0ae661b89a9abe4ccb60682beb4ffb2c5539c84",
+      "size": 6993342
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/yybht155/dbx-plugin-cloudtrail/releases/download/v0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-x64.dbxp",
+      "sha256": "89a7e8d8951baf3231d18c665fad534026518314aa62834226287f5518589afc",
+      "size": 7400466
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/yybht155/dbx-plugin-cloudtrail/releases/download/v0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-arm64.dbxp",
+      "sha256": "8a287b6ef84063f4af2b2277ea6cf81d2ec27fcd192b2a90821ce966935d10a2",
+      "size": 6644699
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/yybht155/dbx-plugin-cloudtrail/releases/download/v0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-x64.dbxp",
+      "sha256": "d74355833692766e9066ad334e308792e00ac7dbf7431c3ba147b90fcb28d4ec",
+      "size": 7200174
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/yybht155/dbx-plugin-cloudtrail/releases/download/v0.3.1/io.github.yybht155.cloudtrail-0.3.1-windows-x64.dbxp",
+      "sha256": "7e9f731e9a0dd239d91019c4c8e00d0259610d323f745372fb0892777186ec44",
+      "size": 7242717
+    }
+  ]
+}
