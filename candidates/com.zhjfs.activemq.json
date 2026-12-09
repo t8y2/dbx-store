@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhjfs.activemq",
+  "publisher": "zhjfs",
+  "version": "0.1.0",
+  "name": "ActiveMQ Console",
+  "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/v0.1.0/dbx-plugin-activemq/assets/plugin.svg",
+  "license": "Apache-2.0",
+  "releaseNotes": "Initial release: queue/topic lists with statistics, message browse with selector, send, move, purge, single-message delete, destination create/delete, and broker overview.",
+  "localizations": {
+    "zh-CN": {
+      "name": "ActiveMQ 控制台",
+      "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-darwin-arm64.dbxp",
+      "sha256": "6c635f8569b330b894655ddc34a1ce33a0819f5bb3452c4f4815aede46d595e7",
+      "size": 4322909
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-darwin-x64.dbxp",
+      "sha256": "6f1409da4d913b5c17b7e817066bbcaeaa4031dd8708e134158eaa6be013f36e",
+      "size": 4543969
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-linux-arm64.dbxp",
+      "sha256": "eb4e6c74817cae2b8e1f296f5d9a896f7869d1ff0a0554b85ac1829b4382b993",
+      "size": 4317007
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-linux-x64.dbxp",
+      "sha256": "5c5a4889f5ecc8c3259949d04b352e11b624da7a13c93e4c64717412fdc65786",
+      "size": 4614096
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-windows-x64.dbxp",
+      "sha256": "2a267f034334b41a317e22bf33f8be57d2a9f005f291c3104cc2b08702fb8865",
+      "size": 4608704
+    }
+  ],
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.0",
+  "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin"
+}
