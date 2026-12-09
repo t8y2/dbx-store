@@ -4,7 +4,7 @@
   "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
   "publisher": "jinpy",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ssh/ssh-v0.7.19/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ssh/ssh-v0.7.20/assets/plugin.svg",
   "tags": [
     "ssh",
     "terminal",
@@ -20,10 +20,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.19",
+  "source": "https://github.com/jinpy666/dbx-plugin-ssh",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
   "license": "MIT",
-  "latestVersion": "0.7.19",
+  "latestVersion": "0.7.20",
   "versions": [
     {
       "version": "0.4.72",
@@ -1156,6 +1156,48 @@
           "sha256": "bf463ae7eb86a3be9bb87a74eca82e104cb561442d927b86ae8d260e7f5529d0",
           "signingKeyId": "dbx-store-release-2026",
           "size": 19699221
+        }
+      ]
+    },
+    {
+      "version": "0.7.20",
+      "releasedAt": "2026-12-09T15:27:25.923Z",
+      "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-arm64.dbxp",
+          "sha256": "9538dc8ae67dc750ba468bb0b586af1964a5b403ffc63fb6bb5a14a92ea8d434",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 20278652
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-x64.dbxp",
+          "sha256": "89958274d5315e0585b326a1693229423147e160a4147ef219fad141f5be80e9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 21022136
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-arm64.dbxp",
+          "sha256": "5f8062aa63cc2f068e379b26dbf8c3326cc098ef480101b77c380e2a2c17bf35",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 21621347
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-x64.dbxp",
+          "sha256": "54782b5bda70aa04da21ccd047de70fd825d1d5628a8457fbb9939d9d4cac44e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 22173360
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-windows-x64.dbxp",
+          "sha256": "0177d5d57e5523ecf367eddf390bb2c2defbfd8a9e1df65c8366460025611afb",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 19949963
         }
       ]
     }
