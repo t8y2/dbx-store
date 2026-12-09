@@ -17243,6 +17243,46 @@
       }
     },
     {
+      "id": "io.github.q28.redis-protobuf",
+      "name": "Redis Protobuf Decoder",
+      "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
+      "publisher": "q28",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/icon.svg",
+      "tags": [
+        "redis",
+        "protobuf",
+        "decoder"
+      ],
+      "permissions": [],
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.1.0",
+      "homepage": "https://github.com/Q28/dbx-redis-protobuf",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-09T15:41:07.626Z",
+          "releaseNotes": "Initial Windows x64 release with local schema imports, message selection, and optional JDK byte array unwrapping.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/io.github.q28.redis-protobuf-0.1.0-windows-x64.dbxp",
+              "sha256": "44300350785144cd0063621f47c1fafdaecfbafc4c3f5392660cee14f2aec240",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5835647
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Redis Protobuf 解码器",
+          "description": "导入本地 .proto 解码 Redis 值，支持 JDK byte[] 包装。"
+        }
+      }
+    },
+    {
       "id": "io.github.qiuyouyao.s3-sync",
       "name": "S3 Sync",
       "description": "Migrate and incrementally sync objects between S3-compatible storage services (MinIO, RustFS, AWS S3).",
