@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "com.zhjfs.activemq",
   "publisher": "zhjfs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "ActiveMQ Console",
   "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
-  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/v0.1.0/dbx-plugin-activemq/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/v0.1.1/dbx-plugin-activemq/assets/plugin.svg",
   "license": "Apache-2.0",
-  "releaseNotes": "Initial release: queue/topic lists with statistics, message browse with selector, send, move, purge, single-message delete, destination create/delete, and broker overview.",
+  "releaseNotes": "Sortable queue/topic columns (name, pending, consumers, enqueue, dequeue, memory%); message panel docked at the bottom with an independently scrolling list and a drag-to-resize handle sharing one screen; fixed duplicate destination rows caused by producer/consumer MBeans matching the destination query.",
   "localizations": {
     "zh-CN": {
       "name": "ActiveMQ 控制台",
@@ -17,35 +17,35 @@
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-darwin-arm64.dbxp",
-      "sha256": "6c635f8569b330b894655ddc34a1ce33a0819f5bb3452c4f4815aede46d595e7",
-      "size": 4322909
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.1/com.zhjfs.activemq-0.1.1-darwin-arm64.dbxp",
+      "sha256": "adddb433e8bc0549e9fd4c2d0693c06e1ec3191ad12fa3add3bb2c522a365663",
+      "size": 4326455
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-darwin-x64.dbxp",
-      "sha256": "6f1409da4d913b5c17b7e817066bbcaeaa4031dd8708e134158eaa6be013f36e",
-      "size": 4543969
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.1/com.zhjfs.activemq-0.1.1-darwin-x64.dbxp",
+      "sha256": "d3650c129012a8b97b83236b717914181d2d463b92112f17f8acf56adac741ee",
+      "size": 4547050
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-linux-arm64.dbxp",
-      "sha256": "eb4e6c74817cae2b8e1f296f5d9a896f7869d1ff0a0554b85ac1829b4382b993",
-      "size": 4317007
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.1/com.zhjfs.activemq-0.1.1-linux-arm64.dbxp",
+      "sha256": "8813d274ff3fe13fc70449a2fc9229e1f06a09261bfd8bb71110c28b79318839",
+      "size": 4318858
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-linux-x64.dbxp",
-      "sha256": "5c5a4889f5ecc8c3259949d04b352e11b624da7a13c93e4c64717412fdc65786",
-      "size": 4614096
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.1/com.zhjfs.activemq-0.1.1-linux-x64.dbxp",
+      "sha256": "5c89daa785cb2a46324ca005218a75d33a6b2b5578e94a138c196e54c62dcb42",
+      "size": 4617009
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.0/com.zhjfs.activemq-0.1.0-windows-x64.dbxp",
-      "sha256": "2a267f034334b41a317e22bf33f8be57d2a9f005f291c3104cc2b08702fb8865",
-      "size": 4608704
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/v0.1.1/com.zhjfs.activemq-0.1.1-windows-x64.dbxp",
+      "sha256": "ecee312b72463884546d0ccf84257556f236ff5227b3ba935367274028cdd7e1",
+      "size": 4611337
     }
   ],
-  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.0",
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.1",
   "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin"
 }
