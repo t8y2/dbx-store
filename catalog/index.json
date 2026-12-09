@@ -20728,6 +20728,75 @@
       }
     },
     {
+      "id": "io.github.yybht155.cloudtrail",
+      "name": "CloudTrail Explorer",
+      "description": "Browse recent AWS CloudTrail management events with local AWS credentials.",
+      "publisher": "yybht155",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/icon.svg",
+      "tags": [
+        "aws",
+        "cloudtrail",
+        "audit",
+        "observability"
+      ],
+      "permissions": [],
+      "source": "https://github.com/yybht155/dbx-plugin-cloudtrail/tree/v0.3.1",
+      "homepage": "https://github.com/yybht155/dbx-plugin-cloudtrail",
+      "license": "Apache-2.0",
+      "latestVersion": "0.3.1",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "releasedAt": "2026-12-09T15:42:10.565Z",
+          "releaseNotes": "Query regional CloudTrail event history using an AWS profile, with paging, event details, and an optional account check.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-arm64.dbxp",
+              "sha256": "a7aca87dfc9bfeda80c2469f509e1d0451610f2f889e72c715c0e74bcdb5b049",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6994037
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-x64.dbxp",
+              "sha256": "806e1725ae395ed9c0236d4a6c9892aaf3733db9bd2bb465aece09016ae8e019",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7401160
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-arm64.dbxp",
+              "sha256": "a77ea9732bab47f5b291b23794070831332985ee1b80a73e95ec5c930740a680",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6645392
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-x64.dbxp",
+              "sha256": "01437644e8eb47fd4bb6844023f0e71aa06063f1eb6c3b8819e1f22b14245f7d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7200867
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-windows-x64.dbxp",
+              "sha256": "21bb4b6b33ed960f05168db9b4745ffb1029238380217101f2f63689c31b9a98",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7243415
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "CloudTrail 事件查询",
+          "description": "使用本机 AWS 配置查询最近的 CloudTrail 管理事件。"
+        }
+      }
+    },
+    {
       "id": "io.github.zaojiaoci.empty-bowl",
       "name": "Empty Bowl",
       "description": "A 15-minute narrative short: you decide what a fading AI keeps, and what it lets go. Set one card aside and the next page changes. One ending. Then back to work.",
