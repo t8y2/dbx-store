@@ -15612,11 +15612,11 @@
     },
     {
       "id": "io.github.jianfeigan.archery",
-      "name": "Archery 审核查询 (MCP)",
-      "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；并提供 MCP 工具（只读查询 + SQL 工单审核）供外部 AI 调用。",
+      "name": "Archery SQL Audit & Query (MCP)",
+      "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/icon.svg",
       "tags": [
         "archery",
         "sql",
@@ -15629,11 +15629,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.4",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.4",
+      "latestVersion": "0.3.5",
       "versions": [
+        {
+          "version": "0.3.5",
+          "releasedAt": "2026-12-09T15:39:17.362Z",
+          "releaseNotes": "0.3.5: 商店元数据修复（移除不受支持的 mcpTools 字段），无功能变更。 0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-arm64.dbxp",
+              "sha256": "f98c2ff6d265f8037e28bb1017ba935019cdb3bf8d2153cd62a2f04b3b0f78ae",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5042189
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-x64.dbxp",
+              "sha256": "27fdaf4294cd7c7b70614615b10883709be8893fc79b62ccfd522b4e63a77ce3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5286277
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-linux-arm64.dbxp",
+              "sha256": "9296cac1ca14abec35b59e2ec01ceda56a979454b5872ad0aaa750385e695dc8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5027285
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-linux-x64.dbxp",
+              "sha256": "a8ba89944f80146e5feb0d5790b5b120a7bf05d782b6c6262caf1173f3e6b95b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5347000
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-windows-x64.dbxp",
+              "sha256": "ce248bfe9f5f84622661f35f6b2ff128133bfc8c25c0f78ff8b3a5baaeca8770",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5373921
+            }
+          ]
+        },
         {
           "version": "0.3.4",
           "releasedAt": "2026-12-08T02:50:35.806Z",
@@ -15678,13 +15720,9 @@
         }
       ],
       "localizations": {
-        "en": {
-          "name": "Archery Console (MCP)",
-          "description": "Browse Archery instances, run SQL queries, submit and review SQL release tickets, and inspect history and table structures; MCP tools cover read-only queries plus SQL ticket review (a write action)."
-        },
         "zh-CN": {
           "name": "Archery 审核查询 (MCP)",
-          "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
+          "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、查看慢查日志、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
         }
       }
     },
