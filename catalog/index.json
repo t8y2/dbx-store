@@ -11395,7 +11395,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11411,11 +11411,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.4",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.7",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.7",
       "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-09T15:31:47.555Z",
+          "releaseNotes": "SFTP uploads no longer look like they run twice: the transfer row and progress bar follow only the real network bytes, while local buffering/compression shows as a phase label (issue #5). SFTP rows right-align and tighten the size/date/permission columns, and the details icon overlays the permission code on hover instead of reserving width. RDP gains an 'Interactive sign-in' connection option that opens the Windows sign-in screen instead of auto-login, for hosts that hang on 'Please wait' (issue #6). Simplified and Traditional Chinese UI shows the plugin name as 终端远程X.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-darwin-arm64.dbxp",
+              "sha256": "201ac659f445da0c49069bb6ca67f06443fb83f1e3e325eb6fcefdaab430debb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16122439
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-darwin-x64.dbxp",
+              "sha256": "c0e88af6b5a8f95ea62f8e5ae9f1b734a923d871d96706f9aa41776481d49097",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16800215
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-linux-arm64.dbxp",
+              "sha256": "a5b8839a1ff27a3662096a14abd255fac08a430021a94cc717e0c2204b473fbd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17472617
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-linux-x64.dbxp",
+              "sha256": "f2882c0cbcdd3e8b15acdb89b66a287eb273a82389f1acd1d3f3d7712380dd56",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17983521
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-windows-x64.dbxp",
+              "sha256": "38c1a4811998788c45cb0bc7c99e14761acf2a6f59427e92cffccc0e4b671714",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15699363
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-12-07T03:42:19.633Z",
@@ -11587,11 +11629,11 @@
       ],
       "localizations": {
         "zh-CN": {
-          "name": "RemoteX",
+          "name": "终端远程X",
           "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
-          "name": "RemoteX",
+          "name": "终端远程X",
           "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
@@ -11822,7 +11864,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11838,11 +11880,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.19",
+      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.20",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.19",
+      "latestVersion": "0.7.20",
       "versions": [
+        {
+          "version": "0.7.20",
+          "releasedAt": "2026-12-09T15:27:25.923Z",
+          "releaseNotes": "正式版，汇总 beta.1～beta.2：Docker 工作台能力对齐（资源视图 · 镜像操作 · 容器增量 · 引擎清理 · Compose）· 容器复制 / 资源详情 / 容器文件下载 · 文件夹粘贴与终端洪峰输出、传输进度修复\n\n## ✨ 新功能与增强\n\n**🐳 Docker 资源视图与镜像操作**（beta.1）\n\n- Docker 浮窗一级页签扩展为容器 / 镜像 / 卷 / 网络 / Compose / 引擎：镜像按 id 合并多标签，卷与网络展示驱动、范围与挂载点，搜索按空白分词 AND；卷与网络支持创建（名称/驱动/label 校验）与删除。\n- 镜像操作覆盖拉取、推送、导出为 `.tar`（引擎主机绝对路径）、打标签、按标签删除与层历史；推送沿用引擎已有的 registry 登录，导出不经过 sidecar 转发大文件。\n- 容器新增创建（名称/镜像/命令/环境变量/端口/挂载/网络/重启策略）、重命名、暂停/恢复与提交为镜像（仓库/标签/备注/暂停开关，备注不入审计）。\n\n**🧹 引擎清理与 Compose**（beta.1）\n\n- `docker system df` 概览与按目标清理（已停止容器 / 悬空镜像 / 未使用卷 / 未使用网络 / 构建缓存）：先预览对象与可回收空间，执行要求显式确认并携带预览数量，引擎侧漂移即拒绝。\n- Compose 提供项目清单（名称/状态/配置文件）与受控动作 stop/restart/down/up；`up` 使用绝对 `.yml`/`.yaml` 文件并可选 `--build`，`down` 保留项目卷。\n\n**📋 容器复制、资源详情与容器文件下载**（beta.2）\n\n- 容器行菜单新增「复制」，默认名 `<源名>-copy`：按 `docker inspect` 受控复制固定镜像 ID、命令、`KEY=value` 环境变量、用户、绝对工作目录、重启策略与非 Compose 标签；不复制端口、挂载、网络、特权、设备与资源限制。对话框提示环境变量/标签可能含敏感信息，且复制品不保留网络与挂载隔离。\n- 镜像/卷/网络行新增详情弹窗：镜像只投影安全字段（不含 `Config.Env` 与构建历史），卷不返回驱动 `Options`，网络展示 IPAM 与已挂接容器，并按 `docker ps -a --filter` 计算 usedBy。\n- 文件页签每个文件行新增下载：按 4 MiB 分块调用只读 `docker/files/download`（默认 4 MiB、上限 8 MiB），优先流式写入宿主 `fileTransfer`，缺失时合并后 `saveFile`，浏览器环境回落 Blob 下载，带进度与错误提示。\n\n## 🛠️ 修复（beta.2）\n\n- **SFTP 粘贴文件夹被上传为同名文件**（#353）：Finder/资源管理器复制的目录占位不再按普通文件上传；粘贴入口同步读取 `getAsFileSystemHandle()` 并递归目录树，与拖拽文件夹共用建目录、重复目标策略与进度卡，纯文件粘贴行为不变。\n- **终端洪峰输出压垮宿主桥**（#352）：SSH 读循环改为有界合帧（64 KiB 或 8 ms 先到者 flush），同流连续 chunk 合并、流切换先排空；55 MiB 日志的宿主桥帧数从 **86,296 → 986**（约 **87.5 倍**），尾部输出顺序与标记不丢。\n- **不定态传输阶段恒显 0%**（#352）：`staging`/`compressing`/`decompressing`/`ready` 阶段隐藏百分比，与进度条的不定态划分一致，避免字节行先爬满再重新爬升的「上传跑两遍」观感。\n- **可续传列表混入 finish 中任务**：live 集合同时排除 `uploads` 与 `finishing_uploads`，已收满、正在推送的任务不再出现在断点续传列表。\n\n## ⚠️ 重要变更（beta.2）\n\n- **流式 sudo 语义**：容器终端（`NonInteractive`）与日志跟随在 sudo 模式下先过规范化 allowlist；日志流额外要求已预热的 `sudo -n` 并拒绝只读连接，审计文本使用 `sudo docker ...` 形式。\n- **sudo 回落不再重放**：容器创建、动作与资源删除改用 `SudoAttempt`；提权管线在命令可能已执行后失败时不再回退 plain 重放。\n- **显式 SSH 目标不再改道**：容器列表显式指定 SSH 连接时不再枚举其他会话或回落本地目标。\n\n---\n\n**验证**：沿用 beta.1/beta.2 验证结论——后端 1719 项、前端 331 文件 / 3249 用例单测全绿，`clippy -D warnings`、`fmt --check`、typecheck、build 全通过；真机覆盖容器复制字段逐项断言、资源详情安全投影与真实 usedBy、3 MiB 分块下载 SHA-256 一致、Compose 全生命周期与引擎清理（结束后零残留）。本次发布管线：`validate_manifests.py ssh --tag ssh-v0.7.20` PASS、`scripts/test.sh --skip-host` 全绿、五平台 CI 构建。\n\n**构建**：本正式版由 `main`（`19985050` + `808da15e`）构建。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-arm64.dbxp",
+              "sha256": "9538dc8ae67dc750ba468bb0b586af1964a5b403ffc63fb6bb5a14a92ea8d434",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20278652
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-x64.dbxp",
+              "sha256": "89958274d5315e0585b326a1693229423147e160a4147ef219fad141f5be80e9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21022136
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-arm64.dbxp",
+              "sha256": "5f8062aa63cc2f068e379b26dbf8c3326cc098ef480101b77c380e2a2c17bf35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21621347
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-x64.dbxp",
+              "sha256": "54782b5bda70aa04da21ccd047de70fd825d1d5628a8457fbb9939d9d4cac44e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22173360
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-windows-x64.dbxp",
+              "sha256": "0177d5d57e5523ecf367eddf390bb2c2defbfd8a9e1df65c8366460025611afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19949963
+            }
+          ]
+        },
         {
           "version": "0.7.19",
           "releasedAt": "2026-12-07T03:27:59.099Z",
@@ -21215,7 +21299,7 @@
       "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
       "publisher": "miko",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/icon.svg",
       "tags": [
         "notes",
         "markdown",
@@ -21228,11 +21312,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.4",
+      "source": "https://github.com/mikodream/miko-md-dbx",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.7",
       "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-09T15:34:40.424Z",
+          "releaseNotes": "## MIKO.MD 笔记 0.1.7\n\n真实 Markdown 笔记库的 DBX 插件：笔记是磁盘上的 `.md` 文件，文件夹是真实子目录，同一份库也能以 `mdnotes://vault/` 浏览。\n\n### 版本变更记录\n\n> 变更范围：`v0.1.6..v0.1.7`\n\n### 新功能\n\n- **mcp**: 为 DBX AI 助手与 MCP 客户端暴露笔记工具 (c0629cf)\n\n### 安装\n\n1. 在 DBX 中打开 **插件中心 → 允许安装未签名开发包**；\n2. 下载下表中对应平台的 `.dbxp` 并安装；\n3. 新建连接，类型选「MIKO.MD 笔记」，填笔记库目录。\n\n### 产物\n\n| 平台 | 文件 | 大小 | SHA-256 |\n| --- | --- | --- | --- |\n| `darwin-arm64` | [`miko.md.notes-0.1.7-darwin-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-darwin-arm64.dbxp) | 2,404,346 B | `77dcd55f86890909…` |\n| `darwin-x64` | [`miko.md.notes-0.1.7-darwin-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-darwin-x64.dbxp) | 2,535,283 B | `646aaca6d032539b…` |\n| `linux-arm64` | [`miko.md.notes-0.1.7-linux-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-linux-arm64.dbxp) | 2,330,108 B | `b390321a0de11dd2…` |\n| `linux-x64` | [`miko.md.notes-0.1.7-linux-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-linux-x64.dbxp) | 2,516,720 B | `416180abda72e4dc…` |\n| `windows-x64` | [`miko.md.notes-0.1.7-windows-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-windows-x64.dbxp) | 2,561,379 B | `4598535ebb24dcd7…` |\n\n插件 `miko.md.notes` 0.1.7，publisher `miko`，权限：host.filesystem、host.storage、host.workbench\n\n### 校验\n\n```bash\nsha256sum -c <<'EOF'\n77dcd55f868909090629b260d9db6cc142c197be7d97293d01c9dc21506deef3  miko.md.notes-0.1.7-darwin-arm64.dbxp\n646aaca6d032539b74b1fe06e43efbf52a858614f1bf001a5f548d8a4ce10c2f  miko.md.notes-0.1.7-darwin-x64.dbxp\nb390321a0de11dd25bdf34b084ecefdda18ea59702afbce43a32bd217dc7cf1e  miko.md.notes-0.1.7-linux-arm64.dbxp\n416180abda72e4dc35e2c84e4115f62c511894b34c381d6f9d62e43a25b59659  miko.md.notes-0.1.7-linux-x64.dbxp\n4598535ebb24dcd7209ca094f7818c7eeb4e3b17fda5456c752cae0f55d93d93  miko.md.notes-0.1.7-windows-x64.dbxp\nEOF\n```\n\n### 其它资产\n\n- `release-candidates.json` — 供 dbx-store 同步的产物汇总；\n- `SHA256SUMS` — 全部资产的校验和；\n- `miko.md.notes-0.1.7-release.zip` — 本次发版的完整发布包（含以上全部文件、变更记录与 `RELEASE.json`）。\n\n> 候选包未签名；进入官方商店需由 dbx-store 审核并签 Ed25519。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-darwin-arm64.dbxp",
+              "sha256": "66b7f9dcabbb12a87f6d302b495b76c2a2f3541f182988451cd7cc2d8cc488b8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2405165
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-darwin-x64.dbxp",
+              "sha256": "64ef60d4a06da889c614b639f81e148c561b47fa23d648e2a3563465ca1879ca",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2536104
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-linux-arm64.dbxp",
+              "sha256": "a5178a591aaf7192d1f7ff887a5875a3e0a899459ef8bef1378c2a95287bda7c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2330929
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-linux-x64.dbxp",
+              "sha256": "faf30a07c355c8530f815f8d64b16529a76836136e2906f541a2fd00ef7c9d45",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2517540
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-windows-x64.dbxp",
+              "sha256": "ab887d072e816b825e8add89cfcd80410d4f5a72f4e58ff69ee74ce78432b537",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2562204
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-11-29T17:33:22.096Z",
