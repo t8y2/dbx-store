@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "dbx-mysql-debugger",
+  "publisher": "duanzhitao",
+  "version": "1.0.0",
+  "name": "MySQL Debugger",
+  "description": "Cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, temporary-table evaluation, visual EXPLAIN profiler, and AI diagnostics.",
+  "icon": "https://raw.githubusercontent.com/bbr166tcdse/dbx-mysql-debugger/v1.0.0/assets/plugin.svg",
+  "tags": [
+    "mysql",
+    "mariadb",
+    "debugger",
+    "sql",
+    "stored-procedure",
+    "profiler"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.connections:read",
+    "host.events",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/bbr166tcdse/dbx-mysql-debugger/tree/v1.0.0",
+  "homepage": "https://github.com/bbr166tcdse/dbx-mysql-debugger",
+  "license": "MIT",
+  "releaseNotes": "First public Marketplace release (v1.0.0): cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, target-side temporary table & @@session.* evaluation/preview, live intermediate result streaming, visual EXPLAIN & Query Profiler metrics comparison, Data Viewer (Text/JSON/XML/Hex/Image), Call Hierarchy & Find References, CM6 semantic diagnostics & F2 local rename, SSL/SSH ProxyJump quick connect, GTID/InnoDB support, rollback sandbox, and DBX AI diagnostics.",
+  "localizations": {
+    "zh-CN": {
+      "name": "MySQL 存过调试器",
+      "description": "跨平台 MySQL / MariaDB 专业调试器，支持存储过程、函数、触发器、定时事件与独立 SQL 脚本：全套单步、条件/命中/日志/变量变更断点、外部调用监听（Attach）、临时表与 @@session.* 实时求值预览、可视化 EXPLAIN 计划树与性能对比、调用层次与 AI 诊断。"
+    }
+  },
+  "targets": [
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/bbr166tcdse/dbx-mysql-debugger/releases/download/v1.0.0/dbx-mysql-debugger-1.0.0-windows-x64.dbxp",
+      "sha256": "fb062a7fe2665da346cbe1463cfc1b63bfaa16330e7649e47cf7d8722db1f20e",
+      "size": 8436301
+    }
+  ]
+}

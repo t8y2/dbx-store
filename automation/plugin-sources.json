@@ -12,6 +12,11 @@
       "autoUpdate": true
     },
     {
+      "repository": "Abeautifulsnow/dbx-observation-studio",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "Abeautifulsnow/dbx-plugin-api-studio",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": false
@@ -42,7 +47,22 @@
       "autoUpdate": true
     },
     {
+      "repository": "allran/dbx-plugin-screenshot",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "alvinades98/dbx-pg-restore",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "any-stories/dbx-plugin-json-editor",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "bbr166tcdse/dbx-mysql-debugger",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
@@ -67,6 +87,16 @@
       "autoUpdate": true
     },
     {
+      "repository": "CN-hao/dbx-plugin-toolbox",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "Crayon-hua/dbx-plugin-xxl-job-console",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "eryajf/dbx-plugin-k8s",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
@@ -87,12 +117,47 @@
       "autoUpdate": true
     },
     {
+      "repository": "fwrq41251/dbx-plugin-cosmosdb",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "huangqiang008/dbx-markdown-editor",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "huangqiang008/dbx-object-storage",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "IceFoxs/dbx-plugin-aes-tools",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
     {
       "repository": "IceFoxs/dbx-plugin-data-convert",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-archery",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-dbapi",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-dss",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "JianFeiGan/dbx-plugin-loghub",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
@@ -122,6 +187,11 @@
       "autoUpdate": true
     },
     {
+      "repository": "LeavingRain/dbx-plugin-imrepo",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "lieng618/dbx-mini-games",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
@@ -147,12 +217,42 @@
       "autoUpdate": true
     },
     {
+      "repository": "marvinwenyong/dbx-fs-plugin",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-md-dbx",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "mikodream/miko-todo-dbx",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "mikodream/ratel-dbx",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
     {
+      "repository": "MosaicAccount/dbx-plugin-api-tester",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "mugongliu1/dbx-terminal-launcher",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "naivemap/dbx-postgis-raster-viewer",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "nianshengmei/warren-polaris-api",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
@@ -177,6 +277,21 @@
       "autoUpdate": true
     },
     {
+      "repository": "Ryn-Mic/dbx-json-grid",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "shi1993911119/dbx-kingbase-debugger",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "SmallRob/dbx-sql-review",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "summery-yk/dbx-plugin-portainer",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
@@ -188,6 +303,31 @@
     },
     {
       "repository": "tenltrs/dbx-calendar",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "vyrnax/dbx-plugin-cronpulse",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "vyrnax/dbx-plugin-datasweep",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "vyrnax/dbx-plugin-translation",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "wuyunkang/dbx-snailjob",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "xinmengzou/dbx-plugin-s3plus",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
@@ -227,7 +367,7 @@
       "autoUpdate": true
     },
     {
-      "repository": "LeavingRain/dbx-plugin-imrepo",
+      "repository": "Zer0ON1/dbx-plugin-imrepo",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     },
@@ -237,142 +377,7 @@
       "autoUpdate": true
     },
     {
-      "repository": "huangqiang008/dbx-object-storage",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "fwrq41251/dbx-plugin-cosmosdb",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "vyrnax/dbx-plugin-translation",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "allran/dbx-plugin-screenshot",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "huangqiang008/dbx-markdown-editor",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "vyrnax/dbx-plugin-datasweep",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "shi1993911119/dbx-kingbase-debugger",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "Crayon-hua/dbx-plugin-xxl-job-console",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "vyrnax/dbx-plugin-cronpulse",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "Zer0ON1/dbx-plugin-imrepo",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "SmallRob/dbx-sql-review",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "any-stories/dbx-plugin-json-editor",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "MosaicAccount/dbx-plugin-api-tester",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "nianshengmei/warren-polaris-api",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "naivemap/dbx-postgis-raster-viewer",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "xinmengzou/dbx-plugin-s3plus",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "mikodream/miko-todo-dbx",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "mikodream/miko-md-dbx",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
       "repository": "zsky1/apifox-polaris-api",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "Ryn-Mic/dbx-json-grid",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "Abeautifulsnow/dbx-observation-studio",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "CN-hao/dbx-plugin-toolbox",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "wuyunkang/dbx-snailjob",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "marvinwenyong/dbx-fs-plugin",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "JianFeiGan/dbx-plugin-archery",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "JianFeiGan/dbx-plugin-dbapi",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "JianFeiGan/dbx-plugin-dss",
-      "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
-    },
-    {
-      "repository": "JianFeiGan/dbx-plugin-loghub",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
     }
