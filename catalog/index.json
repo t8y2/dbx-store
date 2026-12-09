@@ -15629,7 +15629,7 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.5",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "license": "Apache-2.0",
       "latestVersion": "0.3.5",
@@ -15743,7 +15743,7 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.2",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
       "license": "Apache-2.0",
       "latestVersion": "0.1.2",
@@ -15858,7 +15858,7 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-dss",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-dss/tree/v0.2.2",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-dss",
       "license": "Apache-2.0",
       "latestVersion": "0.2.2",
@@ -15972,7 +15972,7 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-loghub/tree/v0.1.9",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
       "license": "Apache-2.0",
       "latestVersion": "0.1.9",
@@ -21646,7 +21646,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.7",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
       "latestVersion": "0.1.7",

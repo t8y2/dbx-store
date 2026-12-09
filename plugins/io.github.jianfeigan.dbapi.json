@@ -15,7 +15,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.2",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
   "license": "Apache-2.0",
   "latestVersion": "0.1.2",

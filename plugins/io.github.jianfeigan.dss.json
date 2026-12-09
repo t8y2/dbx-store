@@ -16,7 +16,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/JianFeiGan/dbx-plugin-dss",
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dss/tree/v0.2.2",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-dss",
   "license": "Apache-2.0",
   "latestVersion": "0.2.2",

@@ -15,7 +15,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "source": "https://github.com/JianFeiGan/dbx-plugin-loghub/tree/v0.1.9",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
   "license": "Apache-2.0",
   "latestVersion": "0.1.9",
