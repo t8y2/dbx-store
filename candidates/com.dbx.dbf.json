@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "com.dbx.dbf",
+  "publisher": "qingkong9579",
+  "version": "0.3.9",
+  "name": "DBF Studio",
+  "source": "https://github.com/qingkong9579/dbx.dbf/tree/v0.3.9",
+  "license": "MIT",
+  "releaseNotes": "0.3.9: 修复 DBX 替换/重连同一连接后工作台仍指向旧文件；连接工作台打开本地文件时显示「已离开连接」并可一键返回。并合入 0.3.8 的导出列映射、导出范围、VFP 日期时间/货币/双精度字段读写、备注与二进制查看、写入会话并发保护、大表视图缓存等修复。",
+  "localizations": {
+    "zh-CN": {
+      "name": "DBF Studio",
+      "description": "打开、校验、编辑并导出 DBF 数据表，内置深市 D-COM、沪市 PROP 与上市公司版字段释义。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/qingkong9579/dbx.dbf/releases/download/v0.3.9/com.dbx.dbf-0.3.9-darwin-arm64.dbxp",
+      "sha256": "9e5ce10816fc0d4a72bb09eee409668fa28944b08041420ccc782c1f0a489ac8",
+      "size": 1765975
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/qingkong9579/dbx.dbf/releases/download/v0.3.9/com.dbx.dbf-0.3.9-darwin-x64.dbxp",
+      "sha256": "6ff666b56ff028843740c7cbe6b95c2d9be8cac8775ce061283d7630925ee677",
+      "size": 1836372
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/qingkong9579/dbx.dbf/releases/download/v0.3.9/com.dbx.dbf-0.3.9-linux-arm64.dbxp",
+      "sha256": "b2a476b06aa2040d3bb2026ca65b4da77bd7185c55fd184163aa0b9959056650",
+      "size": 1756643
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/qingkong9579/dbx.dbf/releases/download/v0.3.9/com.dbx.dbf-0.3.9-linux-x64.dbxp",
+      "sha256": "8eca1ae1eb6b468fe2b9a8c8ae4180e7b696900982a5e69ed0c18f0f907d5c4a",
+      "size": 1848021
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/qingkong9579/dbx.dbf/releases/download/v0.3.9/com.dbx.dbf-0.3.9-windows-x64.dbxp",
+      "sha256": "a64f53637f5419b8574f1b6ee50ae7176444857d3b585ffa7f8de3e6d380260b",
+      "size": 1926286
+    }
+  ]
+}
