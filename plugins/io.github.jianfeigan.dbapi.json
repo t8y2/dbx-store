@@ -1,10 +1,10 @@
 {
   "id": "io.github.jianfeigan.dbapi",
-  "name": "DBAPI 查询 (MCP)",
-  "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。",
+  "name": "DBAPI Query (MCP)",
+  "description": "Connect DBX to a DBAPI admin console: browse and search data APIs, inspect their SQL and parameters, run read-only SQL, call data APIs, and expose read-only MCP tools to external AI clients.",
   "publisher": "jianfeigan",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-dbapi/v0.1.1/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-dbapi/v0.1.2/assets/plugin.svg",
   "tags": [
     "dbapi",
     "data-api",
@@ -15,10 +15,10 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.1",
+  "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.2",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.1",
+  "latestVersion": "0.1.2",
   "versions": [
     {
       "version": "0.1.1",
@@ -61,16 +61,54 @@
           "size": 4626152
         }
       ]
+    },
+    {
+      "version": "0.1.2",
+      "releasedAt": "2026-12-09T15:39:55.613Z",
+      "releaseNotes": "0.1.2: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.1: the read-only gate now validates the rendered SQL (template ${} values are substituted locally first), blocks #-hidden statements and SELECT ... INTO, and redacts credentials from transport error messages; pre-release cleanup of internal endpoints/identifiers. 0.1.0: 首个版本，只读支持 DBAPI 接口列表/搜索、接口详情（SQL+参数）、分组、数据源、只读 SQL 试执行（限 SELECT/SHOW/DESC/EXPLAIN/WITH）与数据接口试调用；6 个 MCP 工具。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-arm64.dbxp",
+          "sha256": "25bb51c9412970c4a8abdf5f302091806c0531cd963309fdf35889d44343e954",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4342457
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-x64.dbxp",
+          "sha256": "81a0e19ef078ad41ce699e3ea2cb367c752b8daccba98d53eba62032cb03e332",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4567669
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-arm64.dbxp",
+          "sha256": "758ad4b578f7b4a34e8d97aecb981f66347896f471bee4daafe1c170c913730c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4334096
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-x64.dbxp",
+          "sha256": "64ebddffb2a907b7d6e5667bc9fa7cf4fa4492e785cd38b3cdce75fe8007d121",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4633822
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-windows-x64.dbxp",
+          "sha256": "e792c1ce2060e28d002e81d49878351ecb5255e3a9d67da682d83ccb9c96d68c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4626149
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "DBAPI 查询 (MCP)",
-      "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。"
-    },
-    "en": {
-      "name": "DBAPI Query (MCP)",
-      "description": "Browse DBAPI platform APIs inside DBX, inspect SQL and parameters, run read-only SQL and call data APIs, and expose read-only MCP tools to external AI clients."
+      "description": "在 DBX 内连接 DBAPI 大数据平台，浏览与检索数据接口、查看接口 SQL 与参数，试执行 SQL 与试调用接口，并通过只读 MCP 工具供外部 AI 使用。"
     }
   }
 }
