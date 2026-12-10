@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "miko.md.notes",
+  "publisher": "miko",
+  "version": "0.1.8",
+  "name": "MIKO.MD 笔记",
+  "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
+  "icon": "https://raw.githubusercontent.com/mikodream/miko-md-dbx/v0.1.8/assets/plugin.svg",
+  "tags": [
+    "notes",
+    "markdown",
+    "filesystem",
+    "local-first",
+    "knowledge-base"
+  ],
+  "source": "https://github.com/mikodream/miko-md-dbx",
+  "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
+  "license": "Apache-2.0",
+  "releaseNotes": "新建「MIKO.MD 笔记」连接即可打开笔记工作台：真实 .md 文件与真实子目录，目录树拖拽整理，编辑器 + 实时预览，截图直接粘贴进 _assets，可导入 .md 与整个文件夹，整库 zip 备份/恢复，并以 mdnotes:// 作为虚拟文件系统浏览。",
+  "localizations": {
+    "zh-CN": {
+      "name": "MIKO.MD 笔记",
+      "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。"
+    },
+    "en": {
+      "name": "MIKO.MD Notes",
+      "description": "Use a local folder as a notebook inside DBX: notes are real .md files, folders are real subdirectories, and the same vault is browsable as the mdnotes:// virtual filesystem. Supports pasting or dropping images, importing existing .md files and whole folders, plus full-vault zip backup and restore."
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.8/miko.md.notes-0.1.8-darwin-arm64.dbxp",
+      "sha256": "c6b261ff3d1ca91f5e403631102c32ec28e4742555fea7e2f26f2f4473ead885",
+      "size": 2478797
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.8/miko.md.notes-0.1.8-darwin-x64.dbxp",
+      "sha256": "af9160e30aeb993f73ce609482ced5892c5519cb21a2f7dae3133ab3fdf0c1f7",
+      "size": 2616516
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.8/miko.md.notes-0.1.8-linux-arm64.dbxp",
+      "sha256": "9b0fa1d274c1c7d27644c6b4f03f52505e20cce4bf8de0c8e9fc78459ed04547",
+      "size": 2414367
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.8/miko.md.notes-0.1.8-linux-x64.dbxp",
+      "sha256": "5553bf6b20b79b4e04a59db5116467120c6a161a93bcb6190c831402dab8a49c",
+      "size": 2608035
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.8/miko.md.notes-0.1.8-windows-x64.dbxp",
+      "sha256": "a76a5a38e6c476e94d6565eb0d53ebc3553922a21eca2ca706f5f24561358362",
+      "size": 2666780
+    }
+  ],
+  "permissions": [
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ]
+}
