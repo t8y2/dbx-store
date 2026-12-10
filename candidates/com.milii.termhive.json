@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "com.milii.termhive",
+  "publisher": "milii",
+  "version": "0.1.0-rc.30",
+  "name": "TermHive",
+  "description": "SSH terminal + SFTP file manager as native DBX connections. Open a saved connection to get a terminal and file transfers in a DBX tab.",
+  "icon": "https://raw.githubusercontent.com/Miliiiiiiiii/TermHive/main/assets/plugin.svg",
+  "tags": [
+    "ssh",
+    "terminal",
+    "sftp",
+    "files",
+    "devops"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.binary",
+    "host.clipboard:read",
+    "host.events",
+    "host.workbench"
+  ],
+  "source": "https://github.com/Miliiiiiiiii/TermHive/tree/0.1.0-rc.30",
+  "homepage": "https://github.com/Miliiiiiiiii/TermHive",
+  "license": "MIT",
+  "releaseNotes": "Session toolbar + status bar rework, file-panel context menu, and the follow-log viewer removed in favor of plain tailf in the terminal.",
+  "localizations": {
+    "zh-CN": {
+      "name": "TermHive",
+      "description": "把保存的 SSH 连接变成 DBX 原生标签页：终端、SFTP 文件管理、文件上传下载。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0-rc.30/com.milii.termhive-0.1.0-rc.30-darwin-arm64.dbxp",
+      "sha256": "a9df172d9008e09501161b313f1de7a2c9931f34c05397168c3f38da96c33a64",
+      "size": 4475803
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0-rc.30/com.milii.termhive-0.1.0-rc.30-darwin-x64.dbxp",
+      "sha256": "33f82b65d117b3a3b92bd2d24882cd31c693b31812b9ccc117961e3a50d5f2d1",
+      "size": 4655707
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0-rc.30/com.milii.termhive-0.1.0-rc.30-linux-arm64.dbxp",
+      "sha256": "46bec91236047e0a02a93359966865830b492138f4f39b62723583591d21b402",
+      "size": 4456425
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0-rc.30/com.milii.termhive-0.1.0-rc.30-linux-x64.dbxp",
+      "sha256": "77b337125e5ad18f7474b675987df228c3dc975af77a8f1de1924f6fa2a853aa",
+      "size": 4708515
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.0-rc.30/com.milii.termhive-0.1.0-rc.30-windows-x64.dbxp",
+      "sha256": "3a4044645cf1f0377149f9329c75e4b91002ba05b3ffc46f6b05151e3acbdcc6",
+      "size": 4907859
+    }
+  ]
+}
