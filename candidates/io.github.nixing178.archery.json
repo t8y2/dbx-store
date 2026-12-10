@@ -32,32 +32,32 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.0/io.github.nixing178.archery-0.2.0-windows-x64.dbxp",
-      "sha256": "787c1b9ac1630a7afd26d42e7576be0091fc86dd04fc7d753bec7c4992b781ae",
-      "size": 5358212
+      "sha256": "9f4190530bc8a11a18e75c10c346f3364fbe92beb408bdca1f67a12373d6fafb",
+      "size": 5358187
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.0/io.github.nixing178.archery-0.2.0-darwin-x64.dbxp",
-      "sha256": "cc8fa57ef6e46a4afc6a17776bf634f8edc6e240b53ca977ce3735cec2aab4d5",
-      "size": 5274306
+      "sha256": "222e163cd32587c28b78394b9f5a6f7e9433b3a2ae9de6bda71ead314dff9f0d",
+      "size": 5274279
     },
     {
       "target": "darwin-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.0/io.github.nixing178.archery-0.2.0-darwin-arm64.dbxp",
-      "sha256": "8fa2d6a7041829287da9af788e5d75c3541e9e92cd67f1e1fd4332d5b20f4bed",
-      "size": 5033925
+      "sha256": "17eb83489f0405e2a0269c845ed105e0c1f98988491fe24bc8af39d67992b0ed",
+      "size": 5033898
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.0/io.github.nixing178.archery-0.2.0-linux-x64.dbxp",
-      "sha256": "a28c5268c5c0baed391383b8b3c2927ea5a6f830c8a4e14580939e6c962ac881",
-      "size": 5337658
+      "sha256": "bcc9efd0dfcc0816e3767ec1951e19e11bd5a0f5c1b15db34b2207e7b4438d9e",
+      "size": 5337632
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.0/io.github.nixing178.archery-0.2.0-linux-arm64.dbxp",
-      "sha256": "a1e0fce7395ad9bab32bfc34cfab95b5cddbabd7aaddc8bfd17f178ac6a70c9c",
-      "size": 5013523
+      "sha256": "01978647e4788dd93c5c90457a03df162bb05ddc5b389046b48bfeaa6cfa05f8",
+      "size": 5013497
     }
   ]
 }
