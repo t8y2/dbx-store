@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "dbx-mysql-debugger",
-  "publisher": "duanzhitao",
-  "version": "1.0.0",
+  "publisher": "tobywave",
+  "version": "1.0.1",
   "name": "MySQL Debugger",
   "description": "Cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, temporary-table evaluation, visual EXPLAIN profiler, and AI diagnostics.",
-  "icon": "https://raw.githubusercontent.com/TobyWave/dbx-mysql-debugger/v1.0.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/TobyWave/dbx-mysql-debugger/v1.0.1/assets/plugin.svg",
   "tags": [
     "mysql",
     "mariadb",
@@ -21,10 +21,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/TobyWave/dbx-mysql-debugger/tree/v1.0.0",
+  "source": "https://github.com/TobyWave/dbx-mysql-debugger/tree/v1.0.1",
   "homepage": "https://github.com/TobyWave/dbx-mysql-debugger",
   "license": "MIT",
-  "releaseNotes": "First public Marketplace release (v1.0.0, darwin-arm64 / linux-x64 / windows-x64): cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, target-side temporary table & @@session.* evaluation/preview, live intermediate result streaming, visual EXPLAIN & Query Profiler metrics comparison, Data Viewer (Text/JSON/XML/Hex/Image), Call Hierarchy & Find References, CM6 semantic diagnostics & F2 local rename, SSL/SSH ProxyJump quick connect, GTID/InnoDB support, rollback sandbox, and DBX AI diagnostics.",
+  "releaseNotes": "v1.0.1: Cross-platform MySQL & MariaDB debugger (darwin-arm64 / linux-x64 / windows-x64). Aligns publisher identity to tobywave, hardens QuickSecretStore (OS keyring only without file-derived fallback; macOS Keychain writes via /usr/bin/security -i stdin), and embeds full Git revision build provenance.",
   "localizations": {
     "zh-CN": {
       "name": "MySQL 存过调试器",
@@ -34,21 +34,21 @@
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.0/dbx-mysql-debugger-1.0.0-darwin-arm64.dbxp",
-      "sha256": "8468dd30e9f341fe022cd36ba592112f47c5e25736065be9e093f80da336dba0",
-      "size": 7651659
+      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.1/dbx-mysql-debugger-1.0.1-darwin-arm64.dbxp",
+      "sha256": "33f73bb8a6e9da9c047d04817ecccf17294c0872022706471039a749bafa34da",
+      "size": 7648935
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.0/dbx-mysql-debugger-1.0.0-linux-x64.dbxp",
-      "sha256": "cf853e08c66bf08642d8af5b79a099ce5ced8b54ff50e0781d3921e6fc71c285",
-      "size": 8455787
+      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.1/dbx-mysql-debugger-1.0.1-linux-x64.dbxp",
+      "sha256": "8e4515c084ea202b726a886d2e83b124180ef86fea57cd1fc7c7d2d57e95381d",
+      "size": 8452562
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.0/dbx-mysql-debugger-1.0.0-windows-x64.dbxp",
-      "sha256": "66f9b2a1ad91eb3b6ee02565013b671c23ca93497c1506da6d2344de43d8fadc",
-      "size": 8436299
+      "url": "https://github.com/TobyWave/dbx-mysql-debugger/releases/download/v1.0.1/dbx-mysql-debugger-1.0.1-windows-x64.dbxp",
+      "sha256": "cae0ead75629cdd42b0e5a6fd825ad7580de72f6ce798b838d80ec268d417a31",
+      "size": 8433693
     }
   ]
 }

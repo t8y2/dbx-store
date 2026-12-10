@@ -11395,7 +11395,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11411,11 +11411,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.4",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.7",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.7",
       "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-09T15:31:47.555Z",
+          "releaseNotes": "SFTP uploads no longer look like they run twice: the transfer row and progress bar follow only the real network bytes, while local buffering/compression shows as a phase label (issue #5). SFTP rows right-align and tighten the size/date/permission columns, and the details icon overlays the permission code on hover instead of reserving width. RDP gains an 'Interactive sign-in' connection option that opens the Windows sign-in screen instead of auto-login, for hosts that hang on 'Please wait' (issue #6). Simplified and Traditional Chinese UI shows the plugin name as 终端远程X.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-darwin-arm64.dbxp",
+              "sha256": "201ac659f445da0c49069bb6ca67f06443fb83f1e3e325eb6fcefdaab430debb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16122439
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-darwin-x64.dbxp",
+              "sha256": "c0e88af6b5a8f95ea62f8e5ae9f1b734a923d871d96706f9aa41776481d49097",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16800215
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-linux-arm64.dbxp",
+              "sha256": "a5b8839a1ff27a3662096a14abd255fac08a430021a94cc717e0c2204b473fbd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17472617
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-linux-x64.dbxp",
+              "sha256": "f2882c0cbcdd3e8b15acdb89b66a287eb273a82389f1acd1d3f3d7712380dd56",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17983521
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.7/io.dbx.remotex-0.1.7-windows-x64.dbxp",
+              "sha256": "38c1a4811998788c45cb0bc7c99e14761acf2a6f59427e92cffccc0e4b671714",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 15699363
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-12-07T03:42:19.633Z",
@@ -11587,11 +11629,11 @@
       ],
       "localizations": {
         "zh-CN": {
-          "name": "RemoteX",
+          "name": "终端远程X",
           "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，sftp管理、docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
-          "name": "RemoteX",
+          "name": "终端远程X",
           "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，SFTP 管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
@@ -11822,7 +11864,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.19/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -11838,11 +11880,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.19",
+      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.20",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.19",
+      "latestVersion": "0.7.20",
       "versions": [
+        {
+          "version": "0.7.20",
+          "releasedAt": "2026-12-09T15:27:25.923Z",
+          "releaseNotes": "正式版，汇总 beta.1～beta.2：Docker 工作台能力对齐（资源视图 · 镜像操作 · 容器增量 · 引擎清理 · Compose）· 容器复制 / 资源详情 / 容器文件下载 · 文件夹粘贴与终端洪峰输出、传输进度修复\n\n## ✨ 新功能与增强\n\n**🐳 Docker 资源视图与镜像操作**（beta.1）\n\n- Docker 浮窗一级页签扩展为容器 / 镜像 / 卷 / 网络 / Compose / 引擎：镜像按 id 合并多标签，卷与网络展示驱动、范围与挂载点，搜索按空白分词 AND；卷与网络支持创建（名称/驱动/label 校验）与删除。\n- 镜像操作覆盖拉取、推送、导出为 `.tar`（引擎主机绝对路径）、打标签、按标签删除与层历史；推送沿用引擎已有的 registry 登录，导出不经过 sidecar 转发大文件。\n- 容器新增创建（名称/镜像/命令/环境变量/端口/挂载/网络/重启策略）、重命名、暂停/恢复与提交为镜像（仓库/标签/备注/暂停开关，备注不入审计）。\n\n**🧹 引擎清理与 Compose**（beta.1）\n\n- `docker system df` 概览与按目标清理（已停止容器 / 悬空镜像 / 未使用卷 / 未使用网络 / 构建缓存）：先预览对象与可回收空间，执行要求显式确认并携带预览数量，引擎侧漂移即拒绝。\n- Compose 提供项目清单（名称/状态/配置文件）与受控动作 stop/restart/down/up；`up` 使用绝对 `.yml`/`.yaml` 文件并可选 `--build`，`down` 保留项目卷。\n\n**📋 容器复制、资源详情与容器文件下载**（beta.2）\n\n- 容器行菜单新增「复制」，默认名 `<源名>-copy`：按 `docker inspect` 受控复制固定镜像 ID、命令、`KEY=value` 环境变量、用户、绝对工作目录、重启策略与非 Compose 标签；不复制端口、挂载、网络、特权、设备与资源限制。对话框提示环境变量/标签可能含敏感信息，且复制品不保留网络与挂载隔离。\n- 镜像/卷/网络行新增详情弹窗：镜像只投影安全字段（不含 `Config.Env` 与构建历史），卷不返回驱动 `Options`，网络展示 IPAM 与已挂接容器，并按 `docker ps -a --filter` 计算 usedBy。\n- 文件页签每个文件行新增下载：按 4 MiB 分块调用只读 `docker/files/download`（默认 4 MiB、上限 8 MiB），优先流式写入宿主 `fileTransfer`，缺失时合并后 `saveFile`，浏览器环境回落 Blob 下载，带进度与错误提示。\n\n## 🛠️ 修复（beta.2）\n\n- **SFTP 粘贴文件夹被上传为同名文件**（#353）：Finder/资源管理器复制的目录占位不再按普通文件上传；粘贴入口同步读取 `getAsFileSystemHandle()` 并递归目录树，与拖拽文件夹共用建目录、重复目标策略与进度卡，纯文件粘贴行为不变。\n- **终端洪峰输出压垮宿主桥**（#352）：SSH 读循环改为有界合帧（64 KiB 或 8 ms 先到者 flush），同流连续 chunk 合并、流切换先排空；55 MiB 日志的宿主桥帧数从 **86,296 → 986**（约 **87.5 倍**），尾部输出顺序与标记不丢。\n- **不定态传输阶段恒显 0%**（#352）：`staging`/`compressing`/`decompressing`/`ready` 阶段隐藏百分比，与进度条的不定态划分一致，避免字节行先爬满再重新爬升的「上传跑两遍」观感。\n- **可续传列表混入 finish 中任务**：live 集合同时排除 `uploads` 与 `finishing_uploads`，已收满、正在推送的任务不再出现在断点续传列表。\n\n## ⚠️ 重要变更（beta.2）\n\n- **流式 sudo 语义**：容器终端（`NonInteractive`）与日志跟随在 sudo 模式下先过规范化 allowlist；日志流额外要求已预热的 `sudo -n` 并拒绝只读连接，审计文本使用 `sudo docker ...` 形式。\n- **sudo 回落不再重放**：容器创建、动作与资源删除改用 `SudoAttempt`；提权管线在命令可能已执行后失败时不再回退 plain 重放。\n- **显式 SSH 目标不再改道**：容器列表显式指定 SSH 连接时不再枚举其他会话或回落本地目标。\n\n---\n\n**验证**：沿用 beta.1/beta.2 验证结论——后端 1719 项、前端 331 文件 / 3249 用例单测全绿，`clippy -D warnings`、`fmt --check`、typecheck、build 全通过；真机覆盖容器复制字段逐项断言、资源详情安全投影与真实 usedBy、3 MiB 分块下载 SHA-256 一致、Compose 全生命周期与引擎清理（结束后零残留）。本次发布管线：`validate_manifests.py ssh --tag ssh-v0.7.20` PASS、`scripts/test.sh --skip-host` 全绿、五平台 CI 构建。\n\n**构建**：本正式版由 `main`（`19985050` + `808da15e`）构建。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-arm64.dbxp",
+              "sha256": "9538dc8ae67dc750ba468bb0b586af1964a5b403ffc63fb6bb5a14a92ea8d434",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20278652
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-darwin-x64.dbxp",
+              "sha256": "89958274d5315e0585b326a1693229423147e160a4147ef219fad141f5be80e9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21022136
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-arm64.dbxp",
+              "sha256": "5f8062aa63cc2f068e379b26dbf8c3326cc098ef480101b77c380e2a2c17bf35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21621347
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-linux-x64.dbxp",
+              "sha256": "54782b5bda70aa04da21ccd047de70fd825d1d5628a8457fbb9939d9d4cac44e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22173360
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/io.dbx.ssh-0.7.20-windows-x64.dbxp",
+              "sha256": "0177d5d57e5523ecf367eddf390bb2c2defbfd8a9e1df65c8366460025611afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19949963
+            }
+          ]
+        },
         {
           "version": "0.7.19",
           "releasedAt": "2026-12-07T03:27:59.099Z",
@@ -15528,11 +15612,11 @@
     },
     {
       "id": "io.github.jianfeigan.archery",
-      "name": "Archery 审核查询 (MCP)",
-      "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；并提供 MCP 工具（只读查询 + SQL 工单审核）供外部 AI 调用。",
+      "name": "Archery SQL Audit & Query (MCP)",
+      "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/icon.svg",
       "tags": [
         "archery",
         "sql",
@@ -15545,11 +15629,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.4",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.5",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.4",
+      "latestVersion": "0.3.5",
       "versions": [
+        {
+          "version": "0.3.5",
+          "releasedAt": "2026-12-09T15:39:17.362Z",
+          "releaseNotes": "0.3.5: 商店元数据修复（移除不受支持的 mcpTools 字段），无功能变更。 0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-arm64.dbxp",
+              "sha256": "f98c2ff6d265f8037e28bb1017ba935019cdb3bf8d2153cd62a2f04b3b0f78ae",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5042189
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-darwin-x64.dbxp",
+              "sha256": "27fdaf4294cd7c7b70614615b10883709be8893fc79b62ccfd522b4e63a77ce3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5286277
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-linux-arm64.dbxp",
+              "sha256": "9296cac1ca14abec35b59e2ec01ceda56a979454b5872ad0aaa750385e695dc8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5027285
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-linux-x64.dbxp",
+              "sha256": "a8ba89944f80146e5feb0d5790b5b120a7bf05d782b6c6262caf1173f3e6b95b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5347000
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/io.github.jianfeigan.archery-0.3.5-windows-x64.dbxp",
+              "sha256": "ce248bfe9f5f84622661f35f6b2ff128133bfc8c25c0f78ff8b3a5baaeca8770",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5373921
+            }
+          ]
+        },
         {
           "version": "0.3.4",
           "releasedAt": "2026-12-08T02:50:35.806Z",
@@ -15594,23 +15720,19 @@
         }
       ],
       "localizations": {
-        "en": {
-          "name": "Archery Console (MCP)",
-          "description": "Browse Archery instances, run SQL queries, submit and review SQL release tickets, and inspect history and table structures; MCP tools cover read-only queries plus SQL ticket review (a write action)."
-        },
         "zh-CN": {
           "name": "Archery 审核查询 (MCP)",
-          "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
+          "description": "在 DBX 内浏览 Archery 实例、执行 SQL 查询、查看慢查日志、提交与审核 SQL 上线工单；外部 MCP 查询工具只读，SQL 工单审核为写操作。"
         }
       }
     },
     {
       "id": "io.github.jianfeigan.dbapi",
-      "name": "DBAPI 查询 (MCP)",
-      "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。",
+      "name": "DBAPI Query (MCP)",
+      "description": "Connect DBX to a DBAPI admin console: browse and search data APIs, inspect their SQL and parameters, run read-only SQL, call data APIs, and expose read-only MCP tools to external AI clients.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/icon.svg",
       "tags": [
         "dbapi",
         "data-api",
@@ -15621,11 +15743,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.1",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-dbapi/tree/v0.1.2",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-dbapi",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "releasedAt": "2026-12-09T15:39:55.613Z",
+          "releaseNotes": "0.1.2: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.1: the read-only gate now validates the rendered SQL (template ${} values are substituted locally first), blocks #-hidden statements and SELECT ... INTO, and redacts credentials from transport error messages; pre-release cleanup of internal endpoints/identifiers. 0.1.0: 首个版本，只读支持 DBAPI 接口列表/搜索、接口详情（SQL+参数）、分组、数据源、只读 SQL 试执行（限 SELECT/SHOW/DESC/EXPLAIN/WITH）与数据接口试调用；6 个 MCP 工具。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-arm64.dbxp",
+              "sha256": "25bb51c9412970c4a8abdf5f302091806c0531cd963309fdf35889d44343e954",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4342457
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-darwin-x64.dbxp",
+              "sha256": "81a0e19ef078ad41ce699e3ea2cb367c752b8daccba98d53eba62032cb03e332",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4567669
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-arm64.dbxp",
+              "sha256": "758ad4b578f7b4a34e8d97aecb981f66347896f471bee4daafe1c170c913730c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4334096
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-linux-x64.dbxp",
+              "sha256": "64ebddffb2a907b7d6e5667bc9fa7cf4fa4492e785cd38b3cdce75fe8007d121",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4633822
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dbapi/0.1.2/io.github.jianfeigan.dbapi-0.1.2-windows-x64.dbxp",
+              "sha256": "e792c1ce2060e28d002e81d49878351ecb5255e3a9d67da682d83ccb9c96d68c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4626149
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-12-08T02:50:35.813Z",
@@ -15672,21 +15836,17 @@
       "localizations": {
         "zh-CN": {
           "name": "DBAPI 查询 (MCP)",
-          "description": "在 DBX 内浏览与检索 DBAPI 大数据平台接口，查看接口 SQL 与参数，试执行 SQL、试调用数据接口，并通过只读 MCP 工具供外部 AI 使用。"
-        },
-        "en": {
-          "name": "DBAPI Query (MCP)",
-          "description": "Browse DBAPI platform APIs inside DBX, inspect SQL and parameters, run read-only SQL and call data APIs, and expose read-only MCP tools to external AI clients."
+          "description": "在 DBX 内连接 DBAPI 大数据平台，浏览与检索数据接口、查看接口 SQL 与参数，试执行 SQL 与试调用接口，并通过只读 MCP 工具供外部 AI 使用。"
         }
       }
     },
     {
       "id": "io.github.jianfeigan.dss",
-      "name": "DSS 查询 (MCP)",
-      "description": "在 DBX 内浏览 DSS 工作空间、数据库、表结构与统计信息（含分区），通过只读 MCP 工具供外部 AI 使用，并支持提交只读 SQL 查询。",
+      "name": "DSS Query (MCP)",
+      "description": "Connect DBX to a DSS console: browse workspaces, projects, Hive databases and tables, schemas, statistics and partitions, run read-only SQL, and expose read-only MCP tools to external AI clients.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/icon.svg",
       "tags": [
         "dss",
         "datasphere",
@@ -15698,11 +15858,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-dss/tree/v0.2.1",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-dss/tree/v0.2.2",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-dss",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.2.2",
       "versions": [
+        {
+          "version": "0.2.2",
+          "releasedAt": "2026-12-09T15:39:55.918Z",
+          "releaseNotes": "0.2.2: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.2.1: execute_sql now accepts only SQL engines (hive/spark) with a fixed run type, and the read-only guard rejects write keywords anywhere in a statement (e.g. WITH ... INSERT); pre-release cleanup of internal endpoints/identifiers. 0.2.0: 新增 execute_sql 只读 SQL 执行工具（Linkis 提交 + 状态/错误返回 + 结果读取）；工作台新增查询页签。执行数据返回依赖平台为账号开通引擎权限。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/io.github.jianfeigan.dss-0.2.2-darwin-arm64.dbxp",
+              "sha256": "00cdd9ffa0d37bd9cedfc511238ee6750551b163e4064b80c43f5bfc6f381e1f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4190597
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/io.github.jianfeigan.dss-0.2.2-darwin-x64.dbxp",
+              "sha256": "a9e4329b37d6f40e84d53f7e9a6549183f55128ed8da077b2502f23465b33d26",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4404463
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/io.github.jianfeigan.dss-0.2.2-linux-arm64.dbxp",
+              "sha256": "f8744d041ad7dd7f2695a7bab28234082ee543e2824328e9a77cc76ac132f95b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4186377
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/io.github.jianfeigan.dss-0.2.2-linux-x64.dbxp",
+              "sha256": "ac80cf84b85938a142bc66eec82bcd3602a9d185513814ed400b29f24cc9c3d6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4471525
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.dss/0.2.2/io.github.jianfeigan.dss-0.2.2-windows-x64.dbxp",
+              "sha256": "46e46585128094e8793642a1deccc913eae052900ed980d79856ea5184f207f3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4471860
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "releasedAt": "2026-12-08T02:50:35.814Z",
@@ -15749,21 +15951,17 @@
       "localizations": {
         "zh-CN": {
           "name": "DSS 查询 (MCP)",
-          "description": "在 DBX 内浏览 DSS 工作空间、数据库、表结构与统计信息（含分区），通过只读 MCP 工具供外部 AI 使用，并支持提交只读 SQL 查询。"
-        },
-        "en": {
-          "name": "DSS Query (MCP)",
-          "description": "Browse DSS workspaces, databases, table schemas and statistics inside DBX, and expose read-only MCP tools to external AI clients."
+          "description": "在 DBX 内连接 DSS 管理台，浏览工作空间、项目、Hive 库表、表结构、统计与分区，并通过只读 MCP 工具供外部 AI 使用。"
         }
       }
     },
     {
       "id": "io.github.jianfeigan.loghub",
-      "name": "OpsHub 日志查询 (MCP)",
-      "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志与链路追踪，并通过只读 MCP 工具供外部 AI 调用。",
+      "name": "OpsHub Logs (MCP)",
+      "description": "Connect DBX to OpsHub LogHub: browse datasources and services, search logs and traces, inspect log context and trace details, and expose read-only MCP tools to external AI clients.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/icon.svg",
       "tags": [
         "opshub",
         "loghub",
@@ -15774,11 +15972,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-loghub/tree/v0.1.8",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-loghub/tree/v0.1.9",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.8",
+      "latestVersion": "0.1.9",
       "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2026-12-09T15:40:08.239Z",
+          "releaseNotes": "0.1.9: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes. 0.1.7: pre-release repository cleanup (internal endpoints and identifiers removed); no functional changes. 0.1.6: 链路追踪服务列表合并最近 15m/1h/24h/7d 四个窗口并去重排序，缓解服务下拉不全；0.1.5: 服务筛选改为带下拉按钮的可搜索组合框（修复 datalist 在 DBX 内无下拉值）；0.1.4: 工作台体验优化（服务选择改为可输入搜索、日志页服务必填提示、链路页支持自定义时间范围、详情支持复制）；0.1.3: 工作台新增链路追踪页签（traces 数据源/服务/操作/最小耗时/时间范围查询，点击查看 span 与关联日志）；0.1.2: 新增 traces 只读 MCP 工具（list_trace_services/search_traces/get_trace/get_trace_logs）；0.1.1: 移除账号密码登录，改为 OIDC Access Token（必填）+ Refresh Token（可选）；连接测试改用 /auth/me，401 与 403 未认证自动刷新；0.1.0: 首个版本，只读支持 OpsHub LogHub 数据源/服务/字段查询、日志检索与单条日志上下文。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-darwin-arm64.dbxp",
+              "sha256": "bd127ccfbd78ca4528de9a11c70779d5e1cecc77116221635c9eb51f10457cab",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4339329
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-darwin-x64.dbxp",
+              "sha256": "f7720ebac5507dd88a7922814adfef4b9b26cd4f5436ed848c1dac432d728190",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4559161
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-linux-arm64.dbxp",
+              "sha256": "675e9816df28febab6d534368c34edf37572f8a545479debc5eebfba716c53a4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4330847
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-linux-x64.dbxp",
+              "sha256": "631f139560d899c2e714a1ce45dfe42a75ca34f157631c4bea2d6c7f9261abed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4626292
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-windows-x64.dbxp",
+              "sha256": "3c06dd09ecf097d4a545384b9431b7bd4216344491ed4d7c5fa0fc2bdf0b83a5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4619215
+            }
+          ]
+        },
         {
           "version": "0.1.8",
           "releasedAt": "2026-12-08T02:50:35.815Z",
@@ -15825,11 +16065,80 @@
       "localizations": {
         "zh-CN": {
           "name": "OpsHub 日志查询 (MCP)",
-          "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志与链路追踪，并通过只读 MCP 工具供外部 AI 调用。"
-        },
-        "en": {
-          "name": "OpsHub Logs (MCP)",
-          "description": "Connect DBX to OpsHub LogHub: browse datasources and services, search logs by keyword and time range, and expose read-only MCP tools to external AI clients."
+          "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志，并通过只读 MCP 工具供外部 AI 调用。"
+        }
+      }
+    },
+    {
+      "id": "io.github.jianfeigan.zentao",
+      "name": "ZenTao Pro (MCP)",
+      "description": "Connect DBX to a ZenTao instance: browse and maintain products, bugs, test tasks, builds and stories, and expose MCP tools to external AI clients (write tools need per-connection authorization).",
+      "publisher": "jianfeigan",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/icon.svg",
+      "tags": [
+        "zentao",
+        "bug-tracking",
+        "project-management",
+        "test-management",
+        "mcp"
+      ],
+      "permissions": [
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/JianFeiGan/dbx-plugin-zentao/tree/v0.17.3",
+      "homepage": "https://github.com/JianFeiGan/dbx-plugin-zentao",
+      "license": "Apache-2.0",
+      "latestVersion": "0.17.3",
+      "versions": [
+        {
+          "version": "0.17.3",
+          "releasedAt": "2026-12-09T15:40:55.103Z",
+          "releaseNotes": "0.17.3: 图片代取路径校验改为全锚定：拒绝带 host/query/fragment 的地址与编码路径穿越，仅允许站内图片路径。0.17.2: 图片代取仅允许附件图片并校验响应类型；只读会话粘性（mcp/call 生命周期不能放宽）。0.17.1: CSV 导出防公式注入、MCP 权限与审计分离加锁、HTTP 仅同源跳转、富文本链接转义、夹具脱敏。0.17.0: 首个公开版本，含工作台、富文本与 37 个 MCP 工具（22 只读 + 15 写，写工具需按连接单独授权）。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/io.github.jianfeigan.zentao-0.17.3-darwin-arm64.dbxp",
+              "sha256": "7edbf0c1a90b30912464ec10ea38e96a3ac3eb697ecc5b98406cfcfe961b300e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4678770
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/io.github.jianfeigan.zentao-0.17.3-darwin-x64.dbxp",
+              "sha256": "d268da7a224922273aef190053a6b33eb55ff2b255a05027b3c06e81fb02773c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4925151
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/io.github.jianfeigan.zentao-0.17.3-linux-arm64.dbxp",
+              "sha256": "cdd5330da79e79f7454476a033a01c443a980114a631be7c52fe2231622622e1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4656530
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/io.github.jianfeigan.zentao-0.17.3-linux-x64.dbxp",
+              "sha256": "b82aab7515826d945557ff4e1eef208318e66fcaef95d39bc7a5bcdac46e4008",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4983197
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/io.github.jianfeigan.zentao-0.17.3-windows-x64.dbxp",
+              "sha256": "6f082bfef1028e3ab65e9fae080817fdf44d68de16fd917d284c0a4df67bc62c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4998569
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "禅道 Pro (MCP)",
+          "description": "在 DBX 内连接禅道：浏览与维护产品、Bug、测试单、版本与需求，并通过 MCP 工具供外部 AI 调用（写工具需按连接单独授权）。"
         }
       }
     },
@@ -17239,6 +17548,46 @@
         "zh-CN": {
           "name": "Hertz Studio Standard",
           "description": "本地优先的音乐服务与播放器：曲库扫描、原生出声、歌单、逐字歌词与沉浸式 3D 舞台，全部跑在你自己的机器上。Standard 版不编译任何商业音乐平台的协议与账号。 需要在线音乐的需要自行下载 DBX Full 版本：https://github.com/onceMisery/hertz-studio/releases"
+        }
+      }
+    },
+    {
+      "id": "io.github.q28.redis-protobuf",
+      "name": "Redis Protobuf Decoder",
+      "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
+      "publisher": "q28",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/icon.svg",
+      "tags": [
+        "redis",
+        "protobuf",
+        "decoder"
+      ],
+      "permissions": [],
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.1.0",
+      "homepage": "https://github.com/Q28/dbx-redis-protobuf",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-09T15:41:07.626Z",
+          "releaseNotes": "Initial Windows x64 release with local schema imports, message selection, and optional JDK byte array unwrapping.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/io.github.q28.redis-protobuf-0.1.0-windows-x64.dbxp",
+              "sha256": "44300350785144cd0063621f47c1fafdaecfbafc4c3f5392660cee14f2aec240",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5835647
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Redis Protobuf 解码器",
+          "description": "导入本地 .proto 解码 Redis 值，支持 JDK byte[] 包装。"
         }
       }
     },
@@ -20419,6 +20768,75 @@
       }
     },
     {
+      "id": "io.github.yybht155.cloudtrail",
+      "name": "CloudTrail Explorer",
+      "description": "Browse recent AWS CloudTrail management events with local AWS credentials.",
+      "publisher": "yybht155",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/icon.svg",
+      "tags": [
+        "aws",
+        "cloudtrail",
+        "audit",
+        "observability"
+      ],
+      "permissions": [],
+      "source": "https://github.com/yybht155/dbx-plugin-cloudtrail/tree/v0.3.1",
+      "homepage": "https://github.com/yybht155/dbx-plugin-cloudtrail",
+      "license": "Apache-2.0",
+      "latestVersion": "0.3.1",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "releasedAt": "2026-12-09T15:42:10.565Z",
+          "releaseNotes": "Query regional CloudTrail event history using an AWS profile, with paging, event details, and an optional account check.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-arm64.dbxp",
+              "sha256": "a7aca87dfc9bfeda80c2469f509e1d0451610f2f889e72c715c0e74bcdb5b049",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6994037
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-darwin-x64.dbxp",
+              "sha256": "806e1725ae395ed9c0236d4a6c9892aaf3733db9bd2bb465aece09016ae8e019",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7401160
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-arm64.dbxp",
+              "sha256": "a77ea9732bab47f5b291b23794070831332985ee1b80a73e95ec5c930740a680",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6645392
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-linux-x64.dbxp",
+              "sha256": "01437644e8eb47fd4bb6844023f0e71aa06063f1eb6c3b8819e1f22b14245f7d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7200867
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.yybht155.cloudtrail/0.3.1/io.github.yybht155.cloudtrail-0.3.1-windows-x64.dbxp",
+              "sha256": "21bb4b6b33ed960f05168db9b4745ffb1029238380217101f2f63689c31b9a98",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7243415
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "CloudTrail 事件查询",
+          "description": "使用本机 AWS 配置查询最近的 CloudTrail 管理事件。"
+        }
+      }
+    },
+    {
       "id": "io.github.zaojiaoci.empty-bowl",
       "name": "Empty Bowl",
       "description": "A 15-minute narrative short: you decide what a fading AI keeps, and what it lets go. Set one card aside and the next page changes. One ending. Then back to work.",
@@ -21215,7 +21633,7 @@
       "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
       "publisher": "miko",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/icon.svg",
       "tags": [
         "notes",
         "markdown",
@@ -21228,11 +21646,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.4",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.7",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.7",
       "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-09T15:34:40.424Z",
+          "releaseNotes": "## MIKO.MD 笔记 0.1.7\n\n真实 Markdown 笔记库的 DBX 插件：笔记是磁盘上的 `.md` 文件，文件夹是真实子目录，同一份库也能以 `mdnotes://vault/` 浏览。\n\n### 版本变更记录\n\n> 变更范围：`v0.1.6..v0.1.7`\n\n### 新功能\n\n- **mcp**: 为 DBX AI 助手与 MCP 客户端暴露笔记工具 (c0629cf)\n\n### 安装\n\n1. 在 DBX 中打开 **插件中心 → 允许安装未签名开发包**；\n2. 下载下表中对应平台的 `.dbxp` 并安装；\n3. 新建连接，类型选「MIKO.MD 笔记」，填笔记库目录。\n\n### 产物\n\n| 平台 | 文件 | 大小 | SHA-256 |\n| --- | --- | --- | --- |\n| `darwin-arm64` | [`miko.md.notes-0.1.7-darwin-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-darwin-arm64.dbxp) | 2,404,346 B | `77dcd55f86890909…` |\n| `darwin-x64` | [`miko.md.notes-0.1.7-darwin-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-darwin-x64.dbxp) | 2,535,283 B | `646aaca6d032539b…` |\n| `linux-arm64` | [`miko.md.notes-0.1.7-linux-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-linux-arm64.dbxp) | 2,330,108 B | `b390321a0de11dd2…` |\n| `linux-x64` | [`miko.md.notes-0.1.7-linux-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-linux-x64.dbxp) | 2,516,720 B | `416180abda72e4dc…` |\n| `windows-x64` | [`miko.md.notes-0.1.7-windows-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.7/miko.md.notes-0.1.7-windows-x64.dbxp) | 2,561,379 B | `4598535ebb24dcd7…` |\n\n插件 `miko.md.notes` 0.1.7，publisher `miko`，权限：host.filesystem、host.storage、host.workbench\n\n### 校验\n\n```bash\nsha256sum -c <<'EOF'\n77dcd55f868909090629b260d9db6cc142c197be7d97293d01c9dc21506deef3  miko.md.notes-0.1.7-darwin-arm64.dbxp\n646aaca6d032539b74b1fe06e43efbf52a858614f1bf001a5f548d8a4ce10c2f  miko.md.notes-0.1.7-darwin-x64.dbxp\nb390321a0de11dd25bdf34b084ecefdda18ea59702afbce43a32bd217dc7cf1e  miko.md.notes-0.1.7-linux-arm64.dbxp\n416180abda72e4dc35e2c84e4115f62c511894b34c381d6f9d62e43a25b59659  miko.md.notes-0.1.7-linux-x64.dbxp\n4598535ebb24dcd7209ca094f7818c7eeb4e3b17fda5456c752cae0f55d93d93  miko.md.notes-0.1.7-windows-x64.dbxp\nEOF\n```\n\n### 其它资产\n\n- `release-candidates.json` — 供 dbx-store 同步的产物汇总；\n- `SHA256SUMS` — 全部资产的校验和；\n- `miko.md.notes-0.1.7-release.zip` — 本次发版的完整发布包（含以上全部文件、变更记录与 `RELEASE.json`）。\n\n> 候选包未签名；进入官方商店需由 dbx-store 审核并签 Ed25519。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-darwin-arm64.dbxp",
+              "sha256": "66b7f9dcabbb12a87f6d302b495b76c2a2f3541f182988451cd7cc2d8cc488b8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2405165
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-darwin-x64.dbxp",
+              "sha256": "64ef60d4a06da889c614b639f81e148c561b47fa23d648e2a3563465ca1879ca",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2536104
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-linux-arm64.dbxp",
+              "sha256": "a5178a591aaf7192d1f7ff887a5875a3e0a899459ef8bef1378c2a95287bda7c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2330929
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-linux-x64.dbxp",
+              "sha256": "faf30a07c355c8530f815f8d64b16529a76836136e2906f541a2fd00ef7c9d45",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2517540
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/miko.md.notes-0.1.7-windows-x64.dbxp",
+              "sha256": "ab887d072e816b825e8add89cfcd80410d4f5a72f4e58ff69ee74ce78432b537",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2562204
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-11-29T17:33:22.096Z",
