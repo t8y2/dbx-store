@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "com.lwai.mdnotes",
+  "publisher": "lwai",
+  "version": "1.1.1",
+  "name": "AI.MD 笔记",
+  "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
+  "icon": "https://raw.githubusercontent.com/lukelwai/dbx-md-notes/1.1.1/assets/plugin.svg",
+  "tags": [
+    "md",
+    "notes",
+    "files",
+    "storage",
+    "ai"
+  ],
+  "permissions": [
+    "host.filesystem"
+  ],
+  "source": "https://github.com/lukelwai/dbx-md-notes",
+  "homepage": "https://github.com/lukelwai/dbx-md-notes",
+  "license": "Apache-2.0",
+  "releaseNotes": "修复暗黑主题下双栏、源码模式看不到光标问题。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/lukelwai/dbx-md-notes/releases/download/1.1.1/com.lwai.mdnotes-1.1.1-darwin-arm64.dbxp",
+      "sha256": "2bdd49103c6079637d3afb61e2c4c4d825b5da0444740ef576adcbe5de20453b",
+      "size": 8721545
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/lukelwai/dbx-md-notes/releases/download/1.1.1/com.lwai.mdnotes-1.1.1-darwin-x64.dbxp",
+      "sha256": "efabdac10b5daf756e563df40557581e894f21ef456690c558c969eac11fe50b",
+      "size": 9128319
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/lukelwai/dbx-md-notes/releases/download/1.1.1/com.lwai.mdnotes-1.1.1-linux-arm64.dbxp",
+      "sha256": "a2dbc7d413b1047df49bff1453379d1bb157d528a7cb8d3310f631009b6ac8de",
+      "size": 8288061
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/lukelwai/dbx-md-notes/releases/download/1.1.1/com.lwai.mdnotes-1.1.1-linux-x64.dbxp",
+      "sha256": "1111da2d485136dd9c0bb866f235df8c14a0c0a28455a2b74699f725836a04e1",
+      "size": 8919254
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/lukelwai/dbx-md-notes/releases/download/1.1.1/com.lwai.mdnotes-1.1.1-windows-x64.dbxp",
+      "sha256": "aed9b423683f9703198d054f3541a875ab8b9467015d2fbb5ab2ab02cea6654b",
+      "size": 9086642
+    }
+  ]
+}
