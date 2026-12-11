@@ -15,7 +15,7 @@
   "permissions": [
     "host.filesystem"
   ],
-  "source": "https://github.com/lukelwai/dbx-md-notes",
+  "source": "https://github.com/lukelwai/dbx-md-notes/tree/1.1.1",
   "homepage": "https://github.com/lukelwai/dbx-md-notes",
   "license": "Apache-2.0",
   "latestVersion": "1.1.1",

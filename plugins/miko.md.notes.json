@@ -17,7 +17,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/mikodream/miko-md-dbx",
+  "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.10",
   "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
   "license": "Apache-2.0",
   "latestVersion": "0.1.10",

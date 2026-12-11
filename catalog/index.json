@@ -3190,7 +3190,7 @@
       "permissions": [
         "host.filesystem"
       ],
-      "source": "https://github.com/lukelwai/dbx-md-notes",
+      "source": "https://github.com/lukelwai/dbx-md-notes/tree/1.1.1",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
       "latestVersion": "1.1.1",
@@ -21933,7 +21933,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.10",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
       "latestVersion": "0.1.10",
