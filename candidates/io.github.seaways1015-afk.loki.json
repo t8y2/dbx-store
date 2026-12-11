@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.seaways1015-afk.loki",
+  "publisher": "seaways1015-afk",
+  "version": "0.1.2",
+  "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.2",
+  "releaseNotes": "Isolate Loki workbench state when switching connections and show logs without waiting for the histogram. Cap encoded JSON responses and surface truncation for logs and labels.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-arm64.dbxp",
+      "sha256": "d03f8fe275de638ee712465539c00c7ad356d0996664982184fe72d07db688cb",
+      "size": 4457400
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-x64.dbxp",
+      "sha256": "47267cf63ce6717a85370e1e1efef739f482693b82ef761703ad336c1df07566",
+      "size": 4673285
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-arm64.dbxp",
+      "sha256": "a125595699c2efa3680529d849f2e47378dc17401a5b6b1907a96823b9119cd7",
+      "size": 4449313
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-x64.dbxp",
+      "sha256": "92f90c7c223b949718a33f82be440908ac0ebabb23e6192d380f80fcf18729a7",
+      "size": 4742584
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.2/io.github.seaways1015-afk.loki-0.1.2-windows-x64.dbxp",
+      "sha256": "95384b8fec2a00936858f1871787401f58433db0af331eb1f37b009aaa825a9d",
+      "size": 4739111
+    }
+  ]
+}
