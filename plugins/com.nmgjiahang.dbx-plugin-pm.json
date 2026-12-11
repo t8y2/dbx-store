@@ -1,0 +1,76 @@
+{
+  "id": "com.nmgjiahang.dbx-plugin-pm",
+  "name": "Light PM",
+  "description": "Lightweight project management inside DBX: workspaces, kanban tasks, Markdown docs, asset files, and an AI assistant.",
+  "publisher": "nmgjiahang",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/nmgwr/dbx_plugin_projectManager/v0.8.0/assets/plugin.png",
+  "tags": [
+    "project-management",
+    "kanban",
+    "tasks",
+    "markdown",
+    "ai"
+  ],
+  "permissions": [
+    "host.workbench",
+    "host.storage",
+    "host.ai",
+    "host.observe:ai",
+    "host.events"
+  ],
+  "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.0",
+  "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
+  "license": "MIT",
+  "latestVersion": "0.8.0",
+  "versions": [
+    {
+      "version": "0.8.0",
+      "releasedAt": "2026-12-11T01:52:10.085Z",
+      "releaseNotes": "首个正式发布版本：工作空间、任务看板、Markdown 文档、资料文件与 AI 助手。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-darwin-arm64.dbxp",
+          "sha256": "84eaa50cf83c144a117dfb41388bcb51a034b63e61b41004614ca2910fb50483",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6765584
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-darwin-x64.dbxp",
+          "sha256": "595d01528c834289572dc128df6ccecf4b7f81c1df3285614fb109c3bba79000",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7048198
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-linux-arm64.dbxp",
+          "sha256": "22ef807077f9a5da3d35afe5c25949fcb1eea0fbd1430c56121578ce51865cde",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6772860
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-linux-x64.dbxp",
+          "sha256": "873d8f012e7bd2c65a6a6b029894e9483bdaaa904405413af5d7606648f7aeec",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7200778
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-windows-x64.dbxp",
+          "sha256": "995eb704136e1a7f5ed5cb3c4ee05557b3fde12c706449040a5f592036c48159",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7334798
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "轻量项目管理",
+      "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件与 AI 助手。"
+    }
+  }
+}
