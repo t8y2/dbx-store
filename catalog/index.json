@@ -21781,7 +21781,7 @@
       "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
       "publisher": "miko",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/icon.svg",
       "tags": [
         "notes",
         "markdown",
@@ -21794,11 +21794,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.7",
+      "source": "https://github.com/mikodream/miko-md-dbx",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.7",
+      "latestVersion": "0.1.10",
       "versions": [
+        {
+          "version": "0.1.10",
+          "releasedAt": "2026-12-11T01:47:21.378Z",
+          "releaseNotes": "新建「MIKO.MD 笔记」连接即可打开笔记工作台：真实 .md 文件与真实子目录，目录树拖拽整理，编辑器 + 实时预览，截图直接粘贴进 _assets，可导入 .md 与整个文件夹，整库 zip 备份/恢复，并以 mdnotes:// 作为虚拟文件系统浏览。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-darwin-arm64.dbxp",
+              "sha256": "7318a0251370cdbf7d06ca43640edd099fbe37bcf2155e536b1532b6cfa30d89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2491946
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-darwin-x64.dbxp",
+              "sha256": "00eaabb4079079613acc20a99e37ba2400ce463a830b147234311d47bfa6508d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2630056
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-linux-arm64.dbxp",
+              "sha256": "3cfdd1167ba6fd94adb53d86df7ad74d2ad5531cea17a56247255acf042a6140",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2430014
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-linux-x64.dbxp",
+              "sha256": "e9896709f518a9e4d6b191be0e25d31d7a2c7e672a40d14ca03c7b26dce6d427",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2621100
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-windows-x64.dbxp",
+              "sha256": "c7ee60e64510c3428971ae01d3f987b5c1a6d0874a8720c9f6b140154850af9c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2680885
+            }
+          ]
+        },
         {
           "version": "0.1.7",
           "releasedAt": "2026-12-09T15:34:40.424Z",
