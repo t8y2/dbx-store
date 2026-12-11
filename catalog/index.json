@@ -3137,7 +3137,7 @@
       "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/icon.svg",
       "tags": [
         "md",
         "notes",
@@ -3148,11 +3148,53 @@
       "permissions": [
         "host.filesystem"
       ],
-      "source": "https://github.com/lukelwai/dbx-md-notes/tree/v1.1.0",
+      "source": "https://github.com/lukelwai/dbx-md-notes",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.1",
       "versions": [
+        {
+          "version": "1.1.1",
+          "releasedAt": "2026-12-11T01:47:00.485Z",
+          "releaseNotes": "修复暗黑主题下双栏、源码模式看不到光标问题。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-darwin-arm64.dbxp",
+              "sha256": "907248e0184bd640f70249bf241190b0273a8034eb2fe464942581d0024cb131",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8722553
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-darwin-x64.dbxp",
+              "sha256": "85cb109c5112890733a267014df326e6decb386ac81bf14b08039593dc6f505c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9129325
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-linux-arm64.dbxp",
+              "sha256": "3365b234a013cf78369f98a628752229db38eea476c62346e11f15b88c96721d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8289067
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-linux-x64.dbxp",
+              "sha256": "a6c0884721b0c8c57f32590b738413381a8f9eeb33c2d1a85479e880d412fc85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8920257
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-windows-x64.dbxp",
+              "sha256": "d434c2c4fbf57eae4aff716752a002b002f6c90b35bfd5fb9217cc460536d96a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9087653
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "releasedAt": "2026-12-08T02:39:05.545Z",
