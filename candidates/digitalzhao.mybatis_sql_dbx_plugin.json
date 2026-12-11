@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "digitalzhao.mybatis_sql_dbx_plugin",
+  "publisher": "digitalzhao",
+  "version": "0.2.0",
+  "name": "MyBatis SQL Generator",
+  "description": "粘贴 MyBatis mapper XML 与入参，基于 MyBatis 官方引擎渲染出可直接执行的 SQL，支持 Oracle / SQL Server 方言字面量。",
+  "icon": "https://raw.githubusercontent.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/v0.2.0/assets/plugin.svg",
+  "tags": ["sql", "mybatis", "database"],
+  "permissions": ["host.storage"],
+  "source": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/tree/v0.2.0",
+  "homepage": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin",
+  "license": "MIT",
+  "releaseNotes": "新增参数识别功能：自动扫描当前 statement，识别 #{}/${} 占位符（含嵌套属性）、foreach 集合与元素字段、test 等 OGNL 表达式中的根变量，以及 include 引用的 SQL 片段，并回填一份可编辑的入参骨架。",
+  "localizations": {
+    "zh-CN": {
+      "name": "MyBatis SQL 生成器",
+      "description": "粘贴 MyBatis mapper XML 与入参，渲染出可直接执行的 SQL（支持 Oracle / SQL Server 方言字面量）。"
+    }
+  },
+  "targets": [
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/releases/download/v0.2.0/digitalzhao.mybatis_sql_dbx_plugin-0.2.0-windows-x64.dbxp",
+      "sha256": "b1383711a2d3863926fc4f71a62c159025414dfe81f4c6ab12ac52ba2d4453d4",
+      "size": 3498920
+    }
+  ]
+}
