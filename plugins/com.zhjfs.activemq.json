@@ -1,0 +1,64 @@
+{
+  "id": "com.zhjfs.activemq",
+  "name": "ActiveMQ Console",
+  "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+  "publisher": "zhjfs",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/v0.1.2/dbx-plugin-activemq/assets/plugin.svg",
+  "tags": [],
+  "permissions": [],
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
+  "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.2",
+  "versions": [
+    {
+      "version": "0.1.2",
+      "releasedAt": "2026-12-11T01:44:37.948Z",
+      "releaseNotes": "Fixed plugin failing to initialize on 0.1.1 (backend identity version was hardcoded and no longer matched the manifest; the sidecar now reads its version from the packaged manifest.json). Added linux-arm64 support to the local packaging script.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-arm64.dbxp",
+          "sha256": "1a25377ecdea47ad3ab3426e069fa2c5cacfe019818f3507d0cdd3f13eb7c150",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4341205
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-x64.dbxp",
+          "sha256": "30fd42a276bdc806e41e38a5f0819908055ffa98007a800169542fcacaa0672b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4557824
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-arm64.dbxp",
+          "sha256": "3e6faf4f807249e9d4f9caad77176602717e83a0ff53bfb51deb083e6cf4827d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4324875
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-x64.dbxp",
+          "sha256": "5a792076b18cc5e3399d67b7f0016f50aabf3013fea6a1ee0554431c3becffd7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4622355
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-windows-x64.dbxp",
+          "sha256": "d67c8757b7d9db3a69cc106f08dbe1f32904ae274db3338e897084d082bde7aa",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4640306
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "ActiveMQ 控制台",
+      "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+    }
+  }
+}
