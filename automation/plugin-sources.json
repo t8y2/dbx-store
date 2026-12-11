@@ -380,6 +380,11 @@
       "repository": "JianFeiGan/dbx-plugin-zentao",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "ZHJ-FSLife/dbx-plugin",
+      "metadataPath": "dbx-plugin-activemq/.dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
