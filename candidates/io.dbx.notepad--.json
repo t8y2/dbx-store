@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.notepad--",
+  "publisher": "mrguan",
+  "version": "0.9.6",
+  "name": "Notepad--",
+  "description": "Notepad--: open documents by drag & drop or Ctrl+V, with syntax highlighting and a polished UI.",
+  "icon": "https://raw.githubusercontent.com/guanzhuang777/dbx-notepad/v0.9.6/assets/plugin.svg",
+  "tags": [
+    "developer-tools",
+    "editor",
+    "files"
+  ],
+  "permissions": [
+    "host.storage",
+    "host.ai"
+  ],
+  "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.9.6",
+  "homepage": "https://github.com/guanzhuang777/dbx-notepad",
+  "license": "Apache-2.0",
+  "releaseNotes": "Initial release: open documents by drag & drop or Ctrl+V, syntax highlighting, floating find/replace window with adjustable opacity, save as, column selection, Chinese UI.",
+  "localizations": {
+    "zh-CN": {
+      "name": "Notepad--",
+      "description": "拖拽或 Ctrl+V 打开文档，支持语法高亮，界面美化。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://raw.githubusercontent.com/guanzhuang777/dbx-notepad/4fd90c2d0a06650f782e43c8b433fce1bc36ad89/artifacts/io.dbx.notepad---0.9.6-darwin-arm64.dbxp",
+      "sha256": "71bcce0c8d62fc7f593041842acc44f79d9f663bf51aa908412c986bb16e84f3",
+      "size": 5593695
+    }
+  ]
+}
