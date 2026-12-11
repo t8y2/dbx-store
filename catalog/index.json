@@ -6221,6 +6221,70 @@
       }
     },
     {
+      "id": "com.zhjfs.activemq",
+      "name": "ActiveMQ Console",
+      "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+      "publisher": "zhjfs",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/icon.svg",
+      "tags": [],
+      "permissions": [],
+      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
+      "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.2",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "releasedAt": "2026-12-11T01:44:37.948Z",
+          "releaseNotes": "Fixed plugin failing to initialize on 0.1.1 (backend identity version was hardcoded and no longer matched the manifest; the sidecar now reads its version from the packaged manifest.json). Added linux-arm64 support to the local packaging script.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-arm64.dbxp",
+              "sha256": "1a25377ecdea47ad3ab3426e069fa2c5cacfe019818f3507d0cdd3f13eb7c150",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4341205
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-x64.dbxp",
+              "sha256": "30fd42a276bdc806e41e38a5f0819908055ffa98007a800169542fcacaa0672b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4557824
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-arm64.dbxp",
+              "sha256": "3e6faf4f807249e9d4f9caad77176602717e83a0ff53bfb51deb083e6cf4827d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4324875
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-x64.dbxp",
+              "sha256": "5a792076b18cc5e3399d67b7f0016f50aabf3013fea6a1ee0554431c3becffd7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4622355
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-windows-x64.dbxp",
+              "sha256": "d67c8757b7d9db3a69cc106f08dbe1f32904ae274db3338e897084d082bde7aa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4640306
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "ActiveMQ 控制台",
+          "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+        }
+      }
+    },
+    {
       "id": "com.zsky1.apifox",
       "name": "apifox-polaris-api",
       "description": "apifox-polaris-api (com.zsky1.apifox) is a DBX API client built around one idea: the .http file on disk is the only source of truth. Requests go out through a local Rust sidecar (reqwest), so there are no browser CORS, mixed-content or forbidden-header limits.\n\nWork with requests: the sidebar is a folder -> .http file -> ### request tree; mount files from the sidebar or drag them into the window; edit as a form or in place in the .http source with highlighting and autosave. Click the green play button to send one request, \"run all\" to execute a file in order with response chaining, or stop to really abort. multipart/form-data forms, SSE streams and WebSocket sessions live in the same tab. Each call is recorded in _history/ (last 10 per request) with a full request/response snapshot in _results/ (last 10 per request).\n\nOrganize: drag a request onto another folder or .http file, or drag it up/down to reorder; the edit dialog renames and picks a target folder/file in one step. The whole source segment - comments, identity lines and scripts - travels unchanged.\n\nApifox is read-only: open the Apifox panel, enter Project ID and Access Token, test the connection, then pull. The plugin merges the API tree, internal list and OpenAPI export into local Apifox-*.http files; local edits never write back to Apifox, and requests moved out are remembered so a re-pull does not duplicate them.\n\nPre/post scripts live in the .http file and run in the sidecar's embedded QuickJS (pm.*, CryptoJS, pm.test); they have no network, filesystem or process access, and their logs appear in the Scripts tab. Variables come from @name lines and http-client.env.json / private env files.\n\nA community fork of polaris-api (Apache-2.0); independent since 0.3.0, with upstream attribution in NOTICE.",
