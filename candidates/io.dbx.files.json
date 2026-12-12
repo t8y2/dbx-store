@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.files",
+  "publisher": "jinpy",
+  "version": "0.1.100",
+  "name": "Files Studio",
+  "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-files/files-v0.1.100/assets/plugin.svg",
+  "tags": [
+    "files",
+    "storage",
+    "s3",
+    "transfer"
+  ],
+  "permissions": [
+    "host.binary",
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-files",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-files",
+  "license": "MIT",
+  "releaseNotes": "正式版（0.1.100）。相对 v0.1.99：rclone 引擎升级至 v1.76.0-dbx.1——新增 dosya/kdrive 通用协议，S3 厂商改为表单预设（协议下拉 87 项，旧协议值保留兼容），SFTP 多线程上传、SMB workstation、S3 响应头覆盖（files/publicLink.options），目录清单改走 operations/index；文件表新增列表/图标平铺视图与 32–96px 图标缩放（偏好持久化，平铺按行虚拟滚动，选中/拖拽/右键/键盘语义不变）；frontend 依赖批量升级，TypeScript 保持 6.x 以兼容 vue-tsc；修复平铺行高、缩放后滚动位置与滑块提交语义。（#105、#108、#109）",
+  "localizations": {
+    "zh-CN": {
+      "name": "Files Studio",
+      "description": "统一管理本地文件夹、S3 兼容存储、Azure Blob、Google Cloud Storage、华为 OBS、WebDAV、FTP、SFTP、SMB/CIFS 等 OpenDAL 服务的文件工作台：传输任务、归档与受控运维集中在一个界面。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.100/io.dbx.files-0.1.100-darwin-arm64.dbxp",
+      "sha256": "2d9032c0493d3518ecdc2edf2bf940686c3456a6c6b41d20610373759f950842",
+      "size": 40803998
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.100/io.dbx.files-0.1.100-darwin-x64.dbxp",
+      "sha256": "05b77dd5a969629ee8d0c7819400dc66ef57e2f042ab2bf53465e351aea1324d",
+      "size": 43416910
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.100/io.dbx.files-0.1.100-linux-arm64.dbxp",
+      "sha256": "7a492e1c7656e5ffa3421aac25e717716c6e9e4dc9dc340048c0e57fc1fc6163",
+      "size": 37099047
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.100/io.dbx.files-0.1.100-linux-x64.dbxp",
+      "sha256": "bb7f421b433a20670730f73524c91665a8c5b211ead80681fce4793d90ef6453",
+      "size": 40140248
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.100/io.dbx.files-0.1.100-windows-x64.dbxp",
+      "sha256": "f7c596c7b09add8b74f4161ed95712fb9f921fb46a98032b0154e1101d8e070c",
+      "size": 39562033
+    }
+  ]
+}
