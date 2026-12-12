@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jianfeigan.zentao",
+  "publisher": "jianfeigan",
+  "version": "0.17.4",
+  "name": "ZenTao Pro (MCP)",
+  "description": "Connect DBX to a ZenTao instance: browse and maintain products, bugs, test tasks, builds and stories, and expose MCP tools to external AI clients (write tools need per-connection authorization).",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-zentao/v0.17.4/assets/plugin.svg",
+  "tags": [
+    "zentao",
+    "bug-tracking",
+    "project-management",
+    "test-management",
+    "mcp"
+  ],
+  "permissions": [
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-zentao",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-zentao",
+  "license": "Apache-2.0",
+  "releaseNotes": "0.17.4: 修复 issue #1——禅道把数字样取值编码成 JSON 数字时，id / account / realname 按字符串接收会连接报 upstream_error；现在三者数字与字符串都能解析，对外仍输出字符串。 0.17.3: 图片代取路径校验改为全锚定：拒绝带 host/query/fragment 的地址与编码路径穿越，仅允许站内图片路径。0.17.2: 图片代取仅允许附件图片并校验响应类型；只读会话粘性（mcp/call 生命周期不能放宽）。0.17.1: CSV 导出防公式注入、MCP 权限与审计分离加锁、HTTP 仅同源跳转、富文本链接转义、夹具脱敏。0.17.0: 首个公开版本，含工作台、富文本与 37 个 MCP 工具（22 只读 + 15 写，写工具需按连接单独授权）。",
+  "localizations": {
+    "zh-CN": {
+      "name": "禅道 Pro (MCP)",
+      "description": "在 DBX 内连接禅道：浏览与维护产品、Bug、测试单、版本与需求，并通过 MCP 工具供外部 AI 调用（写工具需按连接单独授权）。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-zentao/releases/download/v0.17.4/io.github.jianfeigan.zentao-0.17.4-darwin-arm64.dbxp",
+      "sha256": "8cd9501137f00d7852f1215a6c5366a37a0acd71b8f2574c68a574e1d28b8507",
+      "size": 4679807
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-zentao/releases/download/v0.17.4/io.github.jianfeigan.zentao-0.17.4-darwin-x64.dbxp",
+      "sha256": "f5f769bb43c1298c7f434eb5c1a19352820d960e2eab0e4590586e48fdf14f35",
+      "size": 4924631
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-zentao/releases/download/v0.17.4/io.github.jianfeigan.zentao-0.17.4-linux-arm64.dbxp",
+      "sha256": "e085e2a10367f15051502a530c5013add27c6e48597fa3ba68832dd99ed1bfee",
+      "size": 4653925
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-zentao/releases/download/v0.17.4/io.github.jianfeigan.zentao-0.17.4-linux-x64.dbxp",
+      "sha256": "bbb39256c2c162cd17b9ef3edf0498904b6b57626e0912d7e9b86d0e29a345e5",
+      "size": 4983089
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-zentao/releases/download/v0.17.4/io.github.jianfeigan.zentao-0.17.4-windows-x64.dbxp",
+      "sha256": "ca2bc9669d5ea7a7b39cac48285b04be0a7f21b5b55a6cab767bb34be72d1c6e",
+      "size": 4997138
+    }
+  ]
+}
