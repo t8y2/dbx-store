@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhjfs.apiload",
+  "publisher": "zhjfs",
+  "version": "0.1.0",
+  "name": "API Load Test",
+  "description": "Paste a curl command and stress-test the HTTP API: virtual users, load profiles, live metrics and pass/fail thresholds.",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/apiload-v0.1.0/dbx-plugin-apiload/assets/plugin.svg",
+  "license": "Apache-2.0",
+  "releaseNotes": "Initial release: paste a curl command, run a VU-based load test with fixed/ramp-up/spike/peak profiles, watch live RPS/p95/error-rate curves and get a pass/fail verdict against your thresholds.",
+  "localizations": {
+    "zh-CN": {
+      "name": "API 压测",
+      "description": "粘贴 curl 命令即可对接口做压力测试：虚拟用户、负载曲线、实时指标与阈值判定。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.0/com.zhjfs.apiload-0.1.0-darwin-arm64.dbxp",
+      "sha256": "326ffc4713ed07a30b732945730d0c7ec8d9c87028919c03f2642db454ee13e3",
+      "size": 4151729
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.0/com.zhjfs.apiload-0.1.0-darwin-x64.dbxp",
+      "sha256": "38d5a02e4c5bd4763d4fc80f92612783059db529df86e355343647d6222839f0",
+      "size": 4356399
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.0/com.zhjfs.apiload-0.1.0-linux-arm64.dbxp",
+      "sha256": "f3083edbae44d434daa69afa9875aee15e55740ce129cd12783f9f0afb418de5",
+      "size": 4141540
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.0/com.zhjfs.apiload-0.1.0-linux-x64.dbxp",
+      "sha256": "d830edaa35a955c2dc282592c45bb993539979e77c8346615dc18de63009afb5",
+      "size": 4420648
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.0/com.zhjfs.apiload-0.1.0-windows-x64.dbxp",
+      "sha256": "0bed8e24dba76dcb50d548aabcb7caf66153c29510c7632981112affe48b8221",
+      "size": 4436864
+    }
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage"
+  ],
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/apiload-v0.1.0",
+  "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin"
+}
