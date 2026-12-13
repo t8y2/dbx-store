@@ -16,7 +16,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-kafka",
+  "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.60",
   "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
   "license": "MIT",
   "latestVersion": "0.1.60",
