@@ -1456,7 +1456,7 @@
       "description": "Visual manager for WSL distributions (wsl) and WSL containers (wslc) on Windows.",
       "publisher": "w89588",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dbx.wsl/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dbx.wsl/0.1.5/icon.svg",
       "tags": [
         "wsl",
         "containers",
@@ -1469,11 +1469,25 @@
         "host.storage",
         "host.binary"
       ],
-      "source": "https://github.com/w89588/dbx-plugin-wsl/tree/v0.1.4",
+      "source": "https://github.com/w89588/dbx-plugin-wsl/tree/v0.1.5",
       "homepage": "https://github.com/w89588/dbx-plugin-wsl",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-13T17:12:21.199Z",
+          "releaseNotes": "# WSL 管理器 v0.1.5\r\n\r\n本次更新支持迁移已停止的 WSL 2 发行版、查看数据库容器连接参数，以及从历史备份恢复配置。适用于 Windows x64，要求 DBX 0.6.59 或更新版本。\r\n\r\n## 发行版与配置\r\n\r\n- 分别显示 VHD 文件长度、实际占用和宿主盘剩余空间。迁移前检查目标目录和容量，完成后核对发行版 GUID、磁盘文件及新位置。压缩改为后台任务。\r\n- 查看已停止的发行版时先显示本机信息，选择启动后再读取系统详情。磁盘操作期间会阻止冲突的管理请求。\r\n- 备份支持容量预估、校验进度、重新关联归档和仅移除记录。重新关联前会核对大小与 SHA-256。\r\n- 支持比较和恢复 `.wslconfig`、`settings.yaml` 的自动备份。保存时检查文件修订号，遇到冲突可以保留草稿并手动合并。\r\n- 导入导出、备份恢复和镜像操作支持 Windows 文件或目录选择器。\r\n\r\n## 容器与镜像\r\n\r\n- 按 WSLC 会话查看和管理资源，后台任务保留原会话。\r\n- 显示 PostgreSQL 和 Redis 的已发布端口与健康状态，可复制不含密码的连接参数。插件不会自动登录数据库或创建 DBX 连接。容器详情默认隐藏环境变量值。\r\n- 支持双向复制文件、按标签推送镜像，以及在创建容器时指定网络、重启策略、健康检查和 GPU 访问。\r\n\r\n## 修复与兼容性\r\n\r\n- 修复资源配置预览与实际提交值不一致、稀疏磁盘切换、首次安装候选列表、导入位置校验、任务结束事件丢失和后台重启后任务编号重复。\r\n- MCP 保留 5 个工具，覆盖 96 个管理方法。补充参数约束与操作影响说明。迁移、归档重新关联、文件复制和镜像推送需要完全权限。常规操作加强目标名称校验。\r\n- 四项宿主权限保持不变。原生 Go Sidecar 以当前 Windows 用户身份执行命令，可读写文件和访问网络。镜像推送会上传数据，上传文件可能覆盖容器内同名文件。详见 [MCP 指南](https://github.com/w89588/dbx-plugin-wsl/blob/v0.1.5/docs/mcp.md)。\r\n- 包内包含许可证、第三方声明和 Go 许可文件。\r\n\r\n## 安装与操作提示\r\n\r\nGitHub Release 提供未签名候选包，本地安装需允许未签名开发包。官方商店版需由维护者审核签名。具体操作取决于本机 WSL 和 WSLC 支持。\r\n\r\n迁移前建议校验备份。迁移期间请保持 DBX 打开，勿从终端或其他程序启动该发行版。若操作中断，请先核实磁盘位置再决定是否重试。\r\n\r\n[查看 v0.1.4 至 v0.1.5 的全部变更](https://github.com/w89588/dbx-plugin-wsl/compare/v0.1.4...v0.1.5)",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.wsl/0.1.5/com.dbx.wsl-0.1.5-windows-x64.dbxp",
+              "sha256": "99ed75dfd7ad7f8e7848935bffd667900ae2cdaee23d803674878a53fc3c7670",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5945489
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-11-02T02:54:31.346Z",
@@ -6792,10 +6806,10 @@
     {
       "id": "digitalzhao.mybatis_sql_dbx_plugin",
       "name": "MyBatis SQL Generator",
-      "description": "Render directly executable SQL from MyBatis mapper XML and input parameters, producing Oracle / SQL Server dialect literals.",
+      "description": "粘贴 MyBatis mapper XML 与入参，基于 MyBatis 官方引擎渲染出可直接执行的 SQL，支持 Oracle / SQL Server 方言字面量。",
       "publisher": "digitalzhao",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.2.0/icon.svg",
       "tags": [
         "sql",
         "mybatis",
@@ -6804,11 +6818,25 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/tree/v0.1.1",
+      "source": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/tree/v0.2.0",
       "homepage": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-13T17:12:45.819Z",
+          "releaseNotes": "新增参数识别功能：自动扫描当前 statement，识别 #{}/${} 占位符（含嵌套属性）、foreach 集合与元素字段、test 等 OGNL 表达式中的根变量，以及 include 引用的 SQL 片段，并回填一份可编辑的入参骨架。",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.2.0/digitalzhao.mybatis_sql_dbx_plugin-0.2.0-windows-x64.dbxp",
+              "sha256": "c2cacf3c487a5fb7cc90272ff3bfca5f9b21f4ac257d74dee412b6a8e2ca1c94",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3500142
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-10-21T05:38:17.310Z",
@@ -7820,7 +7848,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -7834,11 +7862,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.99",
+      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.100",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.99",
+      "latestVersion": "0.1.100",
       "versions": [
+        {
+          "version": "0.1.100",
+          "releasedAt": "2026-12-13T17:13:35.593Z",
+          "releaseNotes": "正式版（0.1.100）。相对 v0.1.99：rclone 引擎升级至 v1.76.0-dbx.1——新增 dosya/kdrive 通用协议，S3 厂商改为表单预设（协议下拉 87 项，旧协议值保留兼容），SFTP 多线程上传、SMB workstation、S3 响应头覆盖（files/publicLink.options），目录清单改走 operations/index；文件表新增列表/图标平铺视图与 32–96px 图标缩放（偏好持久化，平铺按行虚拟滚动，选中/拖拽/右键/键盘语义不变）；frontend 依赖批量升级，TypeScript 保持 6.x 以兼容 vue-tsc；修复平铺行高、缩放后滚动位置与滑块提交语义。（#105、#108、#109）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-darwin-arm64.dbxp",
+              "sha256": "490756dfafca1e1dcba50e2587364fb3701689abefcdb4159d549de9de793144",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40804653
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-darwin-x64.dbxp",
+              "sha256": "aac2703f98368cd6aea074d8d47114b86ac4a018364e44ef94ba9ccdf2484f0f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 43417559
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-linux-arm64.dbxp",
+              "sha256": "85f71f4336e9a85bc1b2096728fba1ff4bab824a963df21da9ebac332c1c38be",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 37099698
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-linux-x64.dbxp",
+              "sha256": "4a058c9b21eb4aa9281750b9bb70191c8130bec6f2624f84e929ce0977423646",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40140896
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-windows-x64.dbxp",
+              "sha256": "cc034c0446836fdf266716c583943e5915bb3e04f0cd65fe4351c5faf44d490e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39562694
+            }
+          ]
+        },
         {
           "version": "0.1.99",
           "releasedAt": "2026-12-07T03:35:55.144Z",
@@ -9473,7 +9543,7 @@
       "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.59/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/icon.svg",
       "tags": [
         "kafka",
         "streaming",
@@ -9485,11 +9555,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-kafka",
+      "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.60",
       "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
       "license": "MIT",
-      "latestVersion": "0.1.59",
+      "latestVersion": "0.1.60",
       "versions": [
+        {
+          "version": "0.1.60",
+          "releasedAt": "2026-12-13T17:13:14.106Z",
+          "releaseNotes": "正式版（0.1.60）。相对 v0.1.59：依赖例行升级——@lucide/vue 1.48.0 → 1.87.0、@codemirror/commands 6.11.1 → 6.11.2、franz-go kmsg 1.15.1 → 1.15.3、franz-go sasl/kerberos 1.1.0 → 1.1.1；其余功能与协议无变更。（#95、#96、#97、#98）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-darwin-arm64.dbxp",
+              "sha256": "bda8a059aa59e36e0759d4e18b6924f276f15d5c2c00721f9202ff54d89fd62f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 14097206
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-darwin-x64.dbxp",
+              "sha256": "9644b0dc32fa9e9accf4661f71110133dee078bebc0f1c56a4862b40f4cf27a5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 14952566
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-linux-arm64.dbxp",
+              "sha256": "2ad9fd6a213e7a7d545a570c9487d9013ffb5dcd4f11ebbd1408c3afbc04a9e9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 13315289
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-linux-x64.dbxp",
+              "sha256": "c1b0f7667ed8caa888ad0964d8515df35cf655bf085ea86dce6aadaded7449d1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 14468526
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-windows-x64.dbxp",
+              "sha256": "764193cc9cd26c26ab64ba363ef0e34d5b19abe576c60f28b1c20bc6444af2b9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 14574419
+            }
+          ]
+        },
         {
           "version": "0.1.59",
           "releasedAt": "2026-11-23T06:53:50.258Z",
@@ -12151,7 +12263,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.20/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -12167,11 +12279,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.20",
+      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.21",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.20",
+      "latestVersion": "0.7.21",
       "versions": [
+        {
+          "version": "0.7.21",
+          "releasedAt": "2026-12-13T17:13:13.051Z",
+          "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/io.dbx.ssh-0.7.21-darwin-arm64.dbxp",
+              "sha256": "264185c097f9b46261f341a015afd361352ecdeb4612ab3a13929d8d0bc3c687",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20283290
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/io.dbx.ssh-0.7.21-darwin-x64.dbxp",
+              "sha256": "144a1f662e43e24911913af400585eeb6e315daca2d5d85b94bde434eb38d0b1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21028248
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/io.dbx.ssh-0.7.21-linux-arm64.dbxp",
+              "sha256": "1b96f9dd8f202ef76c3b52fe0dc46001a0e12380d77697a833e1f6243c61432c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21623521
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/io.dbx.ssh-0.7.21-linux-x64.dbxp",
+              "sha256": "0e070c132dd6129353768bdadc1d3e5731990a4a63af5f4082e2ca8d15a74a3c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22182729
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.21/io.dbx.ssh-0.7.21-windows-x64.dbxp",
+              "sha256": "ed1568bfb7884d7b2322c1943b4cd0c101e0427db40b90bfe987f1f05463baa8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 19954840
+            }
+          ]
+        },
         {
           "version": "0.7.20",
           "releasedAt": "2026-12-09T15:27:25.923Z",
@@ -16362,7 +16516,7 @@
       "description": "Connect DBX to a ZenTao instance: browse and maintain products, bugs, test tasks, builds and stories, and expose MCP tools to external AI clients (write tools need per-connection authorization).",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/icon.svg",
       "tags": [
         "zentao",
         "bug-tracking",
@@ -16374,11 +16528,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-zentao/tree/v0.17.3",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-zentao/tree/v0.17.4",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-zentao",
       "license": "Apache-2.0",
-      "latestVersion": "0.17.3",
+      "latestVersion": "0.17.4",
       "versions": [
+        {
+          "version": "0.17.4",
+          "releasedAt": "2026-12-13T17:13:22.189Z",
+          "releaseNotes": "0.17.4: 修复 issue #1——禅道把数字样取值编码成 JSON 数字时，id / account / realname 按字符串接收会连接报 upstream_error；现在三者数字与字符串都能解析，对外仍输出字符串。 0.17.3: 图片代取路径校验改为全锚定：拒绝带 host/query/fragment 的地址与编码路径穿越，仅允许站内图片路径。0.17.2: 图片代取仅允许附件图片并校验响应类型；只读会话粘性（mcp/call 生命周期不能放宽）。0.17.1: CSV 导出防公式注入、MCP 权限与审计分离加锁、HTTP 仅同源跳转、富文本链接转义、夹具脱敏。0.17.0: 首个公开版本，含工作台、富文本与 37 个 MCP 工具（22 只读 + 15 写，写工具需按连接单独授权）。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/io.github.jianfeigan.zentao-0.17.4-darwin-arm64.dbxp",
+              "sha256": "8006f748befdf240dcc78b17364b906d304aeb69e788eebd9da69c912cc91348",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4680630
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/io.github.jianfeigan.zentao-0.17.4-darwin-x64.dbxp",
+              "sha256": "cfea9c8f1514185f729eca5972ee9c5312b864c88339cfaff767c5e0cb69bc80",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4925457
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/io.github.jianfeigan.zentao-0.17.4-linux-arm64.dbxp",
+              "sha256": "925c39b829b558b13a933a815f76c8125f6973a38bf272ae890a5a531ee84e35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4654749
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/io.github.jianfeigan.zentao-0.17.4-linux-x64.dbxp",
+              "sha256": "4f32e5de72ba0143e93605ddafdf3794faf78663fa36d041980400791c454eb6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4983911
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.zentao/0.17.4/io.github.jianfeigan.zentao-0.17.4-windows-x64.dbxp",
+              "sha256": "8a8a1543547b55cf3dea3a2f12b6af6831e45a13586bc674c207fe614840ed36",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4997967
+            }
+          ]
+        },
         {
           "version": "0.17.3",
           "releasedAt": "2026-12-09T15:40:55.103Z",
@@ -18044,7 +18240,7 @@
       "description": "Query, browse and live-tail Grafana Loki logs with LogQL inside DBX, with read-only AI tools.",
       "publisher": "seaways1015-afk",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/icon.svg",
       "tags": [
         "loki",
         "logs",
@@ -18055,11 +18251,53 @@
         "host.ai",
         "host.storage"
       ],
-      "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.1",
+      "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.2",
       "homepage": "https://github.com/seaways1015-afk/dbx-plugin-loki",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "releasedAt": "2026-12-13T17:10:31.683Z",
+          "releaseNotes": "Isolate Loki workbench state when switching connections and show logs without waiting for the histogram. Cap encoded JSON responses and surface truncation for logs and labels.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-arm64.dbxp",
+              "sha256": "5e53aa9590a5847d9c19760df0520ce67a4c1ecf7e7a2fde16ed7bac4e782fdc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4457982
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-x64.dbxp",
+              "sha256": "67224314a8b2dd89990ffc8a727982ac093748ac7d9ad233264f4016cf6694d8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4673867
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-arm64.dbxp",
+              "sha256": "80b34390a1150152b36a2033098306f8051fc918e3413894f98734dfe4f25530",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4449896
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-x64.dbxp",
+              "sha256": "46d98da570faa4f4de7960b568b75a257d14f8022529824a3122534c1b72b4d7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4743166
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-windows-x64.dbxp",
+              "sha256": "95960d8cef12efb01315b35305ab3d1bd9f30e3926f5bdf21e28f9a12ce2ab7b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4739695
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-10-29T06:52:48.787Z",
