@@ -390,6 +390,11 @@
       "repository": "TobyWave/dbx-mysql-debugger",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "thinkgem/ermaster",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
