@@ -6792,10 +6792,10 @@
     {
       "id": "digitalzhao.mybatis_sql_dbx_plugin",
       "name": "MyBatis SQL Generator",
-      "description": "Render directly executable SQL from MyBatis mapper XML and input parameters, producing Oracle / SQL Server dialect literals.",
+      "description": "粘贴 MyBatis mapper XML 与入参，基于 MyBatis 官方引擎渲染出可直接执行的 SQL，支持 Oracle / SQL Server 方言字面量。",
       "publisher": "digitalzhao",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.2.0/icon.svg",
       "tags": [
         "sql",
         "mybatis",
@@ -6804,11 +6804,25 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/tree/v0.1.1",
+      "source": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin/tree/v0.2.0",
       "homepage": "https://github.com/digitalzhao309-hash/mybatis_sql_dbx_plugin",
       "license": "MIT",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-13T17:12:45.819Z",
+          "releaseNotes": "新增参数识别功能：自动扫描当前 statement，识别 #{}/${} 占位符（含嵌套属性）、foreach 集合与元素字段、test 等 OGNL 表达式中的根变量，以及 include 引用的 SQL 片段，并回填一份可编辑的入参骨架。",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/digitalzhao.mybatis_sql_dbx_plugin/0.2.0/digitalzhao.mybatis_sql_dbx_plugin-0.2.0-windows-x64.dbxp",
+              "sha256": "c2cacf3c487a5fb7cc90272ff3bfca5f9b21f4ac257d74dee412b6a8e2ca1c94",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3500142
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-10-21T05:38:17.310Z",
