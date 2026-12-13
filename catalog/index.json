@@ -7834,7 +7834,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.99/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -7848,11 +7848,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.99",
+      "source": "https://github.com/jinpy666/dbx-plugin-files",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.99",
+      "latestVersion": "0.1.100",
       "versions": [
+        {
+          "version": "0.1.100",
+          "releasedAt": "2026-12-13T17:13:35.593Z",
+          "releaseNotes": "正式版（0.1.100）。相对 v0.1.99：rclone 引擎升级至 v1.76.0-dbx.1——新增 dosya/kdrive 通用协议，S3 厂商改为表单预设（协议下拉 87 项，旧协议值保留兼容），SFTP 多线程上传、SMB workstation、S3 响应头覆盖（files/publicLink.options），目录清单改走 operations/index；文件表新增列表/图标平铺视图与 32–96px 图标缩放（偏好持久化，平铺按行虚拟滚动，选中/拖拽/右键/键盘语义不变）；frontend 依赖批量升级，TypeScript 保持 6.x 以兼容 vue-tsc；修复平铺行高、缩放后滚动位置与滑块提交语义。（#105、#108、#109）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-darwin-arm64.dbxp",
+              "sha256": "490756dfafca1e1dcba50e2587364fb3701689abefcdb4159d549de9de793144",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40804653
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-darwin-x64.dbxp",
+              "sha256": "aac2703f98368cd6aea074d8d47114b86ac4a018364e44ef94ba9ccdf2484f0f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 43417559
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-linux-arm64.dbxp",
+              "sha256": "85f71f4336e9a85bc1b2096728fba1ff4bab824a963df21da9ebac332c1c38be",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 37099698
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-linux-x64.dbxp",
+              "sha256": "4a058c9b21eb4aa9281750b9bb70191c8130bec6f2624f84e929ce0977423646",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40140896
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.100/io.dbx.files-0.1.100-windows-x64.dbxp",
+              "sha256": "cc034c0446836fdf266716c583943e5915bb3e04f0cd65fe4351c5faf44d490e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39562694
+            }
+          ]
+        },
         {
           "version": "0.1.99",
           "releasedAt": "2026-12-07T03:35:55.144Z",
