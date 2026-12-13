@@ -4,7 +4,7 @@
   "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation.",
   "publisher": "jinpy",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-kafka/kafka-v0.1.59/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-kafka/kafka-v0.1.60/assets/plugin.svg",
   "tags": [
     "kafka",
     "streaming",
@@ -19,7 +19,7 @@
   "source": "https://github.com/jinpy666/dbx-plugin-kafka",
   "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
   "license": "MIT",
-  "latestVersion": "0.1.59",
+  "latestVersion": "0.1.60",
   "versions": [
     {
       "version": "0.1.39",
@@ -774,6 +774,48 @@
           "sha256": "b3fb320883d916fc897668984b37126d7dc04d1b8dc74d302dcf92abac02dc0f",
           "signingKeyId": "dbx-store-release-2026",
           "size": 15083541
+        }
+      ]
+    },
+    {
+      "version": "0.1.60",
+      "releasedAt": "2026-12-13T17:13:14.106Z",
+      "releaseNotes": "正式版（0.1.60）。相对 v0.1.59：依赖例行升级——@lucide/vue 1.48.0 → 1.87.0、@codemirror/commands 6.11.1 → 6.11.2、franz-go kmsg 1.15.1 → 1.15.3、franz-go sasl/kerberos 1.1.0 → 1.1.1；其余功能与协议无变更。（#95、#96、#97、#98）",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-darwin-arm64.dbxp",
+          "sha256": "bda8a059aa59e36e0759d4e18b6924f276f15d5c2c00721f9202ff54d89fd62f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 14097206
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-darwin-x64.dbxp",
+          "sha256": "9644b0dc32fa9e9accf4661f71110133dee078bebc0f1c56a4862b40f4cf27a5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 14952566
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-linux-arm64.dbxp",
+          "sha256": "2ad9fd6a213e7a7d545a570c9487d9013ffb5dcd4f11ebbd1408c3afbc04a9e9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 13315289
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-linux-x64.dbxp",
+          "sha256": "c1b0f7667ed8caa888ad0964d8515df35cf655bf085ea86dce6aadaded7449d1",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 14468526
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.60/io.dbx.kafka-0.1.60-windows-x64.dbxp",
+          "sha256": "764193cc9cd26c26ab64ba363ef0e34d5b19abe576c60f28b1c20bc6444af2b9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 14574419
         }
       ]
     }
