@@ -1121,7 +1121,7 @@
       "description": "Open, inspect, edit, validate and export DBF tables (dBase III/IV/V, FoxPro, VFP), with built-in field dictionaries for Chinese exchange settlement files.",
       "publisher": "qingkong9579",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.6/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/icon.svg",
       "tags": [
         "dbf",
         "database",
@@ -1137,11 +1137,53 @@
         "host.filesystem",
         "host.storage"
       ],
-      "source": "https://github.com/qingkong9579/dbx.dbf/tree/v0.3.6",
+      "source": "https://github.com/qingkong9579/dbx.dbf/tree/v0.3.9",
       "homepage": "https://github.com/qingkong9579/dbx.dbf",
       "license": "MIT",
-      "latestVersion": "0.3.6",
+      "latestVersion": "0.3.9",
       "versions": [
+        {
+          "version": "0.3.9",
+          "releasedAt": "2026-12-11T01:47:11.837Z",
+          "releaseNotes": "0.3.9: 修复 DBX 替换/重连同一连接后工作台仍指向旧文件；连接工作台打开本地文件时显示「已离开连接」并可一键返回。并合入 0.3.8 的导出列映射、导出范围、VFP 日期时间/货币/双精度字段读写、备注与二进制查看、写入会话并发保护、大表视图缓存等修复。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-darwin-arm64.dbxp",
+              "sha256": "dad30efa4ee2d12d008c7991150d1ad959c72ab2157de932b83dbdf640fdebfe",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1767306
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-darwin-x64.dbxp",
+              "sha256": "d217d7d80b3733461c775824190f5dbbd4f70e369f10139c041b8a06183fa63e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1837700
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-linux-arm64.dbxp",
+              "sha256": "28a14892cffbe6be82d69d4413d3b3a01252b9d23f718bc9d39764fa0d3d761e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1757971
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-linux-x64.dbxp",
+              "sha256": "4d37ff652808de097df545b375874a6f7d2dbb4b8f4402f4d1b3b68d5e84cc26",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1849347
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-windows-x64.dbxp",
+              "sha256": "ef2b35db73220957fa60edc6169cb3807952d094a2f334543921c2d0423c7e15",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1927619
+            }
+          ]
+        },
         {
           "version": "0.3.6",
           "releasedAt": "2026-10-23T13:05:53.347Z",
@@ -1230,7 +1272,7 @@
       "localizations": {
         "zh-CN": {
           "name": "DBF Studio",
-          "description": "打开、校验、编辑并导出 DBF 数据表（dBase III/IV/V、FoxPro、VFP），内置深市 D-COM、沪市 PROP 与上市公司版交换文件字段释义。"
+          "description": "打开、校验、编辑并导出 DBF 数据表，内置深市 D-COM、沪市 PROP 与上市公司版字段释义。"
         }
       }
     },
@@ -3137,7 +3179,7 @@
       "description": "Markdown 笔记，支持连接类型：在 DBX 中新建「AI.MD 笔记」连接即可打开笔记工作台。笔记落盘到连接配置里的存储目录，并可作为 mdnotes:// 虚拟文件系统浏览编辑。内置 AI 助手（右侧常驻栏），可接入任意 OpenAI 兼容 / Anthropic / Ollama 模型对笔记做分析、润色、续写与问答。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/icon.svg",
       "tags": [
         "md",
         "notes",
@@ -3148,11 +3190,53 @@
       "permissions": [
         "host.filesystem"
       ],
-      "source": "https://github.com/lukelwai/dbx-md-notes/tree/v1.1.0",
+      "source": "https://github.com/lukelwai/dbx-md-notes/tree/1.1.1",
       "homepage": "https://github.com/lukelwai/dbx-md-notes",
       "license": "Apache-2.0",
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.1",
       "versions": [
+        {
+          "version": "1.1.1",
+          "releasedAt": "2026-12-11T01:47:00.485Z",
+          "releaseNotes": "修复暗黑主题下双栏、源码模式看不到光标问题。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-darwin-arm64.dbxp",
+              "sha256": "907248e0184bd640f70249bf241190b0273a8034eb2fe464942581d0024cb131",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8722553
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-darwin-x64.dbxp",
+              "sha256": "85cb109c5112890733a267014df326e6decb386ac81bf14b08039593dc6f505c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9129325
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-linux-arm64.dbxp",
+              "sha256": "3365b234a013cf78369f98a628752229db38eea476c62346e11f15b88c96721d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8289067
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-linux-x64.dbxp",
+              "sha256": "a6c0884721b0c8c57f32590b738413381a8f9eeb33c2d1a85479e880d412fc85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8920257
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.mdnotes/1.1.1/com.lwai.mdnotes-1.1.1-windows-x64.dbxp",
+              "sha256": "d434c2c4fbf57eae4aff716752a002b002f6c90b35bfd5fb9217cc460536d96a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 9087653
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "releasedAt": "2026-12-08T02:39:05.545Z",
@@ -4541,6 +4625,82 @@
         "zh-CN": {
           "name": "NintyShell",
           "description": "在 DBX 工作台中打开本地 Shell 与 SSH/SFTP 终端，执行命令并管理远程文件。"
+        }
+      }
+    },
+    {
+      "id": "com.nmgjiahang.dbx-plugin-pm",
+      "name": "Light PM",
+      "description": "Lightweight project management inside DBX: workspaces, kanban tasks, Markdown docs, asset files, and an AI assistant.",
+      "publisher": "nmgjiahang",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/icon.png",
+      "tags": [
+        "project-management",
+        "kanban",
+        "tasks",
+        "markdown",
+        "ai"
+      ],
+      "permissions": [
+        "host.workbench",
+        "host.storage",
+        "host.ai",
+        "host.observe:ai",
+        "host.events"
+      ],
+      "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.0",
+      "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
+      "license": "MIT",
+      "latestVersion": "0.8.0",
+      "versions": [
+        {
+          "version": "0.8.0",
+          "releasedAt": "2026-12-11T01:52:10.085Z",
+          "releaseNotes": "首个正式发布版本：工作空间、任务看板、Markdown 文档、资料文件与 AI 助手。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-darwin-arm64.dbxp",
+              "sha256": "84eaa50cf83c144a117dfb41388bcb51a034b63e61b41004614ca2910fb50483",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6765584
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-darwin-x64.dbxp",
+              "sha256": "595d01528c834289572dc128df6ccecf4b7f81c1df3285614fb109c3bba79000",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7048198
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-linux-arm64.dbxp",
+              "sha256": "22ef807077f9a5da3d35afe5c25949fcb1eea0fbd1430c56121578ce51865cde",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6772860
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-linux-x64.dbxp",
+              "sha256": "873d8f012e7bd2c65a6a6b029894e9483bdaaa904405413af5d7606648f7aeec",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7200778
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.0/com.nmgjiahang.dbx-plugin-pm-0.8.0-windows-x64.dbxp",
+              "sha256": "995eb704136e1a7f5ed5cb3c4ee05557b3fde12c706449040a5f592036c48159",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7334798
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "轻量项目管理",
+          "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件与 AI 助手。"
         }
       }
     },
@@ -6221,6 +6381,70 @@
       }
     },
     {
+      "id": "com.zhjfs.activemq",
+      "name": "ActiveMQ Console",
+      "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+      "publisher": "zhjfs",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/icon.svg",
+      "tags": [],
+      "permissions": [],
+      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
+      "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.2",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "releasedAt": "2026-12-11T01:44:37.948Z",
+          "releaseNotes": "Fixed plugin failing to initialize on 0.1.1 (backend identity version was hardcoded and no longer matched the manifest; the sidecar now reads its version from the packaged manifest.json). Added linux-arm64 support to the local packaging script.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-arm64.dbxp",
+              "sha256": "1a25377ecdea47ad3ab3426e069fa2c5cacfe019818f3507d0cdd3f13eb7c150",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4341205
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-darwin-x64.dbxp",
+              "sha256": "30fd42a276bdc806e41e38a5f0819908055ffa98007a800169542fcacaa0672b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4557824
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-arm64.dbxp",
+              "sha256": "3e6faf4f807249e9d4f9caad77176602717e83a0ff53bfb51deb083e6cf4827d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4324875
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-linux-x64.dbxp",
+              "sha256": "5a792076b18cc5e3399d67b7f0016f50aabf3013fea6a1ee0554431c3becffd7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4622355
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/com.zhjfs.activemq-0.1.2-windows-x64.dbxp",
+              "sha256": "d67c8757b7d9db3a69cc106f08dbe1f32904ae274db3338e897084d082bde7aa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4640306
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "ActiveMQ 控制台",
+          "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+        }
+      }
+    },
+    {
       "id": "com.zsky1.apifox",
       "name": "apifox-polaris-api",
       "description": "apifox-polaris-api (com.zsky1.apifox) is a DBX API client built around one idea: the .http file on disk is the only source of truth. Requests go out through a local Rust sidecar (reqwest), so there are no browser CORS, mixed-content or forbidden-header limits.\n\nWork with requests: the sidebar is a folder -> .http file -> ### request tree; mount files from the sidebar or drag them into the window; edit as a form or in place in the .http source with highlighting and autosave. Click the green play button to send one request, \"run all\" to execute a file in order with response chaining, or stop to really abort. multipart/form-data forms, SSE streams and WebSocket sessions live in the same tab. Each call is recorded in _history/ (last 10 per request) with a full request/response snapshot in _results/ (last 10 per request).\n\nOrganize: drag a request onto another folder or .http file, or drag it up/down to reorder; the edit dialog renames and picks a target folder/file in one step. The whole source segment - comments, identity lines and scripts - travels unchanged.\n\nApifox is read-only: open the Apifox panel, enter Project ID and Access Token, test the connection, then pull. The plugin merges the API tree, internal list and OpenAPI export into local Apifox-*.http files; local edits never write back to Apifox, and requests moved out are remembered so a re-pull does not duplicate them.\n\nPre/post scripts live in the .http file and run in the sidecar's embedded QuickJS (pm.*, CryptoJS, pm.test); they have no network, filesystem or process access, and their logs appear in the Scripts tab. Variables come from @name lines and http-client.env.json / private env files.\n\nA community fork of polaris-api (Apache-2.0); independent since 0.3.0, with upstream attribution in NOTICE.",
@@ -6416,6 +6640,69 @@
         "zh-CN": {
           "name": "MyBatis工具箱",
           "description": "基于 sunsugary 的 MyBatis SQL Fill（Apache-2.0）的社区分支：粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL；新增 mapper XML 动态 SQL 引擎与自定义日志格式模板。"
+        }
+      }
+    },
+    {
+      "id": "dbx-mysql-debugger",
+      "name": "MySQL Debugger",
+      "description": "Cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, temporary-table evaluation, visual EXPLAIN profiler, and AI diagnostics.",
+      "publisher": "tobywave",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/icon.svg",
+      "tags": [
+        "mysql",
+        "mariadb",
+        "debugger",
+        "sql",
+        "stored-procedure",
+        "profiler"
+      ],
+      "permissions": [
+        "host.ai",
+        "host.connections:read",
+        "host.events",
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/TobyWave/dbx-mysql-debugger/tree/v1.0.1",
+      "homepage": "https://github.com/TobyWave/dbx-mysql-debugger",
+      "license": "MIT",
+      "latestVersion": "1.0.1",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-11T01:51:04.163Z",
+          "releaseNotes": "v1.0.1: Cross-platform MySQL & MariaDB debugger (darwin-arm64 / linux-x64 / windows-x64). Aligns publisher identity to tobywave, hardens QuickSecretStore (OS keyring only without file-derived fallback; macOS Keychain writes via /usr/bin/security -i stdin), and embeds full Git revision build provenance.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-darwin-arm64.dbxp",
+              "sha256": "20bff161a5512b3090c0cfe168b31ebea3dcbac715f97f2ef00dd133971c2932",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 7649670
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-linux-x64.dbxp",
+              "sha256": "d2edd68462e00b13fa1979e5c4c2123e9c0bc9e990356bbe51f307e1e289c85c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8453292
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-windows-x64.dbxp",
+              "sha256": "4966402a4c55779d3b22189377791d4ed8b3f277a72a81e45b49eeeef06d167f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8434431
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "MySQL 存过调试器",
+          "description": "跨平台 MySQL / MariaDB 专业调试器，支持存储过程、函数、触发器、定时事件与独立 SQL 脚本：全套单步、条件/命中/日志/变量变更断点、外部调用监听（Attach）、临时表与 @@session.* 实时求值预览、可视化 EXPLAIN 计划树与性能对比、调用层次与 AI 诊断。"
         }
       }
     },
@@ -21633,7 +21920,7 @@
       "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
       "publisher": "miko",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.7/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/icon.svg",
       "tags": [
         "notes",
         "markdown",
@@ -21646,11 +21933,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.7",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.10",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.7",
+      "latestVersion": "0.1.10",
       "versions": [
+        {
+          "version": "0.1.10",
+          "releasedAt": "2026-12-11T01:47:21.378Z",
+          "releaseNotes": "新建「MIKO.MD 笔记」连接即可打开笔记工作台：真实 .md 文件与真实子目录，目录树拖拽整理，编辑器 + 实时预览，截图直接粘贴进 _assets，可导入 .md 与整个文件夹，整库 zip 备份/恢复，并以 mdnotes:// 作为虚拟文件系统浏览。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-darwin-arm64.dbxp",
+              "sha256": "7318a0251370cdbf7d06ca43640edd099fbe37bcf2155e536b1532b6cfa30d89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2491946
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-darwin-x64.dbxp",
+              "sha256": "00eaabb4079079613acc20a99e37ba2400ce463a830b147234311d47bfa6508d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2630056
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-linux-arm64.dbxp",
+              "sha256": "3cfdd1167ba6fd94adb53d86df7ad74d2ad5531cea17a56247255acf042a6140",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2430014
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-linux-x64.dbxp",
+              "sha256": "e9896709f518a9e4d6b191be0e25d31d7a2c7e672a40d14ca03c7b26dce6d427",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2621100
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/miko.md.notes-0.1.10-windows-x64.dbxp",
+              "sha256": "c7ee60e64510c3428971ae01d3f987b5c1a6d0874a8720c9f6b140154850af9c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2680885
+            }
+          ]
+        },
         {
           "version": "0.1.7",
           "releasedAt": "2026-12-09T15:34:40.424Z",
