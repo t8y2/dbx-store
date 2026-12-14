@@ -5,7 +5,7 @@
   "version": "0.5.0",
   "name": "S3 Browser Plus",
   "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser. Browse buckets and folders with a directory tree, breadcrumbs, and prefix search, and list objects with sizes and local-timezone timestamps. Upload single files, entire folders, drag-and-drop batches, and clipboard images saved as screenshots, with same-name conflict strategies, a concurrent upload queue, and multipart upload for large files that keeps running while you browse or cancel. Download single objects or package whole folders as ZIP. Preview text, media, and archives in a slide-in details drawer with one-click copy for file names, relative paths, ETags, and share links. Create folders in place, and manage rename, delete, version history, and read-only bucket info. Share files as 24-hour signed URLs, or as permanent direct links through a bound custom domain or CDN. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, UFile, Ceph, and other S3-compatible services.",
-  "icon": "https://raw.githubusercontent.com/hushloop/dbx-plugin-s3plus/v0.5.0/assets/plugin.svg",
+  "icon": "assets/plugin.svg",
   "tags": [
     "s3",
     "storage",
@@ -13,15 +13,15 @@
     "object-storage"
   ],
   "permissions": [
+    "host.events",
     "host.binary",
     "host.clipboard:read",
-    "host.events",
     "host.storage"
   ],
-  "source": "https://github.com/hushloop/dbx-plugin-s3plus",
+  "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.0",
   "homepage": "https://github.com/hushloop/dbx-plugin-s3plus",
   "license": "Apache-2.0",
-  "releaseNotes": "Large-file uploads now run several 16 MiB multipart parts in parallel instead of one-by-one stop-and-wait streaming, roughly doubling end-to-end throughput while uploads stay cancellable and memory-bounded. The plugin moves to a new identity io.github.hushloop.s3plus (publisher hushloop) after the maintainer's GitHub account rename, introduces a new S3-cloud brand icon, and its store description now enumerates the full feature set. README and NOTICE add provenance and acknowledgements sections.",
+  "releaseNotes": "Large-file uploads now run several 16 MiB multipart parts in parallel instead of one-by-one stop-and-wait streaming, roughly doubling end-to-end throughput while uploads stay cancellable and memory-bounded, and the upload target directory auto-refreshes after uploads complete. This entry replaces the legacy io.github.xinmengzou.s3plus listing (the maintainer's GitHub account was renamed from xinmengzou to hushloop; the plugin identity was re-registered accordingly) and introduces a new S3-cloud brand icon. README and NOTICE add provenance and acknowledgements sections.",
   "localizations": {
     "zh-CN": {
       "name": "S3 Browser Plus",
@@ -32,38 +32,38 @@
     {
       "target": "darwin-arm64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-darwin-arm64.dbxp",
-      "sha256": "2a58e728cd84d60a4307c55aeb028308d6a45010f1336fbf6b22ac7d06a92bfe",
-      "size": 6485665
+      "sha256": "91a3dc292bd9934a7571ee13cd6c60956301a379aa6ad537fbd7f9b6f84cb6fa",
+      "size": 6485899
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-darwin-x64.dbxp",
-      "sha256": "f4d9cd6989c16dfab30eac5a9592c00b1837e9b9ed9ccb8d1e8e5de90f73370d",
-      "size": 6839074
+      "sha256": "8134a602272ddf4ce2092fc050ff3fef3d374ed726c75a4d4af1f01da5d6275a",
+      "size": 6839302
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-linux-arm64.dbxp",
-      "sha256": "55328be26cfed71efcb4fa1a3e9ccdc6bd19515144ac63787b76c0ac1dadfc63",
-      "size": 6399224
+      "sha256": "120de3aa9abe6908fdb63e918d7db784e33ad4a57d1bcee3c554ad2c5685e652",
+      "size": 6399458
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-linux-x64.dbxp",
-      "sha256": "2684acc219132e87d2e838e7a3e4ab59d871112148742670f1fd8c6e90c8f3e2",
-      "size": 6849451
+      "sha256": "292e91e9ddeeeb6ffa1e7328153dd1b8f0c7c0f4dce51b6ae121f7d9b59cb7e8",
+      "size": 6849684
     },
     {
       "target": "windows-arm64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-windows-arm64.dbxp",
-      "sha256": "cffd72f3f799dbd8ed40aca8e970dfb14ac99a6b4c975b427c99e95256398508",
-      "size": 6364051
+      "sha256": "72999650d30d9b9a3836ac9be46ab3646b6cd06ba35f299f0d0e7708dca91a6f",
+      "size": 6364281
     },
     {
       "target": "windows-x64",
       "url": "https://github.com/hushloop/dbx-plugin-s3plus/releases/download/v0.5.0/io.github.hushloop.s3plus-0.5.0-windows-x64.dbxp",
-      "sha256": "b853a631641995ee946799d4bd21e140aa1dad90ac38f174f0f8cf5064173662",
-      "size": 6857965
+      "sha256": "a296f3ed7875eaf3f45773a76e865abe4fc9db76f3e8d34c81a0f50771b19913",
+      "size": 6858197
     }
   ]
 }
