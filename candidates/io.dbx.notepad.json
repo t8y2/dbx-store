@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "io.dbx.notepad",
   "publisher": "guanzhuang777",
-  "version": "0.10.2",
+  "version": "0.10.4",
   "name": "Notepad--",
   "description": "Notepad--: open documents by drag & drop or Ctrl+V, with syntax highlighting and a polished UI. A fork of yuwenGueen/dbx-code-editor.",
-  "icon": "https://raw.githubusercontent.com/guanzhuang777/dbx-notepad/v0.10.2/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/guanzhuang777/dbx-notepad/v0.10.4/assets/plugin.svg",
   "tags": [
     "developer-tools",
     "editor",
@@ -15,10 +15,10 @@
     "host.storage",
     "host.ai"
   ],
-  "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.2",
+  "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.4",
   "homepage": "https://github.com/guanzhuang777/dbx-notepad",
   "license": "Apache-2.0",
-  "releaseNotes": "v0.10.2\n- 插件标识 io.dbx.notepad，发布者 guanzhuang777。\n- 拖拽 / Ctrl+V 打开文档，语法高亮，界面美化。\n- 悬浮查找替换（可拖动、透明度可调、结果列表）、另存为、矩形列选择。\n\nEnglish\n- Plugin id io.dbx.notepad, publisher guanzhuang777.\n- Open documents by drag & drop or Ctrl+V, syntax highlighting, polished UI.\n- Floating find/replace window, save as, column selection.",
+  "releaseNotes": "v0.10.4\n- 拖拽或 Ctrl+V 打开的文件按 ⌘S 直接保存，只有 ⌘N 新建的临时文件才会弹出另存为。\n- macOS 上会反查拖入文件的原路径，⌘S 直接覆盖原文件，不再生成「xxx (2).txt」副本。\n- 未打开项目时自动保存到上次使用的文件夹（或「文稿/Notepad--」），全程无弹窗。\n- 拖入 Windows 记事本保存的 UTF-16 txt 不再被误判为二进制文件。\n- 右键菜单支持只美化 / 压缩选中的 JSON 片段，纯文本中的 JSON 片段自动高亮。\n- 悬浮查找替换窗口：可拖动、透明度可调、结果列表点击跳转。\n\nEnglish\n- Dropped or pasted files save in place on ⌘S; only new ⌘N drafts ask for a path.\n- On macOS the original path is recovered, so ⌘S overwrites the dropped file instead of creating a \"name (2).txt\" copy.\n- With no project open, saves land silently in the last used folder or Documents/Notepad--.\n- UTF-16 .txt files written by Windows Notepad are no longer misdetected as binary.\n- Beautify / minify can format just the selected JSON snippet, and JSON blocks inside plain text are highlighted.\n- Floating find & replace window with drag, adjustable opacity and a clickable result list.",
   "localizations": {
     "zh-CN": {
       "name": "Notepad--",
@@ -28,33 +28,33 @@
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.2/io.dbx.notepad-0.10.2-darwin-arm64.dbxp",
-      "sha256": "cd62bbf48a56673895ddc589a95fc0c0f40a9ac74a56e7162543c268e382e7f2",
-      "size": 4243908
+      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.4/io.dbx.notepad-0.10.4-darwin-arm64.dbxp",
+      "sha256": "0b976ff22a77cd7048de3107bbdd5135ed85bb1a89a171be5d94cf678b216534",
+      "size": 4252150
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.2/io.dbx.notepad-0.10.2-darwin-x64.dbxp",
-      "sha256": "def83b611be6494ece7aadea05ff998286524097faba7c5827126da250583961",
-      "size": 4388017
+      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.4/io.dbx.notepad-0.10.4-darwin-x64.dbxp",
+      "sha256": "54c7af45338ac0ffbc0be410bed4fe7c622cdc98b0e5aac03080951c614a7203",
+      "size": 4395105
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.2/io.dbx.notepad-0.10.2-linux-arm64.dbxp",
-      "sha256": "c5346fea720077074e7329c3bb86b14c6313b6370d6981d5e0412da408ae170c",
-      "size": 4239119
+      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.4/io.dbx.notepad-0.10.4-linux-arm64.dbxp",
+      "sha256": "bd0b2965433f2ccb80448f115ed821022dbb8fcd2363c591c7dd707987b4ea45",
+      "size": 4244337
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.2/io.dbx.notepad-0.10.2-linux-x64.dbxp",
-      "sha256": "0ca04d551b150ae675b10f936055ac708d25eacd7de324ac8ab09fd4144f380a",
-      "size": 4443139
+      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.4/io.dbx.notepad-0.10.4-linux-x64.dbxp",
+      "sha256": "2a5cd28495aa4ebc7b1ba96d07e3f4ce8a26ba40c59d837baf57c36190cb20c4",
+      "size": 4449029
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.2/io.dbx.notepad-0.10.2-windows-x64.dbxp",
-      "sha256": "ac797d9066b4284e47996c74111ddbbcb4158a98d276cab516a5c6409ef29860",
-      "size": 4474269
+      "url": "https://github.com/guanzhuang777/dbx-notepad/releases/download/v0.10.4/io.dbx.notepad-0.10.4-windows-x64.dbxp",
+      "sha256": "67611a1208e858aa08152297b48cf5f662fcaf30c0afc7267d0bc3a044829bf5",
+      "size": 4481669
     }
   ]
 }
