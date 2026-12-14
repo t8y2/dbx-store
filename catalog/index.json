@@ -11488,10 +11488,10 @@
     {
       "id": "io.dbx.observation-studio",
       "name": "DBX Observation Studio",
-      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
+      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, a self-check strip that explains empty categories, start/finish pairing, per-connection stream filtering, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
       "publisher": "runstone",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/icon.svg",
+      "icon": "https://raw.githubusercontent.com/Abeautifulsnow/dbx-observation-studio/v0.3.2/assets/plugin.svg",
       "tags": [
         "observability",
         "debugging",
@@ -11506,11 +11506,48 @@
         "host.observe:transfers",
         "host.observe:plugins"
       ],
-      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.1",
+      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.2",
       "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
       "license": "MIT",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.3.2",
       "versions": [
+        {
+          "version": "0.3.2",
+          "releasedAt": "2026-12-14T05:53:22Z",
+          "releaseNotes": "Diagnostic surfaces. A self-check strip above the KPI grid reports what arrived and why a category can still read 0, naming manual transactions, explicit transactions and multi-statement scripts (paths the host does not observe yet). A pairing card next to the in-flight table counts every start against its finish and flags orphan ends. The stream view gains a connection chip whose popover narrows by connection id and dims what it filters. Also fixes the all-connections count so drop notices no longer inflate it.\n\nUnchanged from 0.3.1: the reconnect action is still a no-op because this plugin owns no connections, and the panel still reads raw SQL text and AI tool-call content from the observation bus without redaction, keeps everything in memory (no storage writes) and makes no network requests. Exports and copies include observed SQL and AI content, so treat them as sensitive.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://github.com/Abeautifulsnow/dbx-observation-studio/releases/download/v0.3.2/io.dbx.observation-studio-0.3.2-darwin-arm64.dbxp",
+              "sha256": "d118d82516cbc64bd9c7fd930a66b0267cc42dbf814386c37abf30597f6668ac",
+              "size": 58379
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://github.com/Abeautifulsnow/dbx-observation-studio/releases/download/v0.3.2/io.dbx.observation-studio-0.3.2-darwin-x64.dbxp",
+              "sha256": "d118d82516cbc64bd9c7fd930a66b0267cc42dbf814386c37abf30597f6668ac",
+              "size": 58379
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://github.com/Abeautifulsnow/dbx-observation-studio/releases/download/v0.3.2/io.dbx.observation-studio-0.3.2-linux-arm64.dbxp",
+              "sha256": "d118d82516cbc64bd9c7fd930a66b0267cc42dbf814386c37abf30597f6668ac",
+              "size": 58379
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://github.com/Abeautifulsnow/dbx-observation-studio/releases/download/v0.3.2/io.dbx.observation-studio-0.3.2-linux-x64.dbxp",
+              "sha256": "d118d82516cbc64bd9c7fd930a66b0267cc42dbf814386c37abf30597f6668ac",
+              "size": 58379
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://github.com/Abeautifulsnow/dbx-observation-studio/releases/download/v0.3.2/io.dbx.observation-studio-0.3.2-windows-x64.dbxp",
+              "sha256": "d118d82516cbc64bd9c7fd930a66b0267cc42dbf814386c37abf30597f6668ac",
+              "size": 58379
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-12-01T13:19:23.238Z",
