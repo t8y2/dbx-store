@@ -20,7 +20,7 @@
   "source": "https://github.com/nixing178/dbx-plugin-archery/tree/v0.2.1",
   "homepage": "https://github.com/nixing178/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.",
+  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.",
   "localizations": {
     "zh-CN": {
       "name": "Archery 审核查询",
@@ -31,32 +31,32 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-windows-x64.dbxp",
-      "sha256": "7e845b39cafee22fa7e0cb169f37149fcb0c353f65f7f054999e88df17697069",
-      "size": 5411110
+      "sha256": "27b4016a1d2024c396393092d69e590aa21ea23a932fd6f1658c5997cf02e270",
+      "size": 5412689
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-x64.dbxp",
-      "sha256": "2cdb59361dc795081efd82a408d469140820005d1d017d2b10440f55fd7ef575",
-      "size": 5331116
+      "sha256": "291e7a32fa47f00336e7d1466e1af77bd729812d8cfb84f84863de1d554a777d",
+      "size": 5333082
     },
     {
       "target": "darwin-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-arm64.dbxp",
-      "sha256": "4b001e916e5fc85dca0505132284d68acd8c074ef1c4d3df7b1957282f808469",
-      "size": 5081450
+      "sha256": "b7151ff5e10c167f38a48c2a37b61e8cecf4fe81e5efa6e7f520904aae9233e9",
+      "size": 5081938
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-x64.dbxp",
-      "sha256": "53dfd94c78c6acbd5141d5ad3b31a580d85967a42c774700fea9f5187126cbc5",
-      "size": 5390652
+      "sha256": "fb20b2c6453c011e7c79a363e3677e38cec8c53e42f676706a0f01a5802a253d",
+      "size": 5391119
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-arm64.dbxp",
-      "sha256": "5b64de4b84982c1edd3ce2e8c701f5050e1e2a41c7ccc42823645e819b7fe3cb",
-      "size": 5060802
+      "sha256": "79b46c164e27edd5b3309138821c6dbfac99ed0d68bab212fe9b614c82020004",
+      "size": 5061452
     }
   ]
 }
