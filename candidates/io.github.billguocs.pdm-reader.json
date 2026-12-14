@@ -5,7 +5,7 @@
   "version": "0.1.1",
   "name": "PDM Reader",
   "description": "Explore PowerDesigner PDM and PDB XML models, inspect ER diagrams and fields, and compare snapshots locally.",
-  "icon": "https://raw.githubusercontent.com/billguocs/dbx-pdm-reader/17046efbd6395d2dec0d24143c3cf262916a9a9e/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/billguocs/dbx-pdm-reader/b9a30c0a471a33cfe4b4e99190d985a6a6173b9e/assets/plugin.svg",
   "tags": ["powerdesigner", "pdm", "pdb", "erd", "schema"],
   "permissions": ["host.storage"],
   "source": "https://github.com/billguocs/dbx-pdm-reader/tree/v0.1.1",
