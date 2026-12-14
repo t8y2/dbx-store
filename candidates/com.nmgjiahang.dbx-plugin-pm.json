@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nmgjiahang.dbx-plugin-pm",
+  "publisher": "nmgjiahang",
+  "version": "0.8.1",
+  "permissions": [
+    "host.workbench",
+    "host.storage",
+    "host.ai",
+    "host.observe:ai",
+    "host.events"
+  ],
+  "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.1",
+  "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
+  "license": "MIT",
+  "releaseNotes": "本次更新重点完善文档编辑与任务关联体验，并修复工作空间切换时的数据刷新问题。\n\n- 文档插图：支持截图粘贴和选择本地图片，图片按正文宽度等比显示。\n- 文档编辑：支持富文本粘贴转 Markdown、文本高亮、字数统计与 Markdown 导出。\n- 实时预览：完善表格、待办事项、分隔线等渲染，修复含表格文档显示空白且无法编辑的问题。\n- 任务关联：保留文档/文件标题模糊搜索；手动选择改为默认折叠的目录树，支持点击外部或 Esc 收起选择器。\n- 工作空间：修复切换后概览数据不刷新，以及快速切换时旧请求覆盖新空间数据的问题。\n- AI 助手：支持删除单个历史会话、清空当前工作空间历史，优化回答中的图片显示。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.1/com.nmgjiahang.dbx-plugin-pm-0.8.1-darwin-arm64.dbxp",
+      "sha256": "32ee5c8f0671d0363348a80041c311f570b6768bf230b006039ba853c42518c2",
+      "size": 6685095
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.1/com.nmgjiahang.dbx-plugin-pm-0.8.1-darwin-x64.dbxp",
+      "sha256": "2ea3d88a671d7e99aab2d3b6b5043f787f850f95d2afe18ed42fe0488aed6058",
+      "size": 6967510
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.1/com.nmgjiahang.dbx-plugin-pm-0.8.1-linux-arm64.dbxp",
+      "sha256": "3a97f4faaa759b598ea188b2c70b92d3ff4969ede578e53e687d32e11ca86ba4",
+      "size": 6689189
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.1/com.nmgjiahang.dbx-plugin-pm-0.8.1-linux-x64.dbxp",
+      "sha256": "c63db081212a735a7c93ca9287fc1cf9e570252b2e56f814225592d7b5542096",
+      "size": 7119704
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.1/com.nmgjiahang.dbx-plugin-pm-0.8.1-windows-x64.dbxp",
+      "sha256": "6b40e13aec970d310111a2188a7f2a07b5324fe95e639b82da68fe5ab0d522e2",
+      "size": 7254539
+    }
+  ]
+}
