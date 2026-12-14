@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhjfs.apiload",
+  "publisher": "zhjfs",
+  "version": "0.1.1",
+  "name": "ActiveMQ Console",
+  "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/apiload-v0.1.1/dbx-plugin-activemq/assets/plugin.svg",
+  "license": "Apache-2.0",
+  "releaseNotes": "Fixed plugin failing to initialize on 0.1.1 (backend identity version was hardcoded and no longer matched the manifest; the sidecar now reads its version from the packaged manifest.json). Added linux-arm64 support to the local packaging script.",
+  "localizations": {
+    "zh-CN": {
+      "name": "ActiveMQ 控制台",
+      "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.1/com.zhjfs.apiload-0.1.1-darwin-arm64.dbxp",
+      "sha256": "bde8569987549b914ff67bf07afca6b608b9bac67876387b916cea0aa18282dd",
+      "size": 4153356
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.1/com.zhjfs.apiload-0.1.1-darwin-x64.dbxp",
+      "sha256": "7de5c4504daebe2d05674431a3cf21daf31c5481f3bc518285a49ceffb6923e1",
+      "size": 4358031
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.1/com.zhjfs.apiload-0.1.1-linux-arm64.dbxp",
+      "sha256": "010124008d8c557c465d04828ce0f996c75896f9b4c5ddbf70c21a223553405c",
+      "size": 4143169
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.1/com.zhjfs.apiload-0.1.1-linux-x64.dbxp",
+      "sha256": "e60cef7a1f74585b0eeba4af1079f4c6219f8a8196edfccffd7ab4f3a0209445",
+      "size": 4422279
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/apiload-v0.1.1/com.zhjfs.apiload-0.1.1-windows-x64.dbxp",
+      "sha256": "ca03bdbb0219c4c65729da27b92fe258f154903de6e0a0f40c588e73053e13a5",
+      "size": 4438493
+    }
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage"
+  ]
+}
