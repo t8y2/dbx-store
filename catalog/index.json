@@ -18365,7 +18365,7 @@
       "description": "Query, browse and live-tail Grafana Loki logs with LogQL inside DBX, with read-only AI tools.",
       "publisher": "seaways1015-afk",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/icon.svg",
       "tags": [
         "loki",
         "logs",
@@ -18376,11 +18376,53 @@
         "host.ai",
         "host.storage"
       ],
-      "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.2",
+      "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.2.0",
       "homepage": "https://github.com/seaways1015-afk/dbx-plugin-loki",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-15T18:02:16.462Z",
+          "releaseNotes": "Browse services, inspect nearby events in the same log stream and follow a trace or request ID across services. Search structured fields, save queries and pause live scrolling while new logs continue to arrive.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/io.github.seaways1015-afk.loki-0.2.0-darwin-arm64.dbxp",
+              "sha256": "76cf12a9d98827779a66b5dc04afccf1dd83d26eb723042b29fa91e17f6fde51",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4476935
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/io.github.seaways1015-afk.loki-0.2.0-darwin-x64.dbxp",
+              "sha256": "896b5aff54776c319272f81e733c739799e049b58bfff212fb6bf10ee44a45bd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4695868
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/io.github.seaways1015-afk.loki-0.2.0-linux-arm64.dbxp",
+              "sha256": "add5eb03844ce03481d0a72b35358ec1835ff634f4d5695d8d2b1ef979164b92",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4468207
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/io.github.seaways1015-afk.loki-0.2.0-linux-x64.dbxp",
+              "sha256": "243df605130e49fae8f249cc6be49958642a4f85b59f56fbf78483397f50ce02",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4763480
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.2.0/io.github.seaways1015-afk.loki-0.2.0-windows-x64.dbxp",
+              "sha256": "94cfceb0c634624a0a23bc31c5416a4e0787da631457e60cf18e78e83d7b4007",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4760189
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-12-13T17:10:31.683Z",
