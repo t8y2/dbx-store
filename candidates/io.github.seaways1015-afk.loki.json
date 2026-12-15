@@ -2,39 +2,39 @@
   "schemaVersion": 1,
   "id": "io.github.seaways1015-afk.loki",
   "publisher": "seaways1015-afk",
-  "version": "0.1.3",
-  "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.3",
-  "releaseNotes": "Search and copy structured fields, filter loaded logs, save named queries and restore previous histogram ranges. Pause live scrolling without interrupting collection, stop live tail after editing LogQL and browse large results in batches.",
+  "version": "0.2.0",
+  "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.2.0",
+  "releaseNotes": "Browse services, inspect nearby events in the same log stream and follow a trace or request ID across services. Search structured fields, save queries and pause live scrolling while new logs continue to arrive.",
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.3/io.github.seaways1015-afk.loki-0.1.3-darwin-arm64.dbxp",
-      "sha256": "c4b92c5fadfff8ff491e61f2dd7dbbc6aafa6590298c308fc006619fd7f7e179",
-      "size": 4464806
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.2.0/io.github.seaways1015-afk.loki-0.2.0-darwin-arm64.dbxp",
+      "sha256": "ba4848012fdf2e3e33a3be4ff1b7a2acdafa13be3afe2aee98731f171739dd7c",
+      "size": 4476246
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.3/io.github.seaways1015-afk.loki-0.1.3-darwin-x64.dbxp",
-      "sha256": "17d279f556cfca03a3a2b12284e0740b276557383b87c0a0b32cae75de71e146",
-      "size": 4680695
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.2.0/io.github.seaways1015-afk.loki-0.2.0-darwin-x64.dbxp",
+      "sha256": "a02762d97ca387eb682548a31e98e19b212611731a489bf933985a0f1322c5b4",
+      "size": 4695180
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.3/io.github.seaways1015-afk.loki-0.1.3-linux-arm64.dbxp",
-      "sha256": "965ebf8e37a424554fad947d474826d62533a3526e4c36cd0b6bfa18def6b5d3",
-      "size": 4456718
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.2.0/io.github.seaways1015-afk.loki-0.2.0-linux-arm64.dbxp",
+      "sha256": "efc052022e0be89193839f96455469e9be626e05385557bb00b8b38ecfb8b45d",
+      "size": 4467521
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.3/io.github.seaways1015-afk.loki-0.1.3-linux-x64.dbxp",
-      "sha256": "519b6fed919465159bf4d3b7be97d6af8702ea16e3de705751f83bd5cd118ed3",
-      "size": 4749988
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.2.0/io.github.seaways1015-afk.loki-0.2.0-linux-x64.dbxp",
+      "sha256": "a961aeb880f76e8dab768ee07e271d6041b3d6c24c49b308180d4247c19c2d7d",
+      "size": 4762796
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.1.3/io.github.seaways1015-afk.loki-0.1.3-windows-x64.dbxp",
-      "sha256": "4c5238f275ef421718836df29b38f42075c0a1921004b9d69239200eb2dd1700",
-      "size": 4746523
+      "url": "https://github.com/seaways1015-afk/dbx-plugin-loki/releases/download/v0.2.0/io.github.seaways1015-afk.loki-0.2.0-windows-x64.dbxp",
+      "sha256": "50f14ccc4556162cb0b4bbc18d3d3ce73d4651e6e0e5c403bf7c97dc1cb5a477",
+      "size": 4759498
     }
   ]
 }
