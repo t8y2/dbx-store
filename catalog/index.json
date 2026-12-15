@@ -14866,7 +14866,7 @@
       "description": "Manage Apollo 2.x configuration with independently authored pages and password login. Known visual parity gaps remain.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.2.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/icon.png",
       "tags": [
         "apollo",
         "configuration",
@@ -14875,11 +14875,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-apollo/tree/v0.2.2",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-apollo/tree/v0.3.0",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-apollo",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "releasedAt": "2026-12-15T18:02:11.743Z",
+          "releaseNotes": "0.3.0 adds the read-only apollo_read_sensitive_config tool. Sensitive reads by MCP and built-in AI are disabled by default on new and existing connections. After explicit opt-in, a client can read one exact configuration key per call, including an entire file under content. Ordinary previews also mask sensitive previous values and file content. Manifest permissions remain host.storage only.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/io.github.caichangqing1120.apollo-0.3.0-darwin-arm64.dbxp",
+              "sha256": "fc1ee6ee3d56f27fdba1fdb677625b672be11c6420147f86defef0f86e3b7795",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2942280
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/io.github.caichangqing1120.apollo-0.3.0-darwin-x64.dbxp",
+              "sha256": "a8def89b5e592a8a4c429466bee8c0c21aa2a27a175f75d728f2b2a66759a62e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3166410
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/io.github.caichangqing1120.apollo-0.3.0-linux-arm64.dbxp",
+              "sha256": "03fbbd926dccfc43c89c61c782c4d1baffe9b7f73293c262aef0e597007b8e29",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2862394
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/io.github.caichangqing1120.apollo-0.3.0-linux-x64.dbxp",
+              "sha256": "55774d69238ecccd4460371e3ad7a7e6225919d0ec86ea4b050cdad065730577",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3137785
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.apollo/0.3.0/io.github.caichangqing1120.apollo-0.3.0-windows-x64.dbxp",
+              "sha256": "ffdf1a540c072b06d2ed885a08db61a24e54bcec7e3d6d42775f83bede5cb956",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3180246
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:13:56.547Z",
