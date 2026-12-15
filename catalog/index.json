@@ -11488,10 +11488,10 @@
     {
       "id": "io.dbx.observation-studio",
       "name": "DBX Observation Studio",
-      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
+      "description": "Debugging, performance and audit panel for the host observation bus: a live event stream with a two-minute throughput band, a self-check strip that explains empty categories, start/finish pairing, per-connection stream filtering, an event coverage lattice, findings with thresholds, a one-click Markdown report, offline capture replay, query and AI tool latency, host-side overhead, in-flight work, reconnect, and a JSONL audit export.",
       "publisher": "runstone",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/icon.svg",
       "tags": [
         "observability",
         "debugging",
@@ -11500,17 +11500,59 @@
         "sql"
       ],
       "permissions": [
-        "host.observe:queries",
-        "host.observe:connections",
         "host.observe:ai",
-        "host.observe:transfers",
-        "host.observe:plugins"
+        "host.observe:connections",
+        "host.observe:plugins",
+        "host.observe:queries",
+        "host.observe:transfers"
       ],
-      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.1",
+      "source": "https://github.com/Abeautifulsnow/dbx-observation-studio",
       "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
       "license": "MIT",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.3.2",
       "versions": [
+        {
+          "version": "0.3.2",
+          "releasedAt": "2026-12-15T18:02:05.259Z",
+          "releaseNotes": "0.3.2 — diagnostic surfaces. A self-check strip above the KPI grid says what arrived and why a category can still read 0 (it names manual transactions, explicit transactions and multi-statement scripts, which the host does not observe yet); a pairing card next to in-flight counts every start against its finish and flags orphan ends; the stream view gains a connection chip whose popover narrows by connection id and dims what it filters. Also fixes the all-connections count so drop notices no longer inflate it.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/io.dbx.observation-studio-0.3.2-darwin-arm64.dbxp",
+              "sha256": "98d90271e18ff24985c44d1b25e9f1d08ce81daf7b32d45c6e9ead575fe1563d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 58886
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/io.dbx.observation-studio-0.3.2-darwin-x64.dbxp",
+              "sha256": "98d90271e18ff24985c44d1b25e9f1d08ce81daf7b32d45c6e9ead575fe1563d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 58886
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/io.dbx.observation-studio-0.3.2-linux-arm64.dbxp",
+              "sha256": "98d90271e18ff24985c44d1b25e9f1d08ce81daf7b32d45c6e9ead575fe1563d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 58886
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/io.dbx.observation-studio-0.3.2-linux-x64.dbxp",
+              "sha256": "98d90271e18ff24985c44d1b25e9f1d08ce81daf7b32d45c6e9ead575fe1563d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 58886
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.observation-studio/0.3.2/io.dbx.observation-studio-0.3.2-windows-x64.dbxp",
+              "sha256": "2e3a67bced5ffa8a61fecb94685a2aa18d4128bdaba5b3132d75b5c650b1d2c2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 58886
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-12-01T13:19:23.238Z",
