@@ -15104,18 +15104,67 @@
       "description": "Manage official XXL-JOB Admin 2.3.x and 3.4.x jobs, executors and logs in DBX.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/icon.svg",
       "tags": [
         "xxl-job",
         "scheduler",
         "jobs"
       ],
       "permissions": [],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.2.2",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.2.3",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-xxl-job",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "releasedAt": "2026-12-15T18:01:56.161Z",
+          "releaseNotes": "0.2.3 explains how to delete saved connections in the DBX sidebar before uninstalling the plugin. Disconnecting keeps the saved configuration. Deleting a connection leaves XXL-JOB tasks and executors intact. MCP tools and permissions are unchanged.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-darwin-arm64.dbxp",
+              "sha256": "8ad94dd5d30add8eeefd236c8a89e95620b54fe57d3a499d21a139d6e93762cb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2752324
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-darwin-x64.dbxp",
+              "sha256": "e4bd449124d29d09ef01bb8efb799ecddcf271066bcfa4358f5f6475a277dd8a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2980173
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-linux-arm64.dbxp",
+              "sha256": "db3505c12ac1cdab31fd2d7c773add3e9a455a64d1fa3134a12a732896e1e43f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2667572
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-linux-x64.dbxp",
+              "sha256": "511e8d2fae8cd9f8f56c2f164702c9cd3a4ad2dfbf45be5f76168fb1b92c6a04",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2949469
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-windows-arm64.dbxp",
+              "sha256": "6c0f0be8bef7b6ad1789c24127be2aa20dacbd61394f9a3e768cf3ed264b5c97",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2683500
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/io.github.caichangqing1120.xxljob-0.2.3-windows-x64.dbxp",
+              "sha256": "0c367c1d05cb3dfefa0c8e41a3456c4d8a91beaa7e8b4e5b119ad98fa792f719",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2995472
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:14:09.404Z",
