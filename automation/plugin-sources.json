@@ -384,7 +384,7 @@
     {
       "repository": "ZHJ-FSLife/dbx-plugin",
       "metadataPath": "dbx-plugin-activemq/.dbx-store.json",
-      "autoUpdate": true
+      "autoUpdate": false
     },
     {
       "repository": "TobyWave/dbx-mysql-debugger",
