@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.caichangqing1120.apollo",
+  "publisher": "caichangqing1120",
+  "version": "0.3.0",
+  "name": "Apollo Portal Console",
+  "description": "Manage Apollo 2.x configuration with independently authored pages and password login. Known visual parity gaps remain.",
+  "icon": "https://raw.githubusercontent.com/caichangqing1120/dbx-plugin-apollo/v0.3.0/assets/apollo.png",
+  "tags": [
+    "apollo",
+    "configuration",
+    "devops"
+  ],
+  "permissions": [
+    "host.storage"
+  ],
+  "source": "https://github.com/caichangqing1120/dbx-plugin-apollo/tree/v0.3.0",
+  "homepage": "https://github.com/caichangqing1120/dbx-plugin-apollo",
+  "license": "Apache-2.0",
+  "releaseNotes": "0.3.0 adds the read-only apollo_read_sensitive_config tool. Sensitive reads by MCP and built-in AI are disabled by default on new and existing connections. After explicit opt-in, a client can read one exact configuration key per call, including an entire file under content. Ordinary previews also mask sensitive previous values and file content. Manifest permissions remain host.storage only.",
+  "localizations": {
+    "zh-CN": {
+      "name": "Apollo Portal 控制台",
+      "description": "独立编写 Apollo 2.x 管理页面，支持普通账号密码登录。全量页面及弹窗 1:1 对照仍有差距。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-apollo/releases/download/v0.3.0/io.github.caichangqing1120.apollo-0.3.0-darwin-arm64.dbxp",
+      "sha256": "cede21c6ea8f9b7f314c4ffecff161530ed2f16b85354f41955bf836de012a31",
+      "size": 2940204
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-apollo/releases/download/v0.3.0/io.github.caichangqing1120.apollo-0.3.0-darwin-x64.dbxp",
+      "sha256": "35fdd68d606f9bff8512d806a0b34c7d688e3407f9ba8737c9dfcd5c8cb1c5ac",
+      "size": 3164336
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-apollo/releases/download/v0.3.0/io.github.caichangqing1120.apollo-0.3.0-linux-arm64.dbxp",
+      "sha256": "d5eff25844048d6b9758b97a8a68b88ff52b92280b6308f6baeaf643dfa941dd",
+      "size": 2860319
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-apollo/releases/download/v0.3.0/io.github.caichangqing1120.apollo-0.3.0-linux-x64.dbxp",
+      "sha256": "8ddef0942d484ab2174f2dfa9a4025659b30d369461c86f9e57f3318bcc54b2d",
+      "size": 3135714
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-apollo/releases/download/v0.3.0/io.github.caichangqing1120.apollo-0.3.0-windows-x64.dbxp",
+      "sha256": "d7b5cfaaace25a449b101dcf15e36ce6591c324070718432b8bf23285cde0191",
+      "size": 3178169
+    }
+  ]
+}
