@@ -1,25 +1,27 @@
 {
   "id": "io.github.summery-yk.portainer",
   "name": "Portainer",
-  "description": "Browse Portainer environments, stacks and containers from DBX, inspect resource usage and read container logs, with MCP tools for AI clients.",
+  "description": "Browse Docker and Kubernetes Portainer environments, stacks or namespaces and containers from DBX, inspect resource usage and read container logs, with 23 configurable read-only MCP tools for AI clients.",
   "publisher": "summery-yk",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/summery-yk/dbx-plugin-portainer/v0.2.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/summery-yk/dbx-plugin-portainer/v0.3.0/assets/plugin.svg",
   "tags": [
     "portainer",
     "docker",
+    "kubernetes",
     "container",
     "stack",
+    "namespace",
     "logs",
     "mcp"
   ],
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/summery-yk/dbx-plugin-portainer/tree/v0.2.0",
+  "source": "https://github.com/summery-yk/dbx-plugin-portainer",
   "homepage": "https://github.com/summery-yk/dbx-plugin-portainer",
   "license": "Apache-2.0",
-  "latestVersion": "0.2.0",
+  "latestVersion": "0.3.0",
   "versions": [
     {
       "version": "0.1.0",
@@ -48,20 +50,54 @@
           "size": 5861880
         }
       ]
+    },
+    {
+      "version": "0.3.0",
+      "releasedAt": "2026-12-15T18:01:50.058Z",
+      "releaseNotes": "0.3.0 adds 23 read-only MCP tools across 7 configurable toolsets, built-in AI and external dbx MCP support, strict lifecycle-bound connections, richer filtered logs, Docker engine resources, and Kubernetes resource and metrics queries. It also introduces native Windows x64, macOS x64/arm64, and Linux x64/arm64 builds published together. All queries remain GET-only with whitelisted sanitized responses.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.summery-yk.portainer/0.3.0/io.github.summery-yk.portainer-0.3.0-darwin-arm64.dbxp",
+          "sha256": "7883a2c326e8ce946c78c345578809f5911ca64baef459b15a1fed79c30efc03",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4525356
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.summery-yk.portainer/0.3.0/io.github.summery-yk.portainer-0.3.0-darwin-x64.dbxp",
+          "sha256": "86c58cc7a03ee33be2ea9533bf30a07601d413ec9482fd4952a1de242559bf6b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4763130
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.summery-yk.portainer/0.3.0/io.github.summery-yk.portainer-0.3.0-linux-arm64.dbxp",
+          "sha256": "4cba6a99025cfda13584be72ca634d7cdbfd65f7df599d892a2ff8bdf2247b37",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4519551
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.summery-yk.portainer/0.3.0/io.github.summery-yk.portainer-0.3.0-linux-x64.dbxp",
+          "sha256": "1ce9125bc770c8d2cf5ad3e253e248e3e9ae04ee956d66dfe832020d5e1fc6cf",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4835483
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.summery-yk.portainer/0.3.0/io.github.summery-yk.portainer-0.3.0-windows-x64.dbxp",
+          "sha256": "3f9483f410812c29ee124ed17f2e761518f3942ee485277be456d5cbecf38330",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4834871
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "Portainer",
-      "description": "在 DBX 中浏览 Portainer 的环境、堆栈与容器，查看资源占用并阅读容器日志，同时向 AI 客户端提供 MCP 工具。"
-    },
-    "zh": {
-      "name": "Portainer",
-      "description": "在 DBX 中浏览 Portainer 的环境、堆栈与容器，查看资源占用并阅读容器日志，同时向 AI 客户端提供 MCP 工具。"
-    },
-    "en": {
-      "name": "Portainer",
-      "description": "Browse Portainer environments, stacks and containers from DBX, inspect resource usage and read container logs, with MCP tools for AI clients."
+      "description": "在 DBX 中浏览 Portainer 的 Docker 与 Kubernetes 环境、堆栈或命名空间与容器，查看资源占用并阅读容器日志，同时向 AI 客户端提供 23 个可配置的只读 MCP 工具。"
     }
   }
 }
