@@ -19,7 +19,7 @@
     "host.observe:queries",
     "host.observe:transfers"
   ],
-  "source": "https://github.com/Abeautifulsnow/dbx-observation-studio",
+  "source": "https://github.com/Abeautifulsnow/dbx-observation-studio/tree/v0.3.2",
   "homepage": "https://github.com/Abeautifulsnow/dbx-observation-studio",
   "license": "MIT",
   "latestVersion": "0.3.2",

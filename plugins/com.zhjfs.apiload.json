@@ -10,7 +10,7 @@
     "host.events",
     "host.storage"
   ],
-  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/apiload-v0.1.0",
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/apiload-v0.1.2",
   "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
   "license": "Apache-2.0",
   "latestVersion": "0.1.2",

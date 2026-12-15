@@ -18,7 +18,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/summery-yk/dbx-plugin-portainer",
+  "source": "https://github.com/summery-yk/dbx-plugin-portainer/tree/v0.3.0",
   "homepage": "https://github.com/summery-yk/dbx-plugin-portainer",
   "license": "Apache-2.0",
   "latestVersion": "0.3.0",
