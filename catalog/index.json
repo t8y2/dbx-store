@@ -14720,6 +14720,50 @@
       ]
     },
     {
+      "id": "io.github.billguocs.pdm-reader",
+      "name": "PDM Reader",
+      "description": "Explore PowerDesigner PDM and PDB XML models, inspect ER diagrams and fields, and compare snapshots locally.",
+      "publisher": "billguocs",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.billguocs.pdm-reader/0.1.1/icon.svg",
+      "tags": [
+        "powerdesigner",
+        "pdm",
+        "pdb",
+        "erd",
+        "schema"
+      ],
+      "permissions": [
+        "host.storage"
+      ],
+      "source": "https://github.com/billguocs/dbx-pdm-reader/tree/v0.1.1",
+      "homepage": "https://github.com/billguocs/dbx-pdm-reader",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.1",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-15T17:45:45.769Z",
+          "releaseNotes": "Initial release with ER diagrams, searchable field tables and snapshot comparison.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/io.github.billguocs.pdm-reader/0.1.1/io.github.billguocs.pdm-reader-0.1.1-universal.dbxp",
+              "sha256": "2ae89f61a59753e64afb5106b93d4f82699eb45db5a865aa17fbca157efa3eed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 632695
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "PDM Reader",
+          "description": "在本机浏览 PowerDesigner 的 PDM 和 PDB XML 模型，查看 ER 图、搜索字段并对比快照。"
+        }
+      }
+    },
+    {
       "id": "io.github.caichangqing1120.apollo",
       "name": "Apollo Portal Console",
       "description": "Manage Apollo 2.x configuration with independently authored pages and password login. Known visual parity gaps remain.",
