@@ -33,6 +33,8 @@ for (const source of registry.plugins) {
     releaseUrl: release.html_url,
     releaseCandidatesUrl: candidateAsset.browser_download_url,
     metadataUrl: `https://raw.githubusercontent.com/${source.repository}/${encodeURIComponent(release.tag_name)}/${metadataPath.replace(/^\/+/, "")}`,
+    // Listing release notes when the upstream metadata notes are missing or stale.
+    releaseBody: typeof release.body === "string" ? release.body : "",
   });
 }
 

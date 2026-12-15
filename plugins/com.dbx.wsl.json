@@ -17,10 +17,10 @@
     "host.storage",
     "host.binary"
   ],
-  "source": "https://github.com/w89588/dbx-plugin-wsl/tree/v0.1.4",
+  "source": "https://github.com/w89588/dbx-plugin-wsl/tree/v0.1.5",
   "homepage": "https://github.com/w89588/dbx-plugin-wsl",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.4",
+  "latestVersion": "0.1.5",
   "versions": [
     {
       "version": "0.1.1",
@@ -75,6 +75,20 @@
           "sha256": "83da2e350f7555494f64c65f4ca0ce3b9453cbec6bc707df9b6261e101efcb88",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5826864
+        }
+      ]
+    },
+    {
+      "version": "0.1.5",
+      "releasedAt": "2026-12-13T17:12:21.199Z",
+      "releaseNotes": "# WSL 管理器 v0.1.5\r\n\r\n本次更新支持迁移已停止的 WSL 2 发行版、查看数据库容器连接参数，以及从历史备份恢复配置。适用于 Windows x64，要求 DBX 0.6.59 或更新版本。\r\n\r\n## 发行版与配置\r\n\r\n- 分别显示 VHD 文件长度、实际占用和宿主盘剩余空间。迁移前检查目标目录和容量，完成后核对发行版 GUID、磁盘文件及新位置。压缩改为后台任务。\r\n- 查看已停止的发行版时先显示本机信息，选择启动后再读取系统详情。磁盘操作期间会阻止冲突的管理请求。\r\n- 备份支持容量预估、校验进度、重新关联归档和仅移除记录。重新关联前会核对大小与 SHA-256。\r\n- 支持比较和恢复 `.wslconfig`、`settings.yaml` 的自动备份。保存时检查文件修订号，遇到冲突可以保留草稿并手动合并。\r\n- 导入导出、备份恢复和镜像操作支持 Windows 文件或目录选择器。\r\n\r\n## 容器与镜像\r\n\r\n- 按 WSLC 会话查看和管理资源，后台任务保留原会话。\r\n- 显示 PostgreSQL 和 Redis 的已发布端口与健康状态，可复制不含密码的连接参数。插件不会自动登录数据库或创建 DBX 连接。容器详情默认隐藏环境变量值。\r\n- 支持双向复制文件、按标签推送镜像，以及在创建容器时指定网络、重启策略、健康检查和 GPU 访问。\r\n\r\n## 修复与兼容性\r\n\r\n- 修复资源配置预览与实际提交值不一致、稀疏磁盘切换、首次安装候选列表、导入位置校验、任务结束事件丢失和后台重启后任务编号重复。\r\n- MCP 保留 5 个工具，覆盖 96 个管理方法。补充参数约束与操作影响说明。迁移、归档重新关联、文件复制和镜像推送需要完全权限。常规操作加强目标名称校验。\r\n- 四项宿主权限保持不变。原生 Go Sidecar 以当前 Windows 用户身份执行命令，可读写文件和访问网络。镜像推送会上传数据，上传文件可能覆盖容器内同名文件。详见 [MCP 指南](https://github.com/w89588/dbx-plugin-wsl/blob/v0.1.5/docs/mcp.md)。\r\n- 包内包含许可证、第三方声明和 Go 许可文件。\r\n\r\n## 安装与操作提示\r\n\r\nGitHub Release 提供未签名候选包，本地安装需允许未签名开发包。官方商店版需由维护者审核签名。具体操作取决于本机 WSL 和 WSLC 支持。\r\n\r\n迁移前建议校验备份。迁移期间请保持 DBX 打开，勿从终端或其他程序启动该发行版。若操作中断，请先核实磁盘位置再决定是否重试。\r\n\r\n[查看 v0.1.4 至 v0.1.5 的全部变更](https://github.com/w89588/dbx-plugin-wsl/compare/v0.1.4...v0.1.5)",
+      "artifacts": [
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.wsl/0.1.5/com.dbx.wsl-0.1.5-windows-x64.dbxp",
+          "sha256": "99ed75dfd7ad7f8e7848935bffd667900ae2cdaee23d803674878a53fc3c7670",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5945489
         }
       ]
     }

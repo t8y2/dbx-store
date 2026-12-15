@@ -15,10 +15,10 @@
     "host.ai",
     "host.storage"
   ],
-  "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.1",
+  "source": "https://github.com/seaways1015-afk/dbx-plugin-loki/tree/v0.1.2",
   "homepage": "https://github.com/seaways1015-afk/dbx-plugin-loki",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.1",
+  "latestVersion": "0.1.2",
   "versions": [
     {
       "version": "0.1.1",
@@ -59,6 +59,48 @@
           "sha256": "99ac09fc8f73f4f82d67af72126e9779818752919a50feb90ed73a1e534a4db5",
           "signingKeyId": "dbx-store-release-2026",
           "size": 4733066
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "releasedAt": "2026-12-13T17:10:31.683Z",
+      "releaseNotes": "Isolate Loki workbench state when switching connections and show logs without waiting for the histogram. Cap encoded JSON responses and surface truncation for logs and labels.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-arm64.dbxp",
+          "sha256": "5e53aa9590a5847d9c19760df0520ce67a4c1ecf7e7a2fde16ed7bac4e782fdc",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4457982
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-darwin-x64.dbxp",
+          "sha256": "67224314a8b2dd89990ffc8a727982ac093748ac7d9ad233264f4016cf6694d8",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4673867
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-arm64.dbxp",
+          "sha256": "80b34390a1150152b36a2033098306f8051fc918e3413894f98734dfe4f25530",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4449896
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-linux-x64.dbxp",
+          "sha256": "46d98da570faa4f4de7960b568b75a257d14f8022529824a3122534c1b72b4d7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4743166
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.seaways1015-afk.loki/0.1.2/io.github.seaways1015-afk.loki-0.1.2-windows-x64.dbxp",
+          "sha256": "95960d8cef12efb01315b35305ab3d1bd9f30e3926f5bdf21e28f9a12ce2ab7b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4739695
         }
       ]
     }

@@ -1,12 +1,15 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
+import { candidateReleaseNotes, dirtyArtifactWarnings } from "./release-notes.mjs";
+
 const options = parseOptions(process.argv.slice(2));
 const repository = required(options, "repository");
 const tag = required(options, "tag");
 const releaseCandidatesUrl = required(options, "release-candidates-url");
 const output = required(options, "output");
 const metadataUrl = options["metadata-url"];
+const releaseNotesFile = options["release-notes-file"];
 
 assert(/^[^/]+\/[A-Za-z0-9._-]+$/.test(repository), `Invalid source repository '${repository}'`);
 assert(tag && !tag.includes(".."), "Invalid release tag");
@@ -20,6 +23,7 @@ for (const field of ["id", "publisher", "version"]) {
   assert(typeof identity[field] === "string" && identity[field].length > 0, `Missing plugin identity field '${field}'`);
 }
 assert(Array.isArray(release.artifacts) && release.artifacts.length > 0, "Release contains no plugin artifacts");
+for (const warning of dirtyArtifactWarnings(release, repository, tag)) console.log(warning);
 
 const metadata = metadataUrl ? await fetchOptionalJson(metadataUrl) : {};
 assert(metadata && typeof metadata === "object" && !Array.isArray(metadata), "Store metadata must be an object");
@@ -75,6 +79,19 @@ if (!existingPlugin) {
   candidate.homepage ??= `https://github.com/${repository}`;
   assert(typeof candidate.name === "string" && candidate.name.length > 0, "New plugins require store metadata 'name'");
   assert(typeof candidate.license === "string" && candidate.license.length > 0, "New plugins require store metadata 'license'");
+}
+
+// `versions` is ordered oldest first, so look the latest one up by version.
+const listedNotes = existingPlugin?.versions?.find((entry) => entry.version === existingPlugin.latestVersion)?.releaseNotes;
+const upstreamNotes = candidate.releaseNotes;
+candidate.releaseNotes = candidateReleaseNotes({
+  metadataNotes: candidate.releaseNotes,
+  listedNotes,
+  releaseBody: releaseNotesFile ? await readFile(releaseNotesFile, "utf8") : "",
+});
+if (candidate.releaseNotes === undefined) delete candidate.releaseNotes;
+if (typeof candidate.releaseNotes === "string" && candidate.releaseNotes !== upstreamNotes) {
+  console.log("Release notes taken from the GitHub release body: the upstream notes were missing or unchanged");
 }
 
 await mkdir(path.dirname(output), { recursive: true });

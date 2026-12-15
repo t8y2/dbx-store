@@ -1,0 +1,67 @@
+{
+  "id": "com.zhjfs.apiload",
+  "name": "API Load Test",
+  "description": "Paste a curl command and stress-test the HTTP API: virtual users, load profiles, live metrics and pass/fail thresholds.",
+  "publisher": "zhjfs",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/apiload-v0.1.0/dbx-plugin-apiload/assets/plugin.svg",
+  "tags": [],
+  "permissions": [
+    "host.events",
+    "host.storage"
+  ],
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/apiload-v0.1.0",
+  "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "releasedAt": "2026-12-13T17:22:51.535Z",
+      "releaseNotes": "Initial release: paste a curl command, run a VU-based load test with fixed/ramp-up/spike/peak profiles, watch live RPS/p95/error-rate curves and get a pass/fail verdict against your thresholds.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/com.zhjfs.apiload-0.1.0-darwin-arm64.dbxp",
+          "sha256": "595006706b41cb52a0a7f1bd5c5e46d8385cf8803b5b2f36bc790f8d31c53ad4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4152314
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/com.zhjfs.apiload-0.1.0-darwin-x64.dbxp",
+          "sha256": "0cd3d0f123d1f6f93d86b7f9cc1bf643f971059c1f3f3c2bed2f64c48bbc5c92",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4356983
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/com.zhjfs.apiload-0.1.0-linux-arm64.dbxp",
+          "sha256": "c5f915bbe6db89b00cb4748d80b9c4c6eb7bba87b020153c0e592d70cbe09e2c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4142127
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/com.zhjfs.apiload-0.1.0-linux-x64.dbxp",
+          "sha256": "385c60b7a93ca1800075be04f3d6fdcd4cb089bbac674728437c65681783308e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4421233
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/com.zhjfs.apiload-0.1.0-windows-x64.dbxp",
+          "sha256": "32b2662cd20a4b3e550c579e999b685a37b4549a3704426e8f2644f06e3a428c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4437454
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "API 压测",
+      "description": "粘贴 curl 命令即可对接口做压力测试：虚拟用户、负载曲线、实时指标与阈值判定。"
+    }
+  }
+}

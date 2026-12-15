@@ -20,10 +20,10 @@
     "host.filesystem",
     "host.storage"
   ],
-  "source": "https://github.com/qingkong9579/dbx.dbf/tree/v0.3.6",
+  "source": "https://github.com/qingkong9579/dbx.dbf/tree/v0.3.9",
   "homepage": "https://github.com/qingkong9579/dbx.dbf",
   "license": "MIT",
-  "latestVersion": "0.3.6",
+  "latestVersion": "0.3.9",
   "versions": [
     {
       "version": "0.3.2",
@@ -108,12 +108,54 @@
           "size": 1748044
         }
       ]
+    },
+    {
+      "version": "0.3.9",
+      "releasedAt": "2026-12-11T01:47:11.837Z",
+      "releaseNotes": "0.3.9: 修复 DBX 替换/重连同一连接后工作台仍指向旧文件；连接工作台打开本地文件时显示「已离开连接」并可一键返回。并合入 0.3.8 的导出列映射、导出范围、VFP 日期时间/货币/双精度字段读写、备注与二进制查看、写入会话并发保护、大表视图缓存等修复。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-darwin-arm64.dbxp",
+          "sha256": "dad30efa4ee2d12d008c7991150d1ad959c72ab2157de932b83dbdf640fdebfe",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1767306
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-darwin-x64.dbxp",
+          "sha256": "d217d7d80b3733461c775824190f5dbbd4f70e369f10139c041b8a06183fa63e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1837700
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-linux-arm64.dbxp",
+          "sha256": "28a14892cffbe6be82d69d4413d3b3a01252b9d23f718bc9d39764fa0d3d761e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1757971
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-linux-x64.dbxp",
+          "sha256": "4d37ff652808de097df545b375874a6f7d2dbb4b8f4402f4d1b3b68d5e84cc26",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1849347
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.dbx.dbf/0.3.9/com.dbx.dbf-0.3.9-windows-x64.dbxp",
+          "sha256": "ef2b35db73220957fa60edc6169cb3807952d094a2f334543921c2d0423c7e15",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1927619
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "DBF Studio",
-      "description": "打开、校验、编辑并导出 DBF 数据表（dBase III/IV/V、FoxPro、VFP），内置深市 D-COM、沪市 PROP 与上市公司版交换文件字段释义。"
+      "description": "打开、校验、编辑并导出 DBF 数据表，内置深市 D-COM、沪市 PROP 与上市公司版字段释义。"
     }
   }
 }

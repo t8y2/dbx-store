@@ -1,0 +1,43 @@
+{
+  "id": "pro.zbg.dbx-redis",
+  "name": "Redis Cluster Client (TLS)",
+  "description": "macOS (Apple Silicon) only. Browse and edit Redis / Redis Cluster keys over TLS with private CAs, SCAN paging and an audit trail.",
+  "publisher": "zbg-pro",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/zbg-pro/dbx-redis/v0.1.0/assets/plugin.svg",
+  "tags": [
+    "redis",
+    "database",
+    "tls"
+  ],
+  "permissions": [
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/zbg-pro/dbx-redis/tree/v0.1.0",
+  "homepage": "https://github.com/zbg-pro/dbx-redis",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "releasedAt": "2026-12-04T07:54:25.539Z",
+      "releaseNotes": "首个版本：多连接管理、私有 CA 的 TLS（可跳过 hostname 校验）、集群拓扑发现、SCAN 翻页与稀疏 pattern 连续扫描、五类型编辑（确认 + 本地审计）、二进制/大值只读。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/pro.zbg.dbx-redis/0.1.0/pro.zbg.dbx-redis-0.1.0-darwin-arm64.dbxp",
+          "sha256": "f1edfed8f831b11d98d163bb79283be3ae9538f06ba276982b143b2099df7999",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7087141
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "Redis 集群客户端（TLS）",
+      "description": "当前仅支持 macOS（Apple Silicon）。通过私有 CA 的 TLS 浏览与编辑 Redis / Redis Cluster，支持 SCAN 翻页、按 key 查询与写操作审计。"
+    }
+  }
+}
