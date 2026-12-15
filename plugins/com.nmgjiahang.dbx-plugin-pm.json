@@ -19,10 +19,10 @@
     "host.observe:ai",
     "host.events"
   ],
-  "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.0",
+  "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.2",
   "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
   "license": "MIT",
-  "latestVersion": "0.8.0",
+  "latestVersion": "0.8.2",
   "versions": [
     {
       "version": "0.8.0",
@@ -63,6 +63,48 @@
           "sha256": "995eb704136e1a7f5ed5cb3c4ee05557b3fde12c706449040a5f592036c48159",
           "signingKeyId": "dbx-store-release-2026",
           "size": 7334798
+        }
+      ]
+    },
+    {
+      "version": "0.8.2",
+      "releasedAt": "2026-12-15T18:01:42.239Z",
+      "releaseNotes": "本次更新继续完善文档编辑、导出与整体交互体验。\n\n- 文档编辑器体验细节优化。\n- Markdown 导出能力完善。\n- 设置面板功能增强。\n- AI 助手会话与交互体验改进。\n\n说明：0.8.1 未上架官方商店（已撤回候选 PR #711），商店版本将从 0.8.0 直接升级到 0.8.2。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/com.nmgjiahang.dbx-plugin-pm-0.8.2-darwin-arm64.dbxp",
+          "sha256": "3a26b1b4d2eb9c19d1fd57a1d45ad5b4274b171d7895088e8e5067f06478e932",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8319221
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/com.nmgjiahang.dbx-plugin-pm-0.8.2-darwin-x64.dbxp",
+          "sha256": "f389b27b5411854fce90ebca57a48c46e34107ede60adebb67468fd895c74991",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8605343
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/com.nmgjiahang.dbx-plugin-pm-0.8.2-linux-arm64.dbxp",
+          "sha256": "32c0b77a3b04a7839bc3e2531611a093055b1f85d611cf441fc186423ac3e63e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8320352
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/com.nmgjiahang.dbx-plugin-pm-0.8.2-linux-x64.dbxp",
+          "sha256": "18f6cb35ab2a178d7fd22aca91986313887adc20cedcc9bbba08f4a230bc9c3d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8758333
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/com.nmgjiahang.dbx-plugin-pm-0.8.2-windows-x64.dbxp",
+          "sha256": "108b77cd2bbccfd1cf3f0d4597d30ddb36cafee68345bf4f0a1bf92b17e4e612",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8886787
         }
       ]
     }
