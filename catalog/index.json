@@ -6478,7 +6478,7 @@
       "description": "Paste a curl command and stress-test the HTTP API: virtual users, load profiles, live metrics and pass/fail thresholds.",
       "publisher": "zhjfs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/icon.svg",
       "tags": [],
       "permissions": [
         "host.events",
@@ -6487,8 +6487,50 @@
       "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/apiload-v0.1.0",
       "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.1.2",
       "versions": [
+        {
+          "version": "0.1.2",
+          "releasedAt": "2026-12-15T18:02:18.575Z",
+          "releaseNotes": "Fixes the history list RPS column showing undefined (field-name mismatch) and the baseline RPS comparison never rendering. Also includes the 0.1.1 improvements: auto-parse the pasted curl command when starting a run, unsupported curl flags such as -i ignored with a warning instead of failing, throughput/latency/error-rate charts saved into run history and redrawn in detail views, and one-click copy of the original curl command from any history entry.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/com.zhjfs.apiload-0.1.2-darwin-arm64.dbxp",
+              "sha256": "0a154972da825c58d25fd527808df23dddca1eda247e7b6e0f7ff47b26a0a46d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4153939
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/com.zhjfs.apiload-0.1.2-darwin-x64.dbxp",
+              "sha256": "b4e2827388857372d113ad4735e07cd0021bc149788014efd8b44ef7338f6172",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4358611
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/com.zhjfs.apiload-0.1.2-linux-arm64.dbxp",
+              "sha256": "e61c65ea78e3843222f015a85cbe7abe8cb83be2adcacc56d8a0001787f75891",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4143752
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/com.zhjfs.apiload-0.1.2-linux-x64.dbxp",
+              "sha256": "f84ef55e9869a7fbd2f52e053c854ceeb0d794a35ad934965e8bcc3d9cda93a5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4422853
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.apiload/0.1.2/com.zhjfs.apiload-0.1.2-windows-x64.dbxp",
+              "sha256": "691af82123e81d38375bb3e27bf317fc9da7668c560f91e3d0a0c0d5625aaca5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4439079
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-12-13T17:22:51.535Z",
