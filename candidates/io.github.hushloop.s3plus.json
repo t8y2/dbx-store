@@ -5,7 +5,7 @@
   "version": "0.5.0",
   "name": "S3 Browser Plus",
   "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser. Browse buckets and folders with a directory tree, breadcrumbs, and prefix search, and list objects with sizes and local-timezone timestamps. Upload single files, entire folders, drag-and-drop batches, and clipboard images saved as screenshots, with same-name conflict strategies, a concurrent upload queue, and multipart upload for large files that keeps running while you browse or cancel. Download single objects or package whole folders as ZIP. Preview text, media, and archives in a slide-in details drawer with one-click copy for file names, relative paths, ETags, and share links. Create folders in place, and manage rename, delete, version history, and read-only bucket info. Share files as 24-hour signed URLs, or as permanent direct links through a bound custom domain or CDN. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, UFile, Ceph, and other S3-compatible services.",
-  "icon": "assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/hushloop/dbx-plugin-s3plus/v0.5.0/assets/plugin.svg",
   "tags": [
     "s3",
     "storage",
