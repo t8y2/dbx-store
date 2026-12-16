@@ -395,6 +395,11 @@
       "repository": "thinkgem/ermaster",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "xiaoxiaolin0918/dbx-plugin-plumelog",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
