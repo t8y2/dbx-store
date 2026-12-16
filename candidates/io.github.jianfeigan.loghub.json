@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.jianfeigan.loghub",
+  "publisher": "jianfeigan",
+  "version": "0.2.0",
+  "name": "OpsHub Logs (MCP)",
+  "description": "Connect DBX to OpsHub LogHub: browse datasources and services, search logs and traces, inspect log context and trace details, and expose read-only MCP tools to external AI clients.",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-loghub/v0.2.0/assets/plugin.svg",
+  "tags": [
+    "opshub",
+    "loghub",
+    "logs",
+    "observability",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "license": "Apache-2.0",
+  "releaseNotes": "0.2.0: 刷新后的 token 落盘到插件数据目录，修复 OpsHub 轮换 refresh_token 后 sidecar 重启仍用旧值导致 401 的问题；重贴 token 时旧记录自动作废。 0.1.9: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes. 0.1.7: pre-release repository cleanup (internal endpoints and identifiers removed); no functional changes. 0.1.6: 链路追踪服务列表合并最近 15m/1h/24h/7d 四个窗口并去重排序，缓解服务下拉不全；0.1.5: 服务筛选改为带下拉按钮的可搜索组合框（修复 datalist 在 DBX 内无下拉值）；0.1.4: 工作台体验优化（服务选择改为可输入搜索、日志页服务必填提示、链路页支持自定义时间范围、详情支持复制）；0.1.3: 工作台新增链路追踪页签（traces 数据源/服务/操作/最小耗时/时间范围查询，点击查看 span 与关联日志）；0.1.2: 新增 traces 只读 MCP 工具（list_trace_services/search_traces/get_trace/get_trace_logs）；0.1.1: 移除账号密码登录，改为 OIDC Access Token（必填）+ Refresh Token（可选）；连接测试改用 /auth/me，401 与 403 未认证自动刷新；0.1.0: 首个版本，只读支持 OpsHub LogHub 数据源/服务/字段查询、日志检索与单条日志上下文。",
+  "localizations": {
+    "zh-CN": {
+      "name": "OpsHub 日志查询 (MCP)",
+      "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志，并通过只读 MCP 工具供外部 AI 调用。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-loghub/releases/download/v0.2.0/io.github.jianfeigan.loghub-0.2.0-darwin-arm64.dbxp",
+      "sha256": "843c49d793fbc443ccb192dbbfeb2cf976aca615464b7cdae25206619dcf635a",
+      "size": 4361266
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-loghub/releases/download/v0.2.0/io.github.jianfeigan.loghub-0.2.0-darwin-x64.dbxp",
+      "sha256": "d8aa5a26e113bf9ab2fecfce7cd3eb7bb9087d0a006403cac5ab1cd739a53e10",
+      "size": 4580488
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-loghub/releases/download/v0.2.0/io.github.jianfeigan.loghub-0.2.0-linux-arm64.dbxp",
+      "sha256": "6c06275535ab4e648fe0b9c62ce8dda15a42fcf1d1133746555d1d035b98de7a",
+      "size": 4344298
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-loghub/releases/download/v0.2.0/io.github.jianfeigan.loghub-0.2.0-linux-x64.dbxp",
+      "sha256": "84607a8535155905432cc6ff140f702662006ad22bededa23d9d8672e1700fd6",
+      "size": 4643631
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/JianFeiGan/dbx-plugin-loghub/releases/download/v0.2.0/io.github.jianfeigan.loghub-0.2.0-windows-x64.dbxp",
+      "sha256": "9d5887a506b720186033d00eab7bc1ffbe3a381f91186f4e687e5d1718b9a977",
+      "size": 4655233
+    }
+  ]
+}
