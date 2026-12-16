@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.nixing178.jenkins",
+  "publisher": "nixing178",
+  "version": "0.14.0",
+  "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.14.0",
+  "releaseNotes": "Adds a Running page to the left sidebar: list occupied executor slots with job, build number, node, status, progress and elapsed time, refreshed every 5s and clickable through to the job. Fixes a just-started build being mislabelled as settling (with empty progress/duration) when Jenkins has not yet set the building flag, by cross-checking the result field.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nixing178/dbx-plugin-jenkins/releases/download/v0.14.0/io.github.nixing178.jenkins-0.14.0-darwin-arm64.dbxp",
+      "sha256": "3b27da760384ee7f66bc878f13cfad93983844dc2ac94d0d1f096fc5bf276505",
+      "size": 5000656
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nixing178/dbx-plugin-jenkins/releases/download/v0.14.0/io.github.nixing178.jenkins-0.14.0-darwin-x64.dbxp",
+      "sha256": "303d48bcf42892437c57f524331387f2082d456eeca7189a861c727355f2e0b8",
+      "size": 5254759
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nixing178/dbx-plugin-jenkins/releases/download/v0.14.0/io.github.nixing178.jenkins-0.14.0-linux-arm64.dbxp",
+      "sha256": "f41040a2ee1d57ab04931f8d367524b07d33ff7c1180125b6f9e23c142d1f867",
+      "size": 4986039
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nixing178/dbx-plugin-jenkins/releases/download/v0.14.0/io.github.nixing178.jenkins-0.14.0-linux-x64.dbxp",
+      "sha256": "bbd660b5aa72d2acb5cfe99a18e9fa805efa219d19db1fa6bf9be3e8111bb319",
+      "size": 5321465
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nixing178/dbx-plugin-jenkins/releases/download/v0.14.0/io.github.nixing178.jenkins-0.14.0-windows-x64.dbxp",
+      "sha256": "b136a321eb1a2d03f8de9d7cef84889a54bdd794b0f4726bd89e8eed1c78935d",
+      "size": 5359060
+    }
+  ]
+}
