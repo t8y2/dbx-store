@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.xiaoxiaolin.plumelog",
+  "publisher": "xiaoxiaolin",
+  "version": "0.3.6",
+  "name": "PlumeLog",
+  "description": "Browse and search PlumeLog distributed logs in DBX: connection provider plus log search, trace lookup, applications and extend fields, alert rules and monitor messages, server status and index diagnostics, and MCP/AI tools (read-only queries plus opt-in write tools for alert rules and extend fields).",
+  "icon": "https://raw.githubusercontent.com/xiaoxiaolin0918/dbx-plugin-plumelog/v0.3.6/assets/plugin.svg",
+  "tags": [
+    "plumelog",
+    "logs",
+    "log-search",
+    "observability",
+    "mcp"
+  ],
+  "permissions": [
+    "host.storage"
+  ],
+  "source": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/tree/v0.3.6",
+  "homepage": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog",
+  "license": "Apache-2.0",
+  "releaseNotes": "首个商店版本：在 DBX 中接入 PlumeLog 分布式日志，支持日志检索、链路追踪、应用与扩展字段、告警规则与监控消息、服务状态与索引诊断，以及 13 个 MCP/AI 工具（8 个只读、3 个写、2 个删除）。包含只读连接、路径前缀自动探测、响应裁剪与界面视觉优化。",
+  "localizations": {
+    "zh-CN": {
+      "name": "PlumeLog",
+      "description": "在 DBX 中接入 PlumeLog 分布式日志：连接表单，以及日志检索、链路追踪、应用与扩展字段、告警规则与监控消息、服务状态与索引诊断；提供只读查询与可选的告警规则/扩展字段写入 MCP 工具。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/releases/download/v0.3.6/io.github.xiaoxiaolin.plumelog-0.3.6-darwin-arm64.dbxp",
+      "sha256": "fe1e55fd7198f345c54e060fc46eb94bd7b260ca841f73fc8824e48a81bbb95d",
+      "size": 4516137
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/releases/download/v0.3.6/io.github.xiaoxiaolin.plumelog-0.3.6-darwin-x64.dbxp",
+      "sha256": "be02d69a877302a97134f358a13ea06d85f9e7213425db42fb24386d284dbbf8",
+      "size": 4756203
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/releases/download/v0.3.6/io.github.xiaoxiaolin.plumelog-0.3.6-linux-arm64.dbxp",
+      "sha256": "17a61a5f6954f7e5b61fca8824094dd5f1ebfb1b1e767720f816c4f9d6387791",
+      "size": 4511251
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/releases/download/v0.3.6/io.github.xiaoxiaolin.plumelog-0.3.6-linux-x64.dbxp",
+      "sha256": "e6adbd7eab79443115a40a1d8ae2162403cbeb5c5712c4bcf78fdda0476279d7",
+      "size": 4828840
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/xiaoxiaolin0918/dbx-plugin-plumelog/releases/download/v0.3.6/io.github.xiaoxiaolin.plumelog-0.3.6-windows-x64.dbxp",
+      "sha256": "f072e33a1089aafb715392e9a92be05c5a7c88bfa1b854d9d6572e2071fd2201",
+      "size": 4825036
+    }
+  ]
+}
