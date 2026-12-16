@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.ziyue7575.hbase",
+  "publisher": "ziyue7575",
+  "version": "0.2.2",
+  "name": "HBase Manager",
+  "description": "Browse and manage HBase 1.x clusters from DBX.",
+  "localizations": {
+    "zh-CN": {
+      "name": "HBase 管理工具",
+      "description": "在 DBX 中浏览和管理 HBase 1.x 集群。"
+    }
+  },
+  "permissions": [
+    "host.storage"
+  ],
+  "source": "https://github.com/ziyue7575/dbx-plugin-hbase-client/tree/v0.2.2",
+  "homepage": "https://github.com/ziyue7575/dbx-plugin-hbase-client",
+  "license": "MIT",
+  "tags": [
+    "hbase",
+    "database"
+  ],
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-darwin-arm64.dbxp",
+      "sha256": "654f45d287e0ba111a0495c9637957d4e638593c60a5aeedafe5d238e9a125b4",
+      "size": 25154311
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-darwin-x64.dbxp",
+      "sha256": "83044cdcf021860eff84eb480511160a781d83d0e823f4db61d7346e4935b85c",
+      "size": 25159668
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-linux-arm64.dbxp",
+      "sha256": "4f8faac992c66f870eaa0c1fa44f18f5983837d4adaf93759a33b419000c5a21",
+      "size": 25174580
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-linux-x64.dbxp",
+      "sha256": "0092babb16bc265c6e476e6c37ee8990a3699ee381804b865aceba284c88f5a7",
+      "size": 25175845
+    },
+    {
+      "target": "windows-arm64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-windows-arm64.dbxp",
+      "sha256": "a9969e03ce3e760aa04a725cc3da56c9fbbf321aece74df1588825e2fa50abeb",
+      "size": 25070460
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ziyue7575/dbx-plugin-hbase-client/releases/download/v0.2.2/io.github.ziyue7575.hbase-0.2.2-windows-x64.dbxp",
+      "sha256": "777ee54814fb57ac0ba1cd7847786b7b3084019c94d71a59dac483ea32f78a4d",
+      "size": 25074305
+    }
+  ]
+}
