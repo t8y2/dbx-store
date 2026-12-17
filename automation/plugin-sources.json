@@ -395,6 +395,11 @@
       "repository": "thinkgem/ermaster",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "hushloop/dbx-plugin-s3plus",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }

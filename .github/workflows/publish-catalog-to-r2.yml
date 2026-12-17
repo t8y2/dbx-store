@@ -108,3 +108,24 @@ jobs:
             --endpoint-url "$R2_ENDPOINT" \
             --query '{contentLength: ContentLength, contentType: ContentType}' \
             --output json
+
+      # The dl.dbxio.com Cache Rule "DBX metadata JSON edge cache" holds
+      # catalog/index.json for two hours. Purge the exact URL after every
+      # publish so clients see a new catalog immediately.
+      - name: Purge cached catalog index
+        shell: bash
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          set -euo pipefail
+          response="$(curl -sS -X POST \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data '{"files":["https://dl.dbxio.com/catalog/index.json"]}' \
+            "https://api.cloudflare.com/client/v4/zones/${CLOUDFLARE_ZONE_ID}/purge_cache")"
+          if ! jq -e '.success == true' <<<"$response" >/dev/null; then
+            echo "::error::Cloudflare catalog cache purge failed: ${response}" >&2
+            exit 1
+          fi
+          echo "Purged cached catalog index"
