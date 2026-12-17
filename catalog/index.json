@@ -16269,6 +16269,87 @@
       }
     },
     {
+      "id": "io.github.hushloop.s3plus",
+      "name": "S3 Browser Plus",
+      "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser. Browse buckets and folders with a directory tree, breadcrumbs, and prefix search, and list objects with sizes and local-timezone timestamps. Upload single files, entire folders, drag-and-drop batches, and clipboard images saved as screenshots, with same-name conflict strategies, a concurrent upload queue, and multipart upload for large files that keeps running while you browse or cancel. Download single objects or package whole folders as ZIP. Preview text, media, and archives in a slide-in details drawer with one-click copy for file names, relative paths, ETags, and share links. Create folders in place, and manage rename, delete, version history, and read-only bucket info. Share files as 24-hour signed URLs, or as permanent direct links through a bound custom domain or CDN. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, UFile, Ceph, and other S3-compatible services.",
+      "publisher": "hushloop",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/icon.svg",
+      "tags": [
+        "s3",
+        "storage",
+        "files",
+        "object-storage"
+      ],
+      "permissions": [
+        "host.events",
+        "host.binary",
+        "host.clipboard:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.1",
+      "homepage": "https://github.com/hushloop/dbx-plugin-s3plus",
+      "license": "Apache-2.0",
+      "latestVersion": "0.5.1",
+      "versions": [
+        {
+          "version": "0.5.1",
+          "releasedAt": "2026-12-17T12:23:48.547Z",
+          "releaseNotes": "Large-file uploads now run several 16 MiB multipart parts in parallel instead of one-by-one stop-and-wait streaming, roughly doubling end-to-end throughput while uploads stay cancellable and memory-bounded, and the upload target directory auto-refreshes after uploads complete. The bundled SheetJS parser is upgraded to xlsx 0.20.3 via the official CDN (CVE-2023-30533 and CVE-2024-22363 no longer applicable). This entry replaces the legacy io.github.xinmengzou.s3plus listing (the maintainer's GitHub account was renamed from xinmengzou to hushloop; the plugin identity was re-registered accordingly) and introduces a new S3-cloud brand icon. README and NOTICE add provenance and acknowledgements sections.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-darwin-arm64.dbxp",
+              "sha256": "266075a120f04f52c70f9a81e872453960c2063d24ee60bccafc1acdaa85dc47",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6497489
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-darwin-x64.dbxp",
+              "sha256": "286ba860771116a109f069ee83fee6b90f7e39f0d33d61dcc07f6ea5ab4bc3b2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6850893
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-linux-arm64.dbxp",
+              "sha256": "8a8ce52a00ef07342aa63d09868725caf4bb6421280368e7720dd886405591a3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6411046
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-linux-x64.dbxp",
+              "sha256": "7d99f58ad9caa745139cbbdefae246f91341295ccbfaddb30ed93567ada69dbe",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6861278
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-windows-arm64.dbxp",
+              "sha256": "6a664f52feb916c4105e6b0058c8d73e1fd52f6645af28586a372bfd9e279755",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6375879
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/io.github.hushloop.s3plus-0.5.1-windows-x64.dbxp",
+              "sha256": "3ba0c1a740319545d268378694d0ef01614b63d49a4d38057ed9448940669d33",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6869791
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "S3 Browser Plus",
+          "description": "S3 兼容对象存储浏览器，S3 Browser 社区增强版。以目录树、面包屑导航与前缀搜索浏览桶和文件夹，对象列表显示大小与本地时区的最后修改时间。上传单个文件、整个文件夹、拖拽批量与剪贴板截图，支持同名冲突策略、并发上传队列与大文件分片上传，上传中可继续浏览或取消。下载单个对象，或将整个目录打包为 ZIP。在侧滑详情抽屉中预览文本、媒体与归档，文件名、相对路径、ETag 与分享链接一键复制。支持就地新建文件夹，重命名、删除、版本历史与只读桶信息管理。分享可生成 24 小时签名链接，或经绑定的自定义域名/CDN 生成永久直链。兼容 AWS S3、阿里云 OSS、腾讯云 COS、Cloudflare R2、MinIO、UFile、Ceph 等 S3 兼容服务。"
+        }
+      }
+    },
+    {
       "id": "io.github.icefoxs.aes-tools",
       "name": "aes-tools",
       "description": "AES-128-ECB encryption/decryption plugin based on the DBX platform, compatible with Hutool's default AES configuration. (AES-128-ECB is deterministic encryption and not semantically secure)",
