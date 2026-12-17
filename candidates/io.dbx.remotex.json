@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.remotex",
+  "publisher": "apolloqi",
+  "version": "0.1.8",
+  "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus AI assistant, SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
+  "icon": "https://raw.githubusercontent.com/apolloqi123/dbx-plugin-remotex/remotex-v0.1.8/assets/plugin.svg",
+  "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.8",
+  "releaseNotes": "Adds the built-in AI assistant side panel with three permission modes, approval cards, local agent support, @ file/skill context and / commands, plus terminal failed-command troubleshooting with output redaction and replies that follow the DBX UI language. Adds a one-time onboarding guide on first connection. Docker panel now includes Images, Volumes and Networks tabs with search, and SFTP rows prioritize filenames with hover-expanded metadata.",
+  "localizations": {
+    "zh-CN": {
+      "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
+    },
+    "zh-TW": {
+      "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.8/io.dbx.remotex-0.1.8-darwin-arm64.dbxp",
+      "sha256": "a6b9f77c41fe15e7492c619d813d6b3208418894eee56bef97babe257b808d72",
+      "size": 16539785
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.8/io.dbx.remotex-0.1.8-darwin-x64.dbxp",
+      "sha256": "25aafaf9f358d93186795e664d3606725fb630d837842445c8f195749d66f853",
+      "size": 17251528
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.8/io.dbx.remotex-0.1.8-linux-arm64.dbxp",
+      "sha256": "de3d30ee81a0378690ef2c1b61282204774a44be2d65f50ae5602b5fae5c2d05",
+      "size": 17940690
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.8/io.dbx.remotex-0.1.8-linux-x64.dbxp",
+      "sha256": "f2ed272937e363187755ce2ffb09e709c9ae931af599ca4ef7b826dc08cefb72",
+      "size": 18428020
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/apolloqi123/dbx-plugin-remotex/releases/download/remotex-v0.1.8/io.dbx.remotex-0.1.8-windows-x64.dbxp",
+      "sha256": "e854e3e43781aca7f517607df01af8006796d6ff503ac4c51372bad04adcd06e",
+      "size": 16149056
+    }
+  ]
+}
