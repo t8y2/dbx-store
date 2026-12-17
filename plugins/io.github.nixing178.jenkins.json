@@ -17,10 +17,10 @@
     "host.workbench",
     "host.events"
   ],
-  "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.13.2",
+  "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.14.1",
   "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
   "license": "Apache-2.0",
-  "latestVersion": "0.13.2",
+  "latestVersion": "0.14.1",
   "versions": [
     {
       "version": "0.3.0",
@@ -229,6 +229,48 @@
           "sha256": "4fee0469099abbd60629ccff61df6da6457dc7b3c305cd4c313fe84e2206467a",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5358832
+        }
+      ]
+    },
+    {
+      "version": "0.14.1",
+      "releasedAt": "2026-12-17T12:17:36.345Z",
+      "releaseNotes": "All 10 Jenkins MCP tools now declare a top-level `connectionId` supplied by the DBX host, so tools can be authorized per saved Jenkins connection without loosening the global default read-only access. Tool access levels, host confirmation and the sidecar read-only check are unchanged. Also includes the 0.14.0 Running page with occupied executor slots and a fix for just-started builds being mislabelled as settling. DBX 0.6.43 still applies its global read-only policy before requests reach the plugin; per-connection authorization requires a host that supports it.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/io.github.nixing178.jenkins-0.14.1-darwin-arm64.dbxp",
+          "sha256": "5f9c82bd55ee3c0e3c7328ed2922c20abf8c9258f6f34b455fc35e958f54516d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5002371
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/io.github.nixing178.jenkins-0.14.1-darwin-x64.dbxp",
+          "sha256": "506d793d0513e3135ae0c19decac91bed754be6b9d939d796d0a6e6d4ec5f470",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5257190
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/io.github.nixing178.jenkins-0.14.1-linux-arm64.dbxp",
+          "sha256": "7d222d9d3226bb39fc7f53a6bd65828d3cc38c68429c6882b13cc25eb5471b0f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4986227
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/io.github.nixing178.jenkins-0.14.1-linux-x64.dbxp",
+          "sha256": "aa6fc985f3667e97c0bd19889f75aa31d155c0e6433c08031af6ba3b6fc15d27",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5323595
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/io.github.nixing178.jenkins-0.14.1-windows-x64.dbxp",
+          "sha256": "65e6f56a8a546b27c3c0f08f08ab96cc12a5a7547b2cfaa4830280f3d44f3cef",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5360723
         }
       ]
     }
