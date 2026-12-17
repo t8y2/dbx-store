@@ -4,7 +4,7 @@
   "description": "ERMaster is a database ER modeling tool for viewing and editing ERMaster .erm diagrams in DBX. Design once, export everywhere: generate DDL for multiple database dialects plus HTML model reports, Excel workbooks and images (SVG/PNG).",
   "publisher": "jeesite",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/thinkgem/ermaster/v1.0.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/thinkgem/ermaster/v1.0.1/assets/plugin.svg",
   "tags": [
     "database",
     "erm",
@@ -13,13 +13,13 @@
     "workbench"
   ],
   "permissions": [
-    "host.workbench",
-    "host.storage"
+    "host.storage",
+    "host.workbench"
   ],
-  "source": "https://github.com/thinkgem/ermaster/tree/v1.0.0",
+  "source": "https://github.com/thinkgem/ermaster/tree/v1.0.1",
   "homepage": "https://github.com/thinkgem/ermaster",
-  "license": "GPL-3.0",
-  "latestVersion": "1.0.0",
+  "license": "GPL-3.0-only",
+  "latestVersion": "1.0.1",
   "versions": [
     {
       "version": "1.0.0",
@@ -32,6 +32,20 @@
           "sha256": "5f62ec1c109df9b1a3b961c33209cb3c404e03d9eacc89a5bf4575e0c28bf2d7",
           "signingKeyId": "dbx-store-release-2026",
           "size": 719877
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "releasedAt": "2026-12-13T17:22:16.999Z",
+      "releaseNotes": "Bug fixes: canvas copy/paste now duplicates the table you selected, including when you click a field row, repeated pastes offset each copy instead of overlapping, and copying with nothing copyable selected no longer pastes an unrelated table. Release archives also stop shipping the local files/ directory.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.1/com.jeesite.erm-1.0.1-universal.dbxp",
+          "sha256": "3e5d9b714c182eec17e8e2df86ef894ff4212f0b26dae107488349f628c24ad4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 720044
         }
       ]
     }
