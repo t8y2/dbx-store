@@ -314,7 +314,7 @@
     {
       "repository": "xinmengzou/dbx-plugin-s3plus",
       "metadataPath": ".dbx-store.json",
-      "autoUpdate": true
+      "autoUpdate": false
     },
     {
       "repository": "mikodream/miko-todo-dbx",
