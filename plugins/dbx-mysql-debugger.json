@@ -1,0 +1,63 @@
+{
+  "id": "dbx-mysql-debugger",
+  "name": "MySQL Debugger",
+  "description": "Cross-platform MySQL & MariaDB debugger for stored procedures, functions, triggers, events, and SQL scripts with Logpoints, Watchpoints, external Attach mode, temporary-table evaluation, visual EXPLAIN profiler, and AI diagnostics.",
+  "publisher": "tobywave",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/TobyWave/dbx-mysql-debugger/v1.0.1/assets/plugin.svg",
+  "tags": [
+    "mysql",
+    "mariadb",
+    "debugger",
+    "sql",
+    "stored-procedure",
+    "profiler"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.connections:read",
+    "host.events",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/TobyWave/dbx-mysql-debugger/tree/v1.0.1",
+  "homepage": "https://github.com/TobyWave/dbx-mysql-debugger",
+  "license": "MIT",
+  "latestVersion": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.1",
+      "releasedAt": "2026-12-11T01:51:04.163Z",
+      "releaseNotes": "v1.0.1: Cross-platform MySQL & MariaDB debugger (darwin-arm64 / linux-x64 / windows-x64). Aligns publisher identity to tobywave, hardens QuickSecretStore (OS keyring only without file-derived fallback; macOS Keychain writes via /usr/bin/security -i stdin), and embeds full Git revision build provenance.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-darwin-arm64.dbxp",
+          "sha256": "20bff161a5512b3090c0cfe168b31ebea3dcbac715f97f2ef00dd133971c2932",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7649670
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-linux-x64.dbxp",
+          "sha256": "d2edd68462e00b13fa1979e5c4c2123e9c0bc9e990356bbe51f307e1e289c85c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8453292
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/dbx-mysql-debugger/1.0.1/dbx-mysql-debugger-1.0.1-windows-x64.dbxp",
+          "sha256": "4966402a4c55779d3b22189377791d4ed8b3f277a72a81e45b49eeeef06d167f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8434431
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "MySQL 存过调试器",
+      "description": "跨平台 MySQL / MariaDB 专业调试器，支持存储过程、函数、触发器、定时事件与独立 SQL 脚本：全套单步、条件/命中/日志/变量变更断点、外部调用监听（Attach）、临时表与 @@session.* 实时求值预览、可视化 EXPLAIN 计划树与性能对比、调用层次与 AI 诊断。"
+    }
+  }
+}
