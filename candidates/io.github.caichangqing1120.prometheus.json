@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.caichangqing1120.prometheus",
+  "publisher": "caichangqing1120",
+  "version": "0.2.3",
+  "name": "Prometheus",
+  "description": "Read-only PromQL editor, targets, alerts, rules and runtime status in a DBX workbench.",
+  "icon": "https://raw.githubusercontent.com/caichangqing1120/dbx-plugin-prometheus/v0.2.3/assets/plugin.svg",
+  "tags": [
+    "prometheus",
+    "monitoring",
+    "observability"
+  ],
+  "permissions": [],
+  "source": "https://github.com/caichangqing1120/dbx-plugin-prometheus/tree/v0.2.3",
+  "homepage": "https://github.com/caichangqing1120/dbx-plugin-prometheus",
+  "license": "MIT",
+  "releaseNotes": "0.2.3 accepts complete HTTP and HTTPS Prometheus URLs, including Alibaba Cloud endpoints with a workspace and instance path. Connection tests and queries keep the path prefix. HTTPS defaults to port 443 when the URL omits a port.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-arm64.dbxp",
+      "sha256": "28dc7b6ba8220196bff7da35bff9dcfbeb9960ed1a9f38b7666663cbac517b10",
+      "size": 2881551
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-x64.dbxp",
+      "sha256": "9fb42508e7936d72dfcaf4cd1697ccea9b95375cf1f6fdfa17545dbd3801c055",
+      "size": 3121305
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-arm64.dbxp",
+      "sha256": "11a2b8c16ecc45a206357a90a2692400f5ad4c511e9a6594fdcd87a805ca92c5",
+      "size": 2797822
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-x64.dbxp",
+      "sha256": "6194bfd2f114a23b298eb8141c59429b2dc87a1eeaf360a921899105bbc6c11e",
+      "size": 3090846
+    },
+    {
+      "target": "windows-arm64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-arm64.dbxp",
+      "sha256": "2736a1f5dec7ac6dccba91e5782364ede7b7a59e4d50f7ef81d2f4e91f3bd447",
+      "size": 2811114
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/caichangqing1120/dbx-plugin-prometheus/releases/download/v0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-x64.dbxp",
+      "sha256": "1b630327041d232188ab62a431887c6708fcce21f75e88501ba9e11e70a976f3",
+      "size": 3135004
+    }
+  ]
+}
