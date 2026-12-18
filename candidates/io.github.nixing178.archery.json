@@ -20,7 +20,7 @@
   "source": "https://github.com/nixing178/dbx-plugin-archery/tree/v0.2.1",
   "homepage": "https://github.com/nixing178/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.",
+  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.\n\nThe sidecar read-only gate additionally rejects MariaDB executable comments (`/*M! ... */`), PostgreSQL `FOR KEY SHARE` locking reads, session-level lock functions (`GET_LOCK`, `pg_advisory_lock`, `pg_try_advisory_lock`), and `EXPLAIN ANALYZE` with CREATE TABLE AS / CREATE MATERIALIZED VIEW AS (which really executes the DDL in PostgreSQL). Gate false positives are also fixed: read-only string functions like `REPLACE()`, semicolons inside string literals, and parenthesized read-only statements such as `(SELECT 1)`.",
   "localizations": {
     "zh-CN": {
       "name": "Archery 审核查询",
@@ -31,32 +31,32 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-windows-x64.dbxp",
-      "sha256": "2081207582c399391b494150c50460f3de2cd1bc0c74f1efff04cd86b0f1786b",
-      "size": 5412800
+      "sha256": "0f0e7fc7c1a664666adcdd2876c2f21dc05fc2a6dd453fee33a97d689ddd0ba2",
+      "size": 5413316
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-x64.dbxp",
-      "sha256": "87cbcc0578964d6d7b882a90dc1c41cf5f161a289d782242b6e05a7a19c3e416",
-      "size": 5333358
+      "sha256": "d4d64904855d65aa4395cad9bcf6c134c12060e5abd3ea2357ffd6c7fe852751",
+      "size": 5333833
     },
     {
       "target": "darwin-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-arm64.dbxp",
-      "sha256": "b88de96a0842cf4d732d564d10009e7a79e5dc1ce0f1f04adc2f31ff920a7911",
-      "size": 5082045
+      "sha256": "b31b37831c77b2db8c9c6ee6cf421164e4e6397cd147404e45901eede001f60c",
+      "size": 5082803
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-x64.dbxp",
-      "sha256": "ac964bca2c162a3724c0af101d24f0837654e48493d919df06c8ec1fdc19fa16",
-      "size": 5391210
+      "sha256": "c3d747a07adc3b89ae7d3685485fbcf5e4edc48c3603f3bae43a8267d9df4fcb",
+      "size": 5392143
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-arm64.dbxp",
-      "sha256": "39e4d0bf46dfedb19131fd8c23e9509851ec490645e982fda06e3c174ae4d0ea",
-      "size": 5061566
+      "sha256": "6db4f2d975ac71999b1fa969e1020ac559a5b39f16fa562cb82edb004dca7210",
+      "size": 5067072
     }
   ]
 }
