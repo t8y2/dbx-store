@@ -15301,18 +15301,67 @@
       "description": "Read-only PromQL editor, targets, alerts, rules and runtime status in a DBX workbench.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/icon.svg",
       "tags": [
         "prometheus",
         "monitoring",
         "observability"
       ],
       "permissions": [],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-prometheus/tree/v0.2.2",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-prometheus/tree/v0.2.3",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-prometheus",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "releasedAt": "2026-12-19T16:46:38.947Z",
+          "releaseNotes": "0.2.3 accepts complete HTTP and HTTPS Prometheus URLs, including Alibaba Cloud endpoints with a workspace and instance path. Connection tests and queries keep the path prefix. HTTPS defaults to port 443 when the URL omits a port.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-arm64.dbxp",
+              "sha256": "83dbf917e8cbf8cf90c923b222c0f2153f56db7531e9cc1ab752372d5cee0310",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2882560
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-x64.dbxp",
+              "sha256": "ed1d0f74f59f1a7fd885b564cdcb56bb3dd94756d294f6544c6bb3dd447c37df",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3122313
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-arm64.dbxp",
+              "sha256": "22f8e8c7c32f658466b0b03dcaaa36c90a6bfffad7e1c4ce841f741c2fd51393",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2798833
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-x64.dbxp",
+              "sha256": "6a43bc2ee4fe5eac648424a6cf220ae7a0b6291fd49b0dc7a8e132e822aacbc2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3091854
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-arm64.dbxp",
+              "sha256": "1c730f69dd00ee9a70bb5c565a8cc300abc9add2784e74895a1124d5d7f22d4e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2812130
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-x64.dbxp",
+              "sha256": "cbcf7fac8aef0436e554585368ff754e46468655710109c5d98aa4cb267a1461",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3136018
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:14:07.870Z",
