@@ -15528,21 +15528,70 @@
     {
       "id": "io.github.caichangqing1120.xxljob",
       "name": "XXL-JOB",
-      "description": "Manage official XXL-JOB Admin 2.3.x and 3.4.x jobs, executors and logs in DBX.",
+      "description": "Manage jobs, executors and logs for official XXL-JOB Admin 2.3.x, 3.0.x and 3.4.x in DBX.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/icon.svg",
       "tags": [
         "xxl-job",
         "scheduler",
         "jobs"
       ],
       "permissions": [],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.2.3",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.3.0",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-xxl-job",
       "license": "MIT",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "releasedAt": "2026-12-19T16:46:55.999Z",
+          "releaseNotes": "0.3.0 adds an XXL-JOB Admin 3.0.x profile for the official 3.0.0 API. It supplies required list filters to prevent HTTP 400 errors and reads logs by ID. Leave the application path blank for the selected version's default. The workbench now shows the installed plugin version.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-darwin-arm64.dbxp",
+              "sha256": "ecea53a4ac99486b13ee803ec0787803faea1cfc9cc0ecb1151a62539105380e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2752738
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-darwin-x64.dbxp",
+              "sha256": "b512936dc0dec3d3ae19d2a9939919193d5f011313f71c55eba48ed7b8c6ef35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2981185
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-linux-arm64.dbxp",
+              "sha256": "16cd3433fd058cace21f355db80f22296dfd67925737fa100fc6dd3fb70e0a07",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2668210
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-linux-x64.dbxp",
+              "sha256": "829916af8542b771dba0e5e4b9631e1918e46a0c8b30021c89ebc16864cad4e3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2950273
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-windows-arm64.dbxp",
+              "sha256": "06589d3f6e31c46b24ed2f81811ffbf7da8a33cd3d17fa82b750f12dbffde856",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2684135
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-windows-x64.dbxp",
+              "sha256": "8ba9b4dc6c474c5fa861db04ec6a9f91e7449adc85bd8d851813e6775bfe2225",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2996226
+            }
+          ]
+        },
         {
           "version": "0.2.3",
           "releasedAt": "2026-12-15T18:01:56.161Z",
@@ -15694,15 +15743,15 @@
       "localizations": {
         "zh-CN": {
           "name": "XXL-JOB",
-          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x 与 3.4.x 的任务、执行器和日志。"
+          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x、3.0.x 和 3.4.x 的任务、执行器和日志。"
         },
         "zh": {
           "name": "XXL-JOB",
-          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x 与 3.4.x 的任务、执行器和日志。"
+          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x、3.0.x 和 3.4.x 的任务、执行器和日志。"
         },
         "en": {
           "name": "XXL-JOB",
-          "description": "Manage official XXL-JOB Admin 2.3.x and 3.4.x jobs, executors and logs in DBX."
+          "description": "Manage jobs, executors and logs for official XXL-JOB Admin 2.3.x, 3.0.x and 3.4.x in DBX."
         }
       }
     },
