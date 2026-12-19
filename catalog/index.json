@@ -4809,7 +4809,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
+      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.2",
       "homepage": "https://github.com/huangqiang008/dbx-object-storage",
       "license": "MIT",
       "latestVersion": "1.6.2",
@@ -18355,7 +18355,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -18368,11 +18368,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.14.1",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.15.0",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.14.1",
+      "latestVersion": "0.15.0",
       "versions": [
+        {
+          "version": "0.15.0",
+          "releasedAt": "2026-12-19T16:45:26.050Z",
+          "releaseNotes": "Adds task favorites: star jobs from the list, job detail or the Favorites page; group favorites by view with two-level drag reordering (pointer events), fuzzy name search and collapsible groups. Build directly from the Favorites page (inline parameter dialog for parameterized jobs). Removing a favorite now requires in-app confirmation. Favorites are stored per connection in sidecar storage and work offline.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-darwin-arm64.dbxp",
+              "sha256": "405d4c83ce0d5e5b16e0b1a5fbb85646cec251967f8ae971bed3dbd8d0fc8573",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5025063
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-darwin-x64.dbxp",
+              "sha256": "1ed904b8fa0a81d2ead042e5dfd5615f61c8dac43b5e5b1950907f6e5b05944f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5279655
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-linux-arm64.dbxp",
+              "sha256": "b5e5a4bb2090a2f5171c10cdfe7a680bd6ad76fc9b102ef33829769c5409ffe2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5009248
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-linux-x64.dbxp",
+              "sha256": "d21277b4a9d1dbd9c80f0f16233902a7f3257ee77d0ee38988d5e513a6c97944",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5345037
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-windows-x64.dbxp",
+              "sha256": "8e08374bf8028ef4e6b3adda533cc1a10ae3bbadf28417640331c4e4025349f9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5387743
+            }
+          ]
+        },
         {
           "version": "0.14.1",
           "releasedAt": "2026-12-17T12:17:36.345Z",
@@ -22914,7 +22956,7 @@
         "mcp"
       ],
       "permissions": [],
-      "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.2",
+      "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.3",
       "homepage": "https://github.com/wuyunkang/dbx-snailjob",
       "license": "MIT",
       "latestVersion": "0.2.3",
@@ -23002,7 +23044,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.11",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
       "latestVersion": "0.1.11",

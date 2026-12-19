@@ -19,7 +19,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
+  "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.2",
   "homepage": "https://github.com/huangqiang008/dbx-object-storage",
   "license": "MIT",
   "latestVersion": "1.6.2",
