@@ -11,20 +11,18 @@
     "s3",
     "minio",
     "object-storage",
-    "browser",
-    "mcp",
-    "ai-tools"
+    "browser"
   ],
   "permissions": [
-    "host.workbench",
-    "host.storage",
     "host.events",
-    "host.filesystem"
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
   ],
-  "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
+  "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.2",
   "homepage": "https://github.com/huangqiang008/dbx-object-storage",
   "license": "MIT",
-  "latestVersion": "1.6.0",
+  "latestVersion": "1.6.2",
   "versions": [
     {
       "version": "0.4.0",
@@ -156,6 +154,27 @@
           "sha256": "cb681b384d526a341c9d14b0edba24199d2e075ebf1083797b5ceb87b052d960",
           "signingKeyId": "dbx-store-release-2026",
           "size": 8483305
+        }
+      ]
+    },
+    {
+      "version": "1.6.2",
+      "releasedAt": "2026-12-19T16:46:47.455Z",
+      "releaseNotes": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, R2, COS...). Driver abstraction, large-directory pagination, chunked upload, presigned sharing, file preview, multi-select batch delete/download.\n\nDisclaimer: this is an independent third-party plugin. It is not affiliated with, endorsed, authorized or sponsored by any of the storage vendors named above; vendor and service names are used solely to indicate protocol compatibility and remain the property of their respective owners. Credentials are used only between your machine and your own storage service and are never sent to third parties; the Secret is stored in plaintext on this machine only if you explicitly opt in. Presigned links grant access to anyone holding them until they expire.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.2/com.object.browser-1.6.2-darwin-arm64.dbxp",
+          "sha256": "7b2153ee1add124902bf1de676bee23a073e831e93e145e71b280d8c46d18ed1",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8006495
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.2/com.object.browser-1.6.2-windows-x64.dbxp",
+          "sha256": "243c8a52ad4de1fe33dfaf5f50476b58cca3759a90b2708a0a57eec008665eeb",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8497227
         }
       ]
     }

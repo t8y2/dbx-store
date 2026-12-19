@@ -4794,28 +4794,47 @@
       "description": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, AWS S3, R2, COS, OBS, B2...). Server-side pagination with list virtualization, chunked upload, presigned URL sharing, file preview, multi-select batch operations, connection-level object prefix, and MCP tools for AI agents.",
       "publisher": "huangqiang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.6.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.object.browser/1.6.2/icon.svg",
       "tags": [
         "storage",
         "oss",
         "s3",
         "minio",
         "object-storage",
-        "browser",
-        "mcp",
-        "ai-tools"
+        "browser"
       ],
       "permissions": [
-        "host.workbench",
-        "host.storage",
         "host.events",
-        "host.filesystem"
+        "host.filesystem",
+        "host.storage",
+        "host.workbench"
       ],
-      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.0",
+      "source": "https://github.com/huangqiang008/dbx-object-storage/tree/v1.6.2",
       "homepage": "https://github.com/huangqiang008/dbx-object-storage",
       "license": "MIT",
-      "latestVersion": "1.6.0",
+      "latestVersion": "1.6.2",
       "versions": [
+        {
+          "version": "1.6.2",
+          "releasedAt": "2026-12-19T16:46:47.455Z",
+          "releaseNotes": "Generic object storage browser for Alibaba Cloud OSS and S3-compatible services (MinIO, R2, COS...). Driver abstraction, large-directory pagination, chunked upload, presigned sharing, file preview, multi-select batch delete/download.\n\nDisclaimer: this is an independent third-party plugin. It is not affiliated with, endorsed, authorized or sponsored by any of the storage vendors named above; vendor and service names are used solely to indicate protocol compatibility and remain the property of their respective owners. Credentials are used only between your machine and your own storage service and are never sent to third parties; the Secret is stored in plaintext on this machine only if you explicitly opt in. Presigned links grant access to anyone holding them until they expire.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.2/com.object.browser-1.6.2-darwin-arm64.dbxp",
+              "sha256": "7b2153ee1add124902bf1de676bee23a073e831e93e145e71b280d8c46d18ed1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8006495
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.object.browser/1.6.2/com.object.browser-1.6.2-windows-x64.dbxp",
+              "sha256": "243c8a52ad4de1fe33dfaf5f50476b58cca3759a90b2708a0a57eec008665eeb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8497227
+            }
+          ]
+        },
         {
           "version": "1.6.0",
           "releasedAt": "2026-12-03T08:19:10.770Z",
@@ -11630,7 +11649,7 @@
       "description": "Notepad--: open documents by drag & drop or Ctrl+V, with syntax highlighting and a polished UI. A fork of yuwenGueen/dbx-code-editor.",
       "publisher": "guanzhuang777",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.5/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/icon.svg",
       "tags": [
         "developer-tools",
         "editor",
@@ -11640,11 +11659,53 @@
         "host.storage",
         "host.ai"
       ],
-      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.5",
+      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.6",
       "homepage": "https://github.com/guanzhuang777/dbx-notepad",
       "license": "Apache-2.0",
-      "latestVersion": "0.10.5",
+      "latestVersion": "0.10.6",
       "versions": [
+        {
+          "version": "0.10.6",
+          "releasedAt": "2026-12-19T16:47:05.028Z",
+          "releaseNotes": "v0.10.6\n- 修复数百万字的大文件拖入后按 ⌘S 提示「Plugin bridge request is too large」：写回原文件现在会自动拆成分块请求，再在本地 sidecar 合并并原子替换。\n- 拖入文件保存到项目或另存为时，大内容也改为先创建文件、再分块写入，避免 workspace/create 单条请求超过插件桥接限制。\n- 超过临时草稿容量的大文件不再发送完整 draft/save 快照，避免左下角误报「临时随笔保存失败」；状态栏会明确显示已跳过临时快照。\n- 拖入文件写回改为临时文件落盘后原子重命名，保存中断时更不容易留下写坏的原文件。\n\nEnglish\n- Fixed \"Plugin bridge request is too large\" when pressing ⌘S on a dropped file with millions of characters: writing back to the original path is now split into chunk requests and atomically committed by the local sidecar.\n- When a dropped large file is saved into a project or via Save As, the app now creates the file first and writes the content in chunks, so a single workspace/create request can no longer exceed the bridge limit.\n- Large files beyond the temporary draft limit no longer send a full draft/save snapshot, preventing the misleading \"Temporary note save failed\" message; the status bar clearly shows that the temporary snapshot was skipped.\n- Dropped-file writes now use a temporary file followed by an atomic rename, reducing the chance of leaving a corrupted original if saving is interrupted.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-darwin-arm64.dbxp",
+              "sha256": "2f2c7c6a49de05e1947e4bc780ae2f229de873981b67461c5f439019387a9c86",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4264871
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-darwin-x64.dbxp",
+              "sha256": "682230ff6f917b11f881c52e534762deb22cdf1cd7941f3e8c5825a5f1519279",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4407332
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-linux-arm64.dbxp",
+              "sha256": "9df012f7f01ec7ed2d488b3c94445e1d03ef1fe626e6fbadc2acffe7fe7c2f53",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4260738
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-linux-x64.dbxp",
+              "sha256": "444599c428d1d782f9ada135d54eefbe289b69e7412e9eb488539175a8e4cde7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4460866
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-windows-x64.dbxp",
+              "sha256": "7fae778e90a3808f7d8490ab2f2a195f331e0b4205fbba1b3c8e76f8e591894f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4493556
+            }
+          ]
+        },
         {
           "version": "0.10.5",
           "releasedAt": "2026-12-17T12:25:03.470Z",
@@ -12403,10 +12464,12 @@
       ],
       "localizations": {
         "zh-CN": {
-          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
+          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。",
+          "name": "终端远程X"
         },
         "zh-TW": {
-          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
+          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。",
+          "name": "终端远程X"
         }
       }
     },
@@ -15299,18 +15362,67 @@
       "description": "Read-only PromQL editor, targets, alerts, rules and runtime status in a DBX workbench.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/icon.svg",
       "tags": [
         "prometheus",
         "monitoring",
         "observability"
       ],
       "permissions": [],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-prometheus/tree/v0.2.2",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-prometheus/tree/v0.2.3",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-prometheus",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "releasedAt": "2026-12-19T16:46:38.947Z",
+          "releaseNotes": "0.2.3 accepts complete HTTP and HTTPS Prometheus URLs, including Alibaba Cloud endpoints with a workspace and instance path. Connection tests and queries keep the path prefix. HTTPS defaults to port 443 when the URL omits a port.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-arm64.dbxp",
+              "sha256": "83dbf917e8cbf8cf90c923b222c0f2153f56db7531e9cc1ab752372d5cee0310",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2882560
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-darwin-x64.dbxp",
+              "sha256": "ed1d0f74f59f1a7fd885b564cdcb56bb3dd94756d294f6544c6bb3dd447c37df",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3122313
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-arm64.dbxp",
+              "sha256": "22f8e8c7c32f658466b0b03dcaaa36c90a6bfffad7e1c4ce841f741c2fd51393",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2798833
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-linux-x64.dbxp",
+              "sha256": "6a43bc2ee4fe5eac648424a6cf220ae7a0b6291fd49b0dc7a8e132e822aacbc2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3091854
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-arm64.dbxp",
+              "sha256": "1c730f69dd00ee9a70bb5c565a8cc300abc9add2784e74895a1124d5d7f22d4e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2812130
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.prometheus/0.2.3/io.github.caichangqing1120.prometheus-0.2.3-windows-x64.dbxp",
+              "sha256": "cbcf7fac8aef0436e554585368ff754e46468655710109c5d98aa4cb267a1461",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3136018
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-10-29T17:14:07.870Z",
@@ -15477,21 +15589,70 @@
     {
       "id": "io.github.caichangqing1120.xxljob",
       "name": "XXL-JOB",
-      "description": "Manage official XXL-JOB Admin 2.3.x and 3.4.x jobs, executors and logs in DBX.",
+      "description": "Manage jobs, executors and logs for official XXL-JOB Admin 2.3.x, 3.0.x and 3.4.x in DBX.",
       "publisher": "caichangqing1120",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.2.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/icon.svg",
       "tags": [
         "xxl-job",
         "scheduler",
         "jobs"
       ],
       "permissions": [],
-      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.2.3",
+      "source": "https://github.com/caichangqing1120/dbx-plugin-xxl-job/tree/v0.3.0",
       "homepage": "https://github.com/caichangqing1120/dbx-plugin-xxl-job",
       "license": "MIT",
-      "latestVersion": "0.2.3",
+      "latestVersion": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "releasedAt": "2026-12-19T16:46:55.999Z",
+          "releaseNotes": "0.3.0 adds an XXL-JOB Admin 3.0.x profile for the official 3.0.0 API. It supplies required list filters to prevent HTTP 400 errors and reads logs by ID. Leave the application path blank for the selected version's default. The workbench now shows the installed plugin version.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-darwin-arm64.dbxp",
+              "sha256": "ecea53a4ac99486b13ee803ec0787803faea1cfc9cc0ecb1151a62539105380e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2752738
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-darwin-x64.dbxp",
+              "sha256": "b512936dc0dec3d3ae19d2a9939919193d5f011313f71c55eba48ed7b8c6ef35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2981185
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-linux-arm64.dbxp",
+              "sha256": "16cd3433fd058cace21f355db80f22296dfd67925737fa100fc6dd3fb70e0a07",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2668210
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-linux-x64.dbxp",
+              "sha256": "829916af8542b771dba0e5e4b9631e1918e46a0c8b30021c89ebc16864cad4e3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2950273
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-windows-arm64.dbxp",
+              "sha256": "06589d3f6e31c46b24ed2f81811ffbf7da8a33cd3d17fa82b750f12dbffde856",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2684135
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.caichangqing1120.xxljob/0.3.0/io.github.caichangqing1120.xxljob-0.3.0-windows-x64.dbxp",
+              "sha256": "8ba9b4dc6c474c5fa861db04ec6a9f91e7449adc85bd8d851813e6775bfe2225",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2996226
+            }
+          ]
+        },
         {
           "version": "0.2.3",
           "releasedAt": "2026-12-15T18:01:56.161Z",
@@ -15643,15 +15804,15 @@
       "localizations": {
         "zh-CN": {
           "name": "XXL-JOB",
-          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x 与 3.4.x 的任务、执行器和日志。"
+          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x、3.0.x 和 3.4.x 的任务、执行器和日志。"
         },
         "zh": {
           "name": "XXL-JOB",
-          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x 与 3.4.x 的任务、执行器和日志。"
+          "description": "在 DBX 中管理官方 XXL-JOB Admin 2.3.x、3.0.x 和 3.4.x 的任务、执行器和日志。"
         },
         "en": {
           "name": "XXL-JOB",
-          "description": "Manage official XXL-JOB Admin 2.3.x and 3.4.x jobs, executors and logs in DBX."
+          "description": "Manage jobs, executors and logs for official XXL-JOB Admin 2.3.x, 3.0.x and 3.4.x in DBX."
         }
       }
     },
@@ -16345,7 +16506,7 @@
       "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser. Browse buckets and folders with a directory tree, breadcrumbs, and prefix search, and list objects with sizes and local-timezone timestamps. Upload single files, entire folders, drag-and-drop batches, and clipboard images saved as screenshots, with same-name conflict strategies, a concurrent upload queue, and multipart upload for large files that keeps running while you browse or cancel. Download single objects or package whole folders as ZIP. Preview text, media, and archives in a slide-in details drawer with one-click copy for file names, relative paths, ETags, and share links. Create folders in place, and manage rename, delete, version history, and read-only bucket info. Share files as 24-hour signed URLs, or as permanent direct links through a bound custom domain or CDN. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, UFile, Ceph, and other S3-compatible services.",
       "publisher": "hushloop",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -16353,16 +16514,65 @@
         "object-storage"
       ],
       "permissions": [
-        "host.events",
         "host.binary",
         "host.clipboard:read",
+        "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.1",
+      "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.2",
       "homepage": "https://github.com/hushloop/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.5.1",
+      "latestVersion": "0.5.2",
       "versions": [
+        {
+          "version": "0.5.2",
+          "releasedAt": "2026-12-19T16:47:12.977Z",
+          "releaseNotes": "## Changes\n\n- **Preview on a single click**: clicking a file opens the details drawer; folders still enter on double click. Enter now opens the selected row (folders enter, files preview), and a right-click pick no longer pops the drawer.\n- **Richer text previews**: 60 recognized extensions (up from 25) - Dockerfiles, Makefiles, YAML/TOML/INI, shell and PowerShell scripts, Terraform/HCL, SQL, protobuf/GraphQL, diffs and more - riding the existing preview pipeline with no new dependencies.\n- **Fixed: typed paths on bucket-pinned connections** now canonicalize to the listing form, repairing breadcrumbs losing a level, tree expansion failures, wrong-folder jumps and the missing post-upload folder refresh. Upload targets emit the same canonical form, and the refresh compares decoded URIs so special-character folder names can never bypass it.\n- **Fixed: silent overwrite on flaky existence checks** - rename now treats only a definitive 404 as \"target absent\"; 403/5xx/network errors fail the operation instead of reading as \"nothing there\".\n- **Faster recursive deletes**: bulk delete API (1000 keys per request) with automatic fallback to per-object removal on endpoints without it; directory renames and recursive deletes get a 15-minute budget while single-object operations keep the standard 30 s.\n- **Pending upload rows are cancellable** (per-row abort controller created at enqueue time).\n- **Fixed: custom domain shorthand** - a bare hostname now auto-completes `https://`, matching the endpoint field behavior.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-darwin-arm64.dbxp",
+              "sha256": "32a0b368dd5833aef30261a3c879c43baad35b669b0c79218d84ce61f0e7a2d5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6513051
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-darwin-x64.dbxp",
+              "sha256": "6952f044fb0e3bf4ad56ef36c1eadc25efc0a47f8bff6862d15bad99d4c7e8d2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6867373
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-linux-arm64.dbxp",
+              "sha256": "63e3da894e53db7756f4e389256bc01a1e05729798f099551ec0376e259b13f0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6423977
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-linux-x64.dbxp",
+              "sha256": "04f1cdad911491386845002ec8d1c11f5eddd3d64ba43fc1bcb4c864f1427163",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6879468
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-windows-arm64.dbxp",
+              "sha256": "fed3df1306bfe523dac8c69bf094ac78364debd0638a76634cc05ac14caf710d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6388912
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-windows-x64.dbxp",
+              "sha256": "3ab604ce2d56b2cde2a4d5d7b0748d0a8b53a624c64d38695f3dcfdc7b67f678",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6881808
+            }
+          ]
+        },
         {
           "version": "0.5.1",
           "releasedAt": "2026-12-17T12:23:48.547Z",
@@ -18145,7 +18355,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.14.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -18158,11 +18368,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.14.1",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.15.0",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.14.1",
+      "latestVersion": "0.15.0",
       "versions": [
+        {
+          "version": "0.15.0",
+          "releasedAt": "2026-12-19T16:45:26.050Z",
+          "releaseNotes": "Adds task favorites: star jobs from the list, job detail or the Favorites page; group favorites by view with two-level drag reordering (pointer events), fuzzy name search and collapsible groups. Build directly from the Favorites page (inline parameter dialog for parameterized jobs). Removing a favorite now requires in-app confirmation. Favorites are stored per connection in sidecar storage and work offline.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-darwin-arm64.dbxp",
+              "sha256": "405d4c83ce0d5e5b16e0b1a5fbb85646cec251967f8ae971bed3dbd8d0fc8573",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5025063
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-darwin-x64.dbxp",
+              "sha256": "1ed904b8fa0a81d2ead042e5dfd5615f61c8dac43b5e5b1950907f6e5b05944f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5279655
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-linux-arm64.dbxp",
+              "sha256": "b5e5a4bb2090a2f5171c10cdfe7a680bd6ad76fc9b102ef33829769c5409ffe2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5009248
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-linux-x64.dbxp",
+              "sha256": "d21277b4a9d1dbd9c80f0f16233902a7f3257ee77d0ee38988d5e513a6c97944",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5345037
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/io.github.nixing178.jenkins-0.15.0-windows-x64.dbxp",
+              "sha256": "8e08374bf8028ef4e6b3adda533cc1a10ae3bbadf28417640331c4e4025349f9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5387743
+            }
+          ]
+        },
         {
           "version": "0.14.1",
           "releasedAt": "2026-12-17T12:17:36.345Z",
@@ -18755,18 +19007,32 @@
       "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
       "publisher": "q28",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/icon.svg",
       "tags": [
         "redis",
         "protobuf",
         "decoder"
       ],
       "permissions": [],
-      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.1.0",
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.0",
       "homepage": "https://github.com/Q28/dbx-redis-protobuf",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-19T16:44:54.161Z",
+          "releaseNotes": "Manage multiple schema profiles, convert input formats and copy individual JSON fields. Fix 2 MiB binary input handling and enforce nesting and required-field checks inside Any messages.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/io.github.q28.redis-protobuf-0.2.0-windows-x64.dbxp",
+              "sha256": "323001d853b03ea00be710fa6a117d95f759457a15e104b7b1591bfce4c5b029",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5978240
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-12-09T15:41:07.626Z",
@@ -22681,7 +22947,7 @@
       "description": "Manage SnailJob schedules, workflows, retries and alerts in DBX. Inspect execution logs and monitor nodes from the workbench or through DBX MCP.",
       "publisher": "wuyunkang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/local.snailjob/0.2.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/icon.svg",
       "tags": [
         "snailjob",
         "scheduler",
@@ -22690,11 +22956,53 @@
         "mcp"
       ],
       "permissions": [],
-      "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.2",
+      "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.3",
       "homepage": "https://github.com/wuyunkang/dbx-snailjob",
       "license": "MIT",
-      "latestVersion": "0.2.2",
+      "latestVersion": "0.2.3",
       "versions": [
+        {
+          "version": "0.2.3",
+          "releasedAt": "2026-12-19T16:47:57.064Z",
+          "releaseNotes": "SnailJob 0.2.3 adds Linux and macOS packages for x64 and ARM64 alongside Windows x64. The 64 MCP tools and requested permissions are unchanged.\n\nThe five packages below are unsigned candidates. DBX Store reviews and signs them separately. [Source for v0.2.3](https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.3) · [Build and validation](https://github.com/wuyunkang/dbx-snailjob/actions/runs/50199413316)",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-darwin-arm64.dbxp",
+              "sha256": "8b5159f183120a265117a8f21e2e17305fd76535d52f4be694ce73ab5bd6cf11",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5042694
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-darwin-x64.dbxp",
+              "sha256": "3ff55f7475bbc826902e7f068367edb55e272c98d57fdd3680d64b34654951ec",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5278027
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-linux-arm64.dbxp",
+              "sha256": "9ebc1dad3121a017ab2e67e8adb5151e9337f81225a878cda96e6e2f26b4916b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5055768
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-linux-x64.dbxp",
+              "sha256": "207e628dec4703b2328c16653e7caeb74c8fe30cab579c7163aadfab0f6baac1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5376216
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-windows-x64.dbxp",
+              "sha256": "6c1108308d96a6b53157d9e4d4a5d735d0e97fdb8878ffba4fed05482037aaed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5386190
+            }
+          ]
+        },
         {
           "version": "0.2.2",
           "releasedAt": "2026-12-03T08:48:25.699Z",
@@ -22723,7 +23031,7 @@
       "description": "把一个本地目录当成 DBX 里的笔记库：笔记是真实的 .md 文件，文件夹是真实的子目录，同一份库还能以 mdnotes:// 虚拟文件系统在 DBX 文件浏览器里浏览。支持粘贴/拖入图片、导入已有 .md 与整个文件夹、整库 zip 备份与恢复。",
       "publisher": "miko",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.10/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/icon.svg",
       "tags": [
         "notes",
         "markdown",
@@ -22736,11 +23044,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.10",
+      "source": "https://github.com/mikodream/miko-md-dbx/tree/v0.1.11",
       "homepage": "https://github.com/mikodream/miko-md-dbx#readme",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.10",
+      "latestVersion": "0.1.11",
       "versions": [
+        {
+          "version": "0.1.11",
+          "releasedAt": "2026-12-19T16:45:00.498Z",
+          "releaseNotes": "## MIKO.MD 笔记 0.1.11\n\n真实 Markdown 笔记库的 DBX 插件：笔记是磁盘上的 `.md` 文件，文件夹是真实子目录，同一份库也能以 `mdnotes://vault/` 浏览。\n\n### 版本变更记录\n\n> 变更范围：`v0.1.10..v0.1.11`\n\n### 修复\n\n- **manifest**: use DBX mkdir capability (2b0343f)\n\n### 安装\n\n1. 在 DBX 中打开 **插件中心 → 允许安装未签名开发包**；\n2. 下载下表中对应平台的 `.dbxp` 并安装；\n3. 新建连接，类型选「MIKO.MD 笔记」，填笔记库目录。\n\n### 产物\n\n| 平台 | 文件 | 大小 | SHA-256 |\n| --- | --- | --- | --- |\n| `darwin-arm64` | [`miko.md.notes-0.1.11-darwin-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.11/miko.md.notes-0.1.11-darwin-arm64.dbxp) | 2,491,124 B | `7293714613cad7c3…` |\n| `darwin-x64` | [`miko.md.notes-0.1.11-darwin-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.11/miko.md.notes-0.1.11-darwin-x64.dbxp) | 2,629,237 B | `59f87348a91e9151…` |\n| `linux-arm64` | [`miko.md.notes-0.1.11-linux-arm64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.11/miko.md.notes-0.1.11-linux-arm64.dbxp) | 2,429,201 B | `01e83eb0862b0c22…` |\n| `linux-x64` | [`miko.md.notes-0.1.11-linux-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.11/miko.md.notes-0.1.11-linux-x64.dbxp) | 2,620,283 B | `d760f60ef17e1a36…` |\n| `windows-x64` | [`miko.md.notes-0.1.11-windows-x64.dbxp`](https://github.com/mikodream/miko-md-dbx/releases/download/v0.1.11/miko.md.notes-0.1.11-windows-x64.dbxp) | 2,680,064 B | `a7e3b0f4073ac21f…` |\n\n插件 `miko.md.notes` 0.1.11，publisher `miko`，权限：host.filesystem、host.storage、host.workbench\n\n### 校验\n\n```bash\nsha256sum -c <<'EOF'\n7293714613cad7c344fd4874caaea011b17433dd8f7fdd6a964b8ff5260b40f7  miko.md.notes-0.1.11-darwin-arm64.dbxp\n59f87348a91e9151d2e57de8f58856ffffe1e932a26bdaacd6717098fa1ae603  miko.md.notes-0.1.11-darwin-x64.dbxp\n01e83eb0862b0c22e16013c53705a1b7d68129d5dcb0aed2388e58a0c316b753  miko.md.notes-0.1.11-linux-arm64.dbxp\nd760f60ef17e1a36e55f03c07de8574bd55d303eddd6ef3644e73efd7731994d  miko.md.notes-0.1.11-linux-x64.dbxp\na7e3b0f4073ac21f8fb2545c94292f92c94bec69ae8a312e6931c391f8503afa  miko.md.notes-0.1.11-windows-x64.dbxp\nEOF\n```\n\n### 其它资产\n\n- `release-candidates.json` — 供 dbx-store 同步的产物汇总；\n- `SHA256SUMS` — 全部资产的校验和；\n- `miko.md.notes-0.1.11-release.zip` — 本次发版的完整发布包（含以上全部文件、变更记录与 `RELEASE.json`）。\n\n> 候选包未签名；进入官方商店需由 dbx-store 审核并签 Ed25519。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/miko.md.notes-0.1.11-darwin-arm64.dbxp",
+              "sha256": "b75f5a3dd9ec0330112df70546ce39125676e9eb3ce729091c418b73d0bb0750",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2491945
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/miko.md.notes-0.1.11-darwin-x64.dbxp",
+              "sha256": "10f1783c417dd5a02e2ff20a276460f50625d083c5ab75202b927f257c62eb15",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2630057
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/miko.md.notes-0.1.11-linux-arm64.dbxp",
+              "sha256": "1c1be4dbd3e4dae9d2c2dd6412ca38b06235ccd20997f8e498415ed18ab7cfe0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2430021
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/miko.md.notes-0.1.11-linux-x64.dbxp",
+              "sha256": "e5bec48a48f7b20993db84cd0483a3cbaf3c05c5c8fb51d0f731fcadc630cc09",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2621101
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/miko.md.notes/0.1.11/miko.md.notes-0.1.11-windows-x64.dbxp",
+              "sha256": "8f5aaca1da540b34e0e38657f37b710846bcafbd11fb6e1bb89acf93a703f25e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2680889
+            }
+          ]
+        },
         {
           "version": "0.1.10",
           "releasedAt": "2026-12-11T01:47:21.378Z",

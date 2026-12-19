@@ -4,7 +4,7 @@
   "description": "Manage SnailJob schedules, workflows, retries and alerts in DBX. Inspect execution logs and monitor nodes from the workbench or through DBX MCP.",
   "publisher": "wuyunkang",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/wuyunkang/dbx-snailjob/v0.2.2/assets/snailjob.svg",
+  "icon": "https://raw.githubusercontent.com/wuyunkang/dbx-snailjob/v0.2.3/assets/snailjob.svg",
   "tags": [
     "snailjob",
     "scheduler",
@@ -13,10 +13,10 @@
     "mcp"
   ],
   "permissions": [],
-  "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.2",
+  "source": "https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.3",
   "homepage": "https://github.com/wuyunkang/dbx-snailjob",
   "license": "MIT",
-  "latestVersion": "0.2.2",
+  "latestVersion": "0.2.3",
   "versions": [
     {
       "version": "0.2.2",
@@ -29,6 +29,48 @@
           "sha256": "200b83f0e30ec9cd9fb3fb847be159f6b3c535f63595930068d607a23fa52c62",
           "signingKeyId": "dbx-store-release-2026",
           "size": 6524900
+        }
+      ]
+    },
+    {
+      "version": "0.2.3",
+      "releasedAt": "2026-12-19T16:47:57.064Z",
+      "releaseNotes": "SnailJob 0.2.3 adds Linux and macOS packages for x64 and ARM64 alongside Windows x64. The 64 MCP tools and requested permissions are unchanged.\n\nThe five packages below are unsigned candidates. DBX Store reviews and signs them separately. [Source for v0.2.3](https://github.com/wuyunkang/dbx-snailjob/tree/v0.2.3) · [Build and validation](https://github.com/wuyunkang/dbx-snailjob/actions/runs/50199413316)",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-darwin-arm64.dbxp",
+          "sha256": "8b5159f183120a265117a8f21e2e17305fd76535d52f4be694ce73ab5bd6cf11",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5042694
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-darwin-x64.dbxp",
+          "sha256": "3ff55f7475bbc826902e7f068367edb55e272c98d57fdd3680d64b34654951ec",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5278027
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-linux-arm64.dbxp",
+          "sha256": "9ebc1dad3121a017ab2e67e8adb5151e9337f81225a878cda96e6e2f26b4916b",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5055768
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-linux-x64.dbxp",
+          "sha256": "207e628dec4703b2328c16653e7caeb74c8fe30cab579c7163aadfab0f6baac1",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5376216
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/local.snailjob/0.2.3/local.snailjob-0.2.3-windows-x64.dbxp",
+          "sha256": "6c1108308d96a6b53157d9e4d4a5d735d0e97fdb8878ffba4fed05482037aaed",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5386190
         }
       ]
     }
