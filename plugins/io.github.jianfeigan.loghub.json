@@ -1,0 +1,156 @@
+{
+  "id": "io.github.jianfeigan.loghub",
+  "name": "OpsHub Logs (MCP)",
+  "description": "Connect DBX to OpsHub LogHub: browse datasources and services, search logs and traces, inspect log context and trace details, and expose read-only MCP tools to external AI clients.",
+  "publisher": "jianfeigan",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-loghub/v0.2.0/assets/plugin.svg",
+  "tags": [
+    "opshub",
+    "loghub",
+    "logs",
+    "observability",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "homepage": "https://github.com/JianFeiGan/dbx-plugin-loghub",
+  "license": "Apache-2.0",
+  "latestVersion": "0.2.0",
+  "versions": [
+    {
+      "version": "0.1.8",
+      "releasedAt": "2026-12-08T02:50:35.815Z",
+      "releaseNotes": "0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-darwin-arm64.dbxp",
+          "sha256": "fbef8c0a201084cb78ae5ae6936a29f87704d9a6a053ccead43e38ad185acd70",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4339329
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-darwin-x64.dbxp",
+          "sha256": "abed40c970a6fdcbabf74588c1f82d4d5c1970ff203adf938c9e916a9fa8659a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4559164
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-linux-arm64.dbxp",
+          "sha256": "b19692e9d77d94986bc0c6fda8441260ba9bae27ecd59eb3dc3235a28898533a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4330851
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-linux-x64.dbxp",
+          "sha256": "c73d2ca16b9f6cc408d2782edec7bf2d183af029ff860557b58d19921adee042",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4626300
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.8/io.github.jianfeigan.loghub-0.1.8-windows-x64.dbxp",
+          "sha256": "a14b8dc1ce39b31f7831dd0f3773962da3e81837bb26830fd4a9d3794c726dc4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4619216
+        }
+      ]
+    },
+    {
+      "version": "0.1.9",
+      "releasedAt": "2026-12-09T15:40:08.239Z",
+      "releaseNotes": "0.1.9: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes. 0.1.7: pre-release repository cleanup (internal endpoints and identifiers removed); no functional changes. 0.1.6: 链路追踪服务列表合并最近 15m/1h/24h/7d 四个窗口并去重排序，缓解服务下拉不全；0.1.5: 服务筛选改为带下拉按钮的可搜索组合框（修复 datalist 在 DBX 内无下拉值）；0.1.4: 工作台体验优化（服务选择改为可输入搜索、日志页服务必填提示、链路页支持自定义时间范围、详情支持复制）；0.1.3: 工作台新增链路追踪页签（traces 数据源/服务/操作/最小耗时/时间范围查询，点击查看 span 与关联日志）；0.1.2: 新增 traces 只读 MCP 工具（list_trace_services/search_traces/get_trace/get_trace_logs）；0.1.1: 移除账号密码登录，改为 OIDC Access Token（必填）+ Refresh Token（可选）；连接测试改用 /auth/me，401 与 403 未认证自动刷新；0.1.0: 首个版本，只读支持 OpsHub LogHub 数据源/服务/字段查询、日志检索与单条日志上下文。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-darwin-arm64.dbxp",
+          "sha256": "bd127ccfbd78ca4528de9a11c70779d5e1cecc77116221635c9eb51f10457cab",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4339329
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-darwin-x64.dbxp",
+          "sha256": "f7720ebac5507dd88a7922814adfef4b9b26cd4f5436ed848c1dac432d728190",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4559161
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-linux-arm64.dbxp",
+          "sha256": "675e9816df28febab6d534368c34edf37572f8a545479debc5eebfba716c53a4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4330847
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-linux-x64.dbxp",
+          "sha256": "631f139560d899c2e714a1ce45dfe42a75ca34f157631c4bea2d6c7f9261abed",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4626292
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.1.9/io.github.jianfeigan.loghub-0.1.9-windows-x64.dbxp",
+          "sha256": "3c06dd09ecf097d4a545384b9431b7bd4216344491ed4d7c5fa0fc2bdf0b83a5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4619215
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "releasedAt": "2026-12-17T12:17:29.444Z",
+      "releaseNotes": "0.2.0: 刷新后的 token 落盘到插件数据目录，修复 OpsHub 轮换 refresh_token 后 sidecar 重启仍用旧值导致 401 的问题；重贴 token 时旧记录自动作废。 0.1.9: 商店元数据修复（移除不受支持的 mcpTools 字段，权限对齐 manifest），无功能变更。 0.1.8: README sanitized (internal datasource/service names and environment counts removed); no functional changes. 0.1.7: pre-release repository cleanup (internal endpoints and identifiers removed); no functional changes. 0.1.6: 链路追踪服务列表合并最近 15m/1h/24h/7d 四个窗口并去重排序，缓解服务下拉不全；0.1.5: 服务筛选改为带下拉按钮的可搜索组合框（修复 datalist 在 DBX 内无下拉值）；0.1.4: 工作台体验优化（服务选择改为可输入搜索、日志页服务必填提示、链路页支持自定义时间范围、详情支持复制）；0.1.3: 工作台新增链路追踪页签（traces 数据源/服务/操作/最小耗时/时间范围查询，点击查看 span 与关联日志）；0.1.2: 新增 traces 只读 MCP 工具（list_trace_services/search_traces/get_trace/get_trace_logs）；0.1.1: 移除账号密码登录，改为 OIDC Access Token（必填）+ Refresh Token（可选）；连接测试改用 /auth/me，401 与 403 未认证自动刷新；0.1.0: 首个版本，只读支持 OpsHub LogHub 数据源/服务/字段查询、日志检索与单条日志上下文。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.2.0/io.github.jianfeigan.loghub-0.2.0-darwin-arm64.dbxp",
+          "sha256": "65b3361244dbbf714dbc21b48f802fb36d27c5c45da30e309206ab6bf96649f4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4361917
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.2.0/io.github.jianfeigan.loghub-0.2.0-darwin-x64.dbxp",
+          "sha256": "c7235936925438dd11def3563fe0344dce52066604b15fe456d24bb597371dce",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4581137
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.2.0/io.github.jianfeigan.loghub-0.2.0-linux-arm64.dbxp",
+          "sha256": "fa47c2e332e98aefee4f22f0b911b1652974ffe9c32629158d4b765abb43248a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4344951
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.2.0/io.github.jianfeigan.loghub-0.2.0-linux-x64.dbxp",
+          "sha256": "552d01f7499bc1a81bc98d2be23a2a30e7ca6aca53f149358d18084ea7db38e2",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4644280
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.loghub/0.2.0/io.github.jianfeigan.loghub-0.2.0-windows-x64.dbxp",
+          "sha256": "bd423254463263b9009b1a80b52e5c96ff5914c7a78e07985a2502c306f2ca67",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4655888
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "OpsHub 日志查询 (MCP)",
+      "description": "在 DBX 内连接 OpsHub 日志系统（LogHub），浏览数据源与服务、按关键字与时间范围查询日志，并通过只读 MCP 工具供外部 AI 调用。"
+    }
+  }
+}

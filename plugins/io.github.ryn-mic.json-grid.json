@@ -1,0 +1,44 @@
+{
+  "id": "io.github.ryn-mic.json-grid",
+  "name": "JSON Grid",
+  "description": "Explore and edit JSON as nested grids, DevTools-style trees and source. Copy JSONPath, search, filter and format locally.",
+  "publisher": "ryn-mic",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/Ryn-Mic/dbx-json-grid/v0.2.3/assets/plugin.svg",
+  "tags": [
+    "json",
+    "json-grid",
+    "developer-tools",
+    "formatter"
+  ],
+  "permissions": [
+    "host.clipboard:read",
+    "host.storage"
+  ],
+  "source": "https://github.com/Ryn-Mic/dbx-json-grid/tree/v0.2.3",
+  "homepage": "https://github.com/Ryn-Mic/dbx-json-grid",
+  "license": "MIT",
+  "latestVersion": "0.2.3",
+  "versions": [
+    {
+      "version": "0.2.3",
+      "releasedAt": "2026-11-29T17:56:30.009Z",
+      "releaseNotes": "Align source fold chevrons with line numbers. Simplify object tables to key/value rows, use one-based row numbers for arrays, share header and row-number colors, and remove table caption and summary rows.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/io.github.ryn-mic.json-grid/0.2.3/io.github.ryn-mic.json-grid-0.2.3-universal.dbxp",
+          "sha256": "e3732f6c80a38c1f5610b5c55a483ed29d1d197bc1fa6aff22dce64f93d25685",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 244954
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "JSON Grid",
+      "description": "将 JSON 转为可编辑嵌套网格与 DevTools 风格树形，支持路径复制、搜索筛选、格式化和撤销；数据在本地处理。"
+    }
+  }
+}

@@ -58,13 +58,21 @@ report_validation_failure() {
   echo "::warning title=Candidate validation failed for ${description}::candidate validation failed for ${description}: ${message}"
 }
 
-while IFS=$'\t' read -r repository tag release_url candidates_url metadata_url; do
+while IFS=$'\t' read -r repository tag release_url candidates_url metadata_url plan_index; do
   [ -n "$repository" ] || continue
+  # The release body is passed through a file because it is free-form text.
+  node -e '
+    const fs = require("node:fs");
+    const plan = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+    const releaseBody = plan[Number(process.argv[2])]?.releaseBody;
+    fs.writeFileSync("/tmp/plugin-release-body.md", typeof releaseBody === "string" ? releaseBody : "");
+  ' "$releases_file" "$plan_index"
   node scripts/sync-release-candidate.mjs \
     --repository "$repository" \
     --tag "$tag" \
     --release-candidates-url "$candidates_url" \
     --metadata-url "$metadata_url" \
+    --release-notes-file /tmp/plugin-release-body.md \
     --output /tmp/plugin-candidate.json \
     || { echo "::warning::skipping ${repository}@${tag}: candidate processing failed"; continue; }
   if ! read -r plugin_id plugin_version < <(node -e '
@@ -107,6 +115,7 @@ while IFS=$'\t' read -r repository tag release_url candidates_url metadata_url; 
     --tag "$tag" \
     --release-candidates-url "$candidates_url" \
     --metadata-url "$metadata_url" \
+    --release-notes-file /tmp/plugin-release-body.md \
     --output "candidates/${plugin_id}.json"; then
     echo "::warning::skipping ${repository}@${tag}: candidate writing failed"
     restore_candidate "candidates/${plugin_id}.json"
@@ -141,7 +150,8 @@ EOF
   fi
 done < <(node -e '
   const fs = require("node:fs");
-  for (const release of JSON.parse(fs.readFileSync(process.argv[1], "utf8"))) {
-    console.log([release.repository, release.tag, release.releaseUrl, release.releaseCandidatesUrl, release.metadataUrl].join("\t"));
-  }
+  const plan = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+  plan.forEach((release, index) => {
+    console.log([release.repository, release.tag, release.releaseUrl, release.releaseCandidatesUrl, release.metadataUrl, index].join("\t"));
+  });
 ' "$releases_file")
