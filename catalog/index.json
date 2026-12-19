@@ -16464,7 +16464,7 @@
       "description": "S3-compatible object storage browser for DBX, a community fork of S3 Browser. Browse buckets and folders with a directory tree, breadcrumbs, and prefix search, and list objects with sizes and local-timezone timestamps. Upload single files, entire folders, drag-and-drop batches, and clipboard images saved as screenshots, with same-name conflict strategies, a concurrent upload queue, and multipart upload for large files that keeps running while you browse or cancel. Download single objects or package whole folders as ZIP. Preview text, media, and archives in a slide-in details drawer with one-click copy for file names, relative paths, ETags, and share links. Create folders in place, and manage rename, delete, version history, and read-only bucket info. Share files as 24-hour signed URLs, or as permanent direct links through a bound custom domain or CDN. Works with AWS S3, Aliyun OSS, Tencent COS, Cloudflare R2, MinIO, UFile, Ceph, and other S3-compatible services.",
       "publisher": "hushloop",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/icon.svg",
       "tags": [
         "s3",
         "storage",
@@ -16472,16 +16472,65 @@
         "object-storage"
       ],
       "permissions": [
-        "host.events",
         "host.binary",
         "host.clipboard:read",
+        "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.1",
+      "source": "https://github.com/hushloop/dbx-plugin-s3plus/tree/v0.5.2",
       "homepage": "https://github.com/hushloop/dbx-plugin-s3plus",
       "license": "Apache-2.0",
-      "latestVersion": "0.5.1",
+      "latestVersion": "0.5.2",
       "versions": [
+        {
+          "version": "0.5.2",
+          "releasedAt": "2026-12-19T16:47:12.977Z",
+          "releaseNotes": "## Changes\n\n- **Preview on a single click**: clicking a file opens the details drawer; folders still enter on double click. Enter now opens the selected row (folders enter, files preview), and a right-click pick no longer pops the drawer.\n- **Richer text previews**: 60 recognized extensions (up from 25) - Dockerfiles, Makefiles, YAML/TOML/INI, shell and PowerShell scripts, Terraform/HCL, SQL, protobuf/GraphQL, diffs and more - riding the existing preview pipeline with no new dependencies.\n- **Fixed: typed paths on bucket-pinned connections** now canonicalize to the listing form, repairing breadcrumbs losing a level, tree expansion failures, wrong-folder jumps and the missing post-upload folder refresh. Upload targets emit the same canonical form, and the refresh compares decoded URIs so special-character folder names can never bypass it.\n- **Fixed: silent overwrite on flaky existence checks** - rename now treats only a definitive 404 as \"target absent\"; 403/5xx/network errors fail the operation instead of reading as \"nothing there\".\n- **Faster recursive deletes**: bulk delete API (1000 keys per request) with automatic fallback to per-object removal on endpoints without it; directory renames and recursive deletes get a 15-minute budget while single-object operations keep the standard 30 s.\n- **Pending upload rows are cancellable** (per-row abort controller created at enqueue time).\n- **Fixed: custom domain shorthand** - a bare hostname now auto-completes `https://`, matching the endpoint field behavior.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-darwin-arm64.dbxp",
+              "sha256": "32a0b368dd5833aef30261a3c879c43baad35b669b0c79218d84ce61f0e7a2d5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6513051
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-darwin-x64.dbxp",
+              "sha256": "6952f044fb0e3bf4ad56ef36c1eadc25efc0a47f8bff6862d15bad99d4c7e8d2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6867373
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-linux-arm64.dbxp",
+              "sha256": "63e3da894e53db7756f4e389256bc01a1e05729798f099551ec0376e259b13f0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6423977
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-linux-x64.dbxp",
+              "sha256": "04f1cdad911491386845002ec8d1c11f5eddd3d64ba43fc1bcb4c864f1427163",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6879468
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-windows-arm64.dbxp",
+              "sha256": "fed3df1306bfe523dac8c69bf094ac78364debd0638a76634cc05ac14caf710d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6388912
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.hushloop.s3plus/0.5.2/io.github.hushloop.s3plus-0.5.2-windows-x64.dbxp",
+              "sha256": "3ab604ce2d56b2cde2a4d5d7b0748d0a8b53a624c64d38695f3dcfdc7b67f678",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6881808
+            }
+          ]
+        },
         {
           "version": "0.5.1",
           "releasedAt": "2026-12-17T12:23:48.547Z",
