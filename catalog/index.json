@@ -6525,6 +6525,42 @@
       }
     },
     {
+      "id": "com.zhenzk.prototype-studio",
+      "name": "Prototype Studio",
+      "description": "Build clickable list, form and detail prototypes with mock records, optional AI generation and offline HTML export.",
+      "publisher": "zhenzk",
+      "verified": false,
+      "icon": "",
+      "tags": [],
+      "permissions": [],
+      "source": "https://github.com/zhenzk/dbx-prototype-studio/tree/v0.1.0",
+      "homepage": "https://github.com/zhenzk/dbx-prototype-studio",
+      "license": "MIT",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-19T17:10:09.105Z",
+          "releaseNotes": "",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhenzk.prototype-studio/0.1.0/com.zhenzk.prototype-studio-0.1.0-windows-x64.dbxp",
+              "sha256": "5eb959f00bc225c81af4b6a09b2904dc5e0d19c06f9655ae795ad11d61d9cb5d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5047002
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "原型工作室",
+          "description": "用虚构需求和模拟数据搭建交互原型。仅在确认后由本机后端调用已配置的模型。"
+        }
+      }
+    },
+    {
       "id": "com.zhjfs.activemq",
       "name": "ActiveMQ Console",
       "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
