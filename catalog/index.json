@@ -18757,18 +18757,32 @@
       "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
       "publisher": "q28",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/icon.svg",
       "tags": [
         "redis",
         "protobuf",
         "decoder"
       ],
       "permissions": [],
-      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.1.0",
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.0",
       "homepage": "https://github.com/Q28/dbx-redis-protobuf",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-19T16:44:54.161Z",
+          "releaseNotes": "Manage multiple schema profiles, convert input formats and copy individual JSON fields. Fix 2 MiB binary input handling and enforce nesting and required-field checks inside Any messages.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/io.github.q28.redis-protobuf-0.2.0-windows-x64.dbxp",
+              "sha256": "323001d853b03ea00be710fa6a117d95f759457a15e104b7b1591bfce4c5b029",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5978240
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-12-09T15:41:07.626Z",
