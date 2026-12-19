@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhenzk.prototype-studio",
+  "publisher": "zhenzk",
+  "version": "0.1.0",
+  "name": "Prototype Studio",
+  "description": "Build clickable list, form and detail prototypes with mock records, optional AI generation and offline HTML export.",
+  "localizations": {
+    "zh-CN": {
+      "name": "原型工作室",
+      "description": "用虚构需求和模拟数据搭建交互原型。仅在确认后由本机后端调用已配置的模型。"
+    }
+  },
+  "source": "https://github.com/zhenzk/dbx-prototype-studio/tree/v0.1.0",
+  "homepage": "https://github.com/zhenzk/dbx-prototype-studio",
+  "license": "MIT",
+  "permissions": [],
+  "targets": [
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/zhenzk/dbx-prototype-studio/releases/download/v0.1.0/com.zhenzk.prototype-studio-0.1.0-windows-x64.dbxp",
+      "sha256": "0cd9c70d388daa9ccce8bf82b2dcf194bfa23190f5b0063585350a2eb06d174c",
+      "size": 5046399
+    }
+  ]
+}
