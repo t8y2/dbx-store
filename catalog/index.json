@@ -16411,6 +16411,80 @@
       }
     },
     {
+      "id": "io.github.forthedreamhy.localcse",
+      "name": "Huawei LocalCSE",
+      "description": "Connect to Huawei LocalCSE (ServiceComb ServiceCenter & Kie) to manage microservices, instances, schemas, and configurations with DBX MCP support.",
+      "publisher": "forthedreamhy",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/icon.svg",
+      "tags": [
+        "localcse",
+        "servicecomb",
+        "kie",
+        "microservices",
+        "config-center",
+        "huawei",
+        "mcp"
+      ],
+      "permissions": [
+        "host.storage"
+      ],
+      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.1.0",
+      "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
+      "license": "MIT",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2026-12-19T17:02:15.792Z",
+          "releaseNotes": "Initial release with ServiceCenter v4 microservices/instances governance, Kie v1 config editor (YAML highlight, indent guides, pre-save diff, timeline rollback), and 16 DBX MCP tools. / 首个版本：支持 ServiceCenter v4 微服务与实例治理、Kie v1 配置中心（YAML 高亮、缩进参考线、保存前 Diff、历史时间轴回滚）及 16 个 DBX MCP 工具。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/io.github.forthedreamhy.localcse-0.1.0-darwin-arm64.dbxp",
+              "sha256": "1cb733cfdd4d64a4b22f7c7268b25437b91d8d3037707b116159d85e7c13f488",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4226750
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/io.github.forthedreamhy.localcse-0.1.0-darwin-x64.dbxp",
+              "sha256": "33ca366eabec5b462281fa0b1dca9c0ea1e15654f0a813657c08bd8418a6ae89",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4443212
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/io.github.forthedreamhy.localcse-0.1.0-linux-arm64.dbxp",
+              "sha256": "33c1f8c11bf27e56870b459a2461bb28b4de1796efb798a409081d5ea027d7a7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4219268
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/io.github.forthedreamhy.localcse-0.1.0-linux-x64.dbxp",
+              "sha256": "5d7290d66ec4ac43e7e005daf7fccaecaca86e65276373da1be7d50049543ffb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4508616
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/io.github.forthedreamhy.localcse-0.1.0-windows-x64.dbxp",
+              "sha256": "7b14bb0fdffb1e80fd647bd00fa3b80fa4d1773c203073e2d7b5681954bc613d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4501332
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "华为 LocalCSE",
+          "description": "连接华为 LocalCSE（ServiceComb ServiceCenter 与 Kie 配置中心），可视化管理微服务、实例、契约和配置文件，支持 YAML 缩进提示与历史 Diff 回滚，并原生支持 DBX MCP 工具。"
+        }
+      }
+    },
+    {
       "id": "io.github.fwrq41251.cosmosdb",
       "name": "Cosmos DB NoSQL",
       "description": "Query and edit Azure Cosmos DB for NoSQL documents with partition-aware queries, JSON and field editors, and conditional single-document writes.",
