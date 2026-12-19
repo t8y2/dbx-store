@@ -11630,7 +11630,7 @@
       "description": "Notepad--: open documents by drag & drop or Ctrl+V, with syntax highlighting and a polished UI. A fork of yuwenGueen/dbx-code-editor.",
       "publisher": "guanzhuang777",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.5/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/icon.svg",
       "tags": [
         "developer-tools",
         "editor",
@@ -11640,11 +11640,53 @@
         "host.storage",
         "host.ai"
       ],
-      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.5",
+      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.6",
       "homepage": "https://github.com/guanzhuang777/dbx-notepad",
       "license": "Apache-2.0",
-      "latestVersion": "0.10.5",
+      "latestVersion": "0.10.6",
       "versions": [
+        {
+          "version": "0.10.6",
+          "releasedAt": "2026-12-19T16:47:05.028Z",
+          "releaseNotes": "v0.10.6\n- 修复数百万字的大文件拖入后按 ⌘S 提示「Plugin bridge request is too large」：写回原文件现在会自动拆成分块请求，再在本地 sidecar 合并并原子替换。\n- 拖入文件保存到项目或另存为时，大内容也改为先创建文件、再分块写入，避免 workspace/create 单条请求超过插件桥接限制。\n- 超过临时草稿容量的大文件不再发送完整 draft/save 快照，避免左下角误报「临时随笔保存失败」；状态栏会明确显示已跳过临时快照。\n- 拖入文件写回改为临时文件落盘后原子重命名，保存中断时更不容易留下写坏的原文件。\n\nEnglish\n- Fixed \"Plugin bridge request is too large\" when pressing ⌘S on a dropped file with millions of characters: writing back to the original path is now split into chunk requests and atomically committed by the local sidecar.\n- When a dropped large file is saved into a project or via Save As, the app now creates the file first and writes the content in chunks, so a single workspace/create request can no longer exceed the bridge limit.\n- Large files beyond the temporary draft limit no longer send a full draft/save snapshot, preventing the misleading \"Temporary note save failed\" message; the status bar clearly shows that the temporary snapshot was skipped.\n- Dropped-file writes now use a temporary file followed by an atomic rename, reducing the chance of leaving a corrupted original if saving is interrupted.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-darwin-arm64.dbxp",
+              "sha256": "2f2c7c6a49de05e1947e4bc780ae2f229de873981b67461c5f439019387a9c86",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4264871
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-darwin-x64.dbxp",
+              "sha256": "682230ff6f917b11f881c52e534762deb22cdf1cd7941f3e8c5825a5f1519279",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4407332
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-linux-arm64.dbxp",
+              "sha256": "9df012f7f01ec7ed2d488b3c94445e1d03ef1fe626e6fbadc2acffe7fe7c2f53",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4260738
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-linux-x64.dbxp",
+              "sha256": "444599c428d1d782f9ada135d54eefbe289b69e7412e9eb488539175a8e4cde7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4460866
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/io.dbx.notepad-0.10.6-windows-x64.dbxp",
+              "sha256": "7fae778e90a3808f7d8490ab2f2a195f331e0b4205fbba1b3c8e76f8e591894f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4493556
+            }
+          ]
+        },
         {
           "version": "0.10.5",
           "releasedAt": "2026-12-17T12:25:03.470Z",
