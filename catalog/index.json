@@ -6527,17 +6527,31 @@
     {
       "id": "com.zhenzk.prototype-studio",
       "name": "Prototype Studio",
-      "description": "Build clickable list, form and detail prototypes with mock records, optional AI generation and offline HTML export.",
+      "description": "Generate interactive prototypes with optional AI, editable dashboards, workflows, cards, mock data and offline HTML sharing.",
       "publisher": "zhenzk",
       "verified": false,
       "icon": "",
       "tags": [],
       "permissions": [],
-      "source": "https://github.com/zhenzk/dbx-prototype-studio/tree/v0.1.0",
+      "source": "https://github.com/zhenzk/dbx-prototype-studio/tree/v0.2.1",
       "homepage": "https://github.com/zhenzk/dbx-prototype-studio",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2026-12-20T11:52:18.734Z",
+          "releaseNotes": "",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhenzk.prototype-studio/0.2.1/com.zhenzk.prototype-studio-0.2.1-windows-x64.dbxp",
+              "sha256": "a18484da467c5675c5f816478574fe118fcbb94a35adfbcb89e6cfea87ab90c0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5090032
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-12-19T17:10:09.105Z",
@@ -6556,7 +6570,7 @@
       "localizations": {
         "zh-CN": {
           "name": "原型工作室",
-          "description": "用虚构需求和模拟数据搭建交互原型。仅在确认后由本机后端调用已配置的模型。"
+          "description": "在 DBX 内配置模型，用虚构需求生成可点击的原型。支持首页、流程看板、卡片与表格，可编辑布局并导出离线网页。"
         }
       }
     },
