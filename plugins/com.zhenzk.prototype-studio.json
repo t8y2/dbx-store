@@ -29,7 +29,7 @@
     {
       "version": "0.2.1",
       "releasedAt": "2026-12-20T11:52:18.734Z",
-      "releaseNotes": "",
+      "releaseNotes": "在 DBX 内配置兼容模型，输入虚构需求即可生成带首页、人员、业务流程和报表的交互原型。新增风格、导航、看板、展柜和卡片编辑，支持 JSON 保存和离线 HTML 分享。模型密钥仅用于当前会话。",
       "artifacts": [
         {
           "target": "windows-x64",

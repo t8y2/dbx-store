@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-ssh",
+  "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.23",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
   "license": "MIT",
   "latestVersion": "0.7.23",
@@ -1288,7 +1288,7 @@
     {
       "version": "0.7.23",
       "releasedAt": "2026-12-20T11:53:33.320Z",
-      "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+      "releaseNotes": "正式版，汇总 0.7.23-beta.1：sz/ZMODEM 大文件下载修复（宿主插件桥 2 MiB 上限适配）· Windows CI 回归作业编译修复。\n\n## 🛠️ 修复（beta.1）\n\n- **sz/ZMODEM 下载大文件报 \"Plugin bridge request is too large\"（#361）**：宿主插件桥对插件所有请求的 params JSON 有 2 MiB 上限，0.7.22 的分块落盘按 8 MiB 假设设计——每片 2 MiB 原始字节 base64 后约 2.67 MB，实机宿主上第一片即被拒绝，大文件 sz/tsz 必然失败。现在单次落盘与分片阈值都降为 1 MiB（base64 后约 1.33 MB，留足余量），sz 与 trzsz 共用的落盘通道一并修复，并新增 2 MiB 预算回归单测防再犯。\n- **Windows CI 回归作业编译失败**：GPU collector 的 deadline 实测用例依赖 POSIX `sh` 与 `std::os::unix`，此前未按平台门控，Windows 作业在 `cargo test` 编译期即失败。现按仓库既有惯例加 `#[cfg(unix)]` 门控；不影响任何平台产物。\n\n---\n\n**验证**：沿用 beta.1 验证结论——`vue-tsc --noEmit`、前端 356 文件 / 3624 用例（含新增 2 MiB 预算回归用例）通过；后端 1830 用例通过（0 failed / 1 ignored），`cargo clippy -D warnings`、`cargo fmt --check` 通过；`validate_repo.py`、`validate_manifests --tag`、`cargo metadata --locked`、`refresh_structure_allowlist.mjs --check` 全过；beta.1 发布管线五平台构建全绿。本次正式版发布管线跑过 validate 与五平台构建。#361 报告人环境（Windows 11，lrzsz）尚未回报 beta.1 复测结果。\n\n**构建**：本正式版由 `main`（`a4e4b38a` + 版本对齐提交）构建。",
       "artifacts": [
         {
           "target": "darwin-arm64",
