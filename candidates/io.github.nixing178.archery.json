@@ -20,7 +20,7 @@
   "source": "https://github.com/nixing178/dbx-plugin-archery/tree/v0.2.1",
   "homepage": "https://github.com/nixing178/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.\n\nThe sidecar read-only gate additionally rejects MariaDB executable comments (`/*M! ... */`), PostgreSQL `FOR KEY SHARE` locking reads, session-level lock functions (`GET_LOCK`, `pg_advisory_lock`, `pg_try_advisory_lock`), and `EXPLAIN ANALYZE` with CREATE TABLE AS / CREATE MATERIALIZED VIEW AS (which really executes the DDL in PostgreSQL). Gate false positives are also fixed: read-only string functions like `REPLACE()`, semicolons inside string literals, and parenthesized read-only statements such as `(SELECT 1)`.",
+  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.\n\nThe sidecar read-only gate additionally rejects MariaDB executable comments (`/*M! ... */`), PostgreSQL `FOR KEY SHARE` locking reads, session-level lock functions (`GET_LOCK`, `pg_advisory_lock`, `pg_try_advisory_lock`), and `EXPLAIN ANALYZE` with CREATE TABLE AS / CREATE MATERIALIZED VIEW AS (which really executes the DDL in PostgreSQL). Gate false positives are also fixed: read-only string functions like `REPLACE()`, semicolons inside string literals, and parenthesized read-only statements such as `(SELECT 1)`.\n\nThe sidecar SQL gate lexer now follows PostgreSQL standard_conforming_strings=on: ordinary strings only treat '' as an escaped quote (backslashes are literal), only E'...' honors backslash escapes, and $tag$...$tag$ dollar-quoted strings are masked correctly. Session-level lock functions are matched against the raw SQL before masking, covering quoted/dollar-quoted identifiers and shared lock variants. Adds regression tests for all reviewer-reported payloads.",
   "localizations": {
     "zh-CN": {
       "name": "Archery 审核查询",
@@ -31,32 +31,32 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-windows-x64.dbxp",
-      "sha256": "0f0e7fc7c1a664666adcdd2876c2f21dc05fc2a6dd453fee33a97d689ddd0ba2",
-      "size": 5413316
+      "sha256": "a0a6ca48fe1f789e8aa3175d208bbe242303abb4b0ed9f3f03763fbac17cf751",
+      "size": 5417619
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-x64.dbxp",
-      "sha256": "d4d64904855d65aa4395cad9bcf6c134c12060e5abd3ea2357ffd6c7fe852751",
-      "size": 5333833
+      "sha256": "ff6beba466996b5f7971b008fd7c6951dfb298d30b057afa4bc320163e6620a4",
+      "size": 5335975
     },
     {
       "target": "darwin-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-arm64.dbxp",
-      "sha256": "b31b37831c77b2db8c9c6ee6cf421164e4e6397cd147404e45901eede001f60c",
-      "size": 5082803
+      "sha256": "f1045d08963ab27bf1ea99aef5a000df5ff48e1d74874f76a6435a63be4d30ca",
+      "size": 5086125
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-x64.dbxp",
-      "sha256": "c3d747a07adc3b89ae7d3685485fbcf5e4edc48c3603f3bae43a8267d9df4fcb",
-      "size": 5392143
+      "sha256": "d1106a0da2fe154574eca33287582de8f0da7d6c885b3dcc6431315b98b085a8",
+      "size": 5398405
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-arm64.dbxp",
-      "sha256": "6db4f2d975ac71999b1fa969e1020ac559a5b39f16fa562cb82edb004dca7210",
-      "size": 5067072
+      "sha256": "8d468df585a7c783d1edec87627d9e9ad3bcabc1653004e0a4768910e17a6f3c",
+      "size": 5067891
     }
   ]
 }
