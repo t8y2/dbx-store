@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "com.ux168.zentao",
+  "publisher": "ux168",
+  "version": "0.14.10",
+  "name": "禅道 Pro",
+  "description": "在 DBX 内管理禅道 Bug、版本、需求和测试单，按连接配置 AI / MCP 权限。",
+  "icon": "https://raw.githubusercontent.com/shallowdream1997/dbx-mcp/zentao-v0.14.10/zentao/assets/plugin.svg",
+  "tags": ["zentao", "bug-tracking", "project-management", "test-management", "mcp"],
+  "permissions": [
+    "host.workbench",
+    "host.storage",
+    "host.openUrl:https://zentao.ux168.cn",
+    "host.openUrl:http://zentao.ux168.cn"
+  ],
+  "source": "https://github.com/shallowdream1997/dbx-mcp/tree/zentao-v0.14.10/zentao",
+  "homepage": "https://github.com/shallowdream1997/dbx-mcp",
+  "license": "Proprietary",
+  "releaseNotes": "首次提交 DBX 插件商店。提供禅道 Bug、版本、需求和测试单管理能力。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/shallowdream1997/dbx-mcp/releases/download/zentao-v0.14.10/com.ux168.zentao-0.14.10-darwin-arm64.dbxp",
+      "sha256": "7e18aca7883660549bacca8fd77ef84a3b28b49f3baaa909f6a941633a5f209d",
+      "size": 3190558
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/shallowdream1997/dbx-mcp/releases/download/zentao-v0.14.10/com.ux168.zentao-0.14.10-windows-x64.dbxp",
+      "sha256": "86926a232e12b9e3a34103f335bdeb4c41461dbd749476a8a4a5571ba542ac3f",
+      "size": 3493459
+    }
+  ]
+}
