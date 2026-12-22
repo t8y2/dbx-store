@@ -405,6 +405,11 @@
       "repository": "forthedreamhy/dbx-plugin-localcse",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "nmgwr/dbx_plugin_projectManager",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
