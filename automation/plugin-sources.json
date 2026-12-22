@@ -405,6 +405,11 @@
       "repository": "forthedreamhy/dbx-plugin-localcse",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "YankJun/dbx-plugin-yank-api",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
