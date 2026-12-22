@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "worachart-jaru.session-browser-sidecar",
-  "publisher": "worachart-jaru",
-  "version": "1.0.0",
+  "id": "boomwj.session-browser-sidecar",
+  "publisher": "boomwj",
+  "version": "1.0.1",
   "name": "Session Browser (Direct Kill Sidecar)",
   "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse with native Windows sidecar for direct Kill/Cancel on direct TCP/HTTP connections.",
-  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.1/assets/plugin.svg",
   "tags": [
     "session-browser",
     "postgres",
@@ -21,16 +21,16 @@
     "host.plans:read",
     "host.storage"
   ],
-  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.0",
+  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.1",
   "homepage": "https://github.com/boomwj/dbx-session-browser",
   "license": "MIT",
   "releaseNotes": "Initial DBX Store release: live Session Browser with native Windows sidecar for direct TCP/HTTP session Kill/Cancel, DPAPI credential storage, SQL syntax highlighting, 4-mode execution plan viewer, and plan export.",
   "targets": [
     {
       "target": "windows-x64",
-      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.0/worachart-jaru.session-browser-sidecar-1.0.0-windows-x64.dbxp",
-      "sha256": "908554773e43879eee4f77dfdb9e48c18addca95114dca6c57e57dbccac6f522",
-      "size": 83179286
+      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.1/boomwj.session-browser-sidecar-1.0.1-windows-x64.dbxp",
+      "sha256": "43559daa1b17a925a798f9f8e20b6fdd403e4fc47f23e9c0c25f9d0c61a16045",
+      "size": 83179255
     }
   ]
 }

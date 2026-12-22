@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "worachart-jaru.session-browser",
-  "publisher": "worachart-jaru",
-  "version": "1.0.0",
+  "id": "boomwj.session-browser",
+  "publisher": "boomwj",
+  "version": "1.0.1",
   "name": "Session Browser",
   "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse (Universal frontend-only with 1-click Copy Kill SQL).",
-  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.1/assets/plugin.svg",
   "tags": [
     "session-browser",
     "postgres",
@@ -20,16 +20,16 @@
     "host.plans:read",
     "host.storage"
   ],
-  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.0",
+  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.1",
   "homepage": "https://github.com/boomwj/dbx-session-browser",
   "license": "MIT",
   "releaseNotes": "Initial DBX Store release: live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse with SQL syntax highlighting, 4-mode execution plan viewer, and plan export.",
   "targets": [
     {
       "target": "universal",
-      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.0/worachart-jaru.session-browser-1.0.0-universal.dbxp",
-      "sha256": "b80f3bb244de45fd4c28954c64114137e4154f036a43aae60c995cccab692a93",
-      "size": 140276
+      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.1/boomwj.session-browser-1.0.1-universal.dbxp",
+      "sha256": "14d7f0a8eb79e0a303d20aabc9dad12033bb8f0924739c264c7c2b05d3bdeb7a",
+      "size": 140272
     }
   ]
 }
