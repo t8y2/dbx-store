@@ -5894,7 +5894,7 @@
         "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/nianshengmei/warren-polaris-api",
+      "source": "https://github.com/nianshengmei/warren-polaris-api/tree/v1.2.12",
       "homepage": "https://github.com/nianshengmei/warren-polaris-api",
       "license": "Apache-2.0",
       "latestVersion": "1.2.12",
@@ -9971,7 +9971,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-kafka",
+      "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.61",
       "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
       "license": "MIT",
       "latestVersion": "0.1.61",
