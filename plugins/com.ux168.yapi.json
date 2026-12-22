@@ -1,0 +1,43 @@
+{
+  "id": "com.ux168.yapi",
+  "name": "YApi",
+  "description": "浏览 YApi 分组和项目，编写接口文档和项目 Wiki。",
+  "publisher": "ux168",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/shallowdream1997/dbx-mcp/yapi-v0.1.1/yapi/assets/plugin.svg",
+  "tags": [
+    "yapi",
+    "api",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/shallowdream1997/dbx-mcp/tree/yapi-v0.1.1/yapi",
+  "homepage": "https://github.com/shallowdream1997/dbx-mcp",
+  "license": "Proprietary",
+  "latestVersion": "0.1.1",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "releasedAt": "2026-12-22T07:54:24.786Z",
+      "releaseNotes": "首次提交 DBX 插件商店。提供 YApi 分组、项目、接口文档和项目 Wiki 的浏览与编辑能力。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.1.1/com.ux168.yapi-0.1.1-darwin-arm64.dbxp",
+          "sha256": "54eed7e12274a18c5664dcbf24ddd0125453fee54c155bce4611db75af3c896c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 2999742
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.1.1/com.ux168.yapi-0.1.1-windows-x64.dbxp",
+          "sha256": "993d1eec1dac20c2346b1901f244d123951296572c85dec11b252d601cfa19d5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 3297467
+        }
+      ]
+    }
+  ]
+}
