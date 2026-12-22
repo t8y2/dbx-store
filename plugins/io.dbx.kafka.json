@@ -4,7 +4,7 @@
   "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation.",
   "publisher": "jinpy",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-kafka/kafka-v0.1.60/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-kafka/kafka-v0.1.61/assets/plugin.svg",
   "tags": [
     "kafka",
     "streaming",
@@ -16,10 +16,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.60",
+  "source": "https://github.com/jinpy666/dbx-plugin-kafka",
   "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
   "license": "MIT",
-  "latestVersion": "0.1.60",
+  "latestVersion": "0.1.61",
   "versions": [
     {
       "version": "0.1.39",
@@ -816,6 +816,48 @@
           "sha256": "764193cc9cd26c26ab64ba363ef0e34d5b19abe576c60f28b1c20bc6444af2b9",
           "signingKeyId": "dbx-store-release-2026",
           "size": 14574419
+        }
+      ]
+    },
+    {
+      "version": "0.1.61",
+      "releasedAt": "2026-12-22T07:55:13.319Z",
+      "releaseNotes": "正式版（0.1.61）。相对 v0.1.60：kafbat/kafka-ui 功能对齐（#103，经 #104 rebase 落地）——新增 Kafka 管理面板（集群统计、topic 克隆/重建/副本数变更/生产者/分区分析、消费组 lag 与 offset 删除、broker 配置与日志目录迁移、ACL 模板与 CSV 导出/同步、quota）；消息内置 key/value SerDes（12 种）、kafbat 风格数据脱敏、CEL 智能过滤器与表达式测试；ksqlDB 标签页（语句执行/流表浏览）；Prometheus 指标标签页（抓取/图表/导出/Pushgateway）；Connect 全集群总览（同名连接器行键消歧）。协议新增 33 个方法契约、连接表单新增 5 个可选字段；MCP 消息检索工具（kafka_messages_digest）新增 SerDe/CEL 参数。依赖例行升级：x/net 0.65.0、smithy-go 1.30.0、@codemirror/view 6.44.3、@lucide/vue 1.90.0；新增 cel.dev/cel-go 0.32.0。管理面板无需新增连接配置；SerDes / 脱敏 / CEL、ksqlDB 与指标为连接级可选配置。topics/recreate 在新 topic 完全可用后才返回；ACL 模板创建以回读结果为准。（#99、#100、#101、#102、#103、#104）",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/io.dbx.kafka-0.1.61-darwin-arm64.dbxp",
+          "sha256": "86f1b2163eeb4289d6376bf8b0192e1de01a9c1e017d17790c595169cd85801e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17171819
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/io.dbx.kafka-0.1.61-darwin-x64.dbxp",
+          "sha256": "aff257f018979476dbb186821e81f444e40819195b246145072dc8a22c5ab6d8",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 18207700
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/io.dbx.kafka-0.1.61-linux-arm64.dbxp",
+          "sha256": "1aa0888a6ed0f2dbf383372680ccca13840a40b6b92c3f30175a4cb723110e48",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 16170186
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/io.dbx.kafka-0.1.61-linux-x64.dbxp",
+          "sha256": "d270485996356130cfa855df6ee65c22107b98a839b3009a42db615fb5f6d39f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17550722
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/io.dbx.kafka-0.1.61-windows-x64.dbxp",
+          "sha256": "10d77ac409b411876df77015e35d521f1f4b67c797100ad2eb37b33e6c8b0721",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 17731445
         }
       ]
     }
