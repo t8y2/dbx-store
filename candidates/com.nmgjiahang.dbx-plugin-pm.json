@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nmgjiahang.dbx-plugin-pm",
+  "publisher": "nmgjiahang",
+  "version": "0.8.3",
+  "permissions": [
+    "host.workbench",
+    "host.storage",
+    "host.ai",
+    "host.observe:ai",
+    "host.events"
+  ],
+  "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.3",
+  "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
+  "license": "MIT",
+  "releaseNotes": "修复数据目录或 SQLite 初始化失败时插件后端提前退出、无法创建工作空间的问题。\n\n- 建库失败不再中断 DBX 初始化握手，界面会显示具体错误原因。\n- 空工作空间界面提供设置入口，可切换到可写的数据目录恢复。\n- 存储不可用时默认不迁移旧数据，切换后支持正常创建工作空间并持久化。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-darwin-arm64.dbxp",
+      "sha256": "088a77c078abbf47134ebeb67f3032dbbf112d2d8222c6614eef118769536303",
+      "size": 8314738
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-darwin-x64.dbxp",
+      "sha256": "ba0747a10b5bc9d7af9adf4ee32851e5244a8b75a9406256179980e9d645f083",
+      "size": 8601497
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-linux-arm64.dbxp",
+      "sha256": "2ae6f5cbc8b2f87044db806788728ddea3bf3b403f3dcff93d938646547c8593",
+      "size": 8311733
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-linux-x64.dbxp",
+      "sha256": "2babfc8a5deb2e8a52f2c8b5ed44d50ddcc8f2b10bcb61ba4ccc59e489e7add9",
+      "size": 8749957
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-windows-x64.dbxp",
+      "sha256": "aaf7b7bcaa48a6aa36a38324ed5ef85bdbfbcbfb48a9aa85d26c6c3d925c2592",
+      "size": 8881483
+    }
+  ]
+}
