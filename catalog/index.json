@@ -11825,7 +11825,7 @@
       "description": "Notepad--: open documents by drag & drop or Ctrl+V, with syntax highlighting and a polished UI. A fork of yuwenGueen/dbx-code-editor.",
       "publisher": "guanzhuang777",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.6/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/icon.svg",
       "tags": [
         "developer-tools",
         "editor",
@@ -11835,11 +11835,53 @@
         "host.storage",
         "host.ai"
       ],
-      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.6",
+      "source": "https://github.com/guanzhuang777/dbx-notepad/tree/v0.10.7",
       "homepage": "https://github.com/guanzhuang777/dbx-notepad",
       "license": "Apache-2.0",
-      "latestVersion": "0.10.6",
+      "latestVersion": "0.10.7",
       "versions": [
+        {
+          "version": "0.10.7",
+          "releasedAt": "2026-12-22T07:55:01.325Z",
+          "releaseNotes": "v0.10.7\n- 修复首次拖入文件后按保存却在当前目录生成副本、没有写回原文件的问题：保存前会重新识别拖放来源，并在 macOS 上通过 Spotlight 按文件名和原始大小唯一反查；存在多个同名同大小候选时不自动覆盖。\n- 修复连续输入时左下角保存状态频繁闪烁的问题：相同状态不再重复写入页面，快速草稿保存不再闪现“正在保存”，只有较慢的保存才显示进行中状态。\n- 关闭未保存文件标签时新增“保存并关闭”：保存成功后才关闭标签；取消保存或另存为失败时保留标签和已编辑内容。\n- 项目面板默认收起；展开后作为固定侧栏推动编辑区收窄，不再覆盖编辑器内容，并适配不同窗口宽度。\n- 移除冗余的底部面板开关，界面布局更聚焦于文档编辑。\n- 状态栏显示当前文件完整路径，空间不足时省略前部目录并保留文件名。\n- 关闭文件标签时同步清理上一个文件的“已保存”提示，避免提示条残留。\n\nEnglish\n- Fixed a bug where saving a file dropped into the plugin for the first time created a copy in the current folder instead of writing back to the original file: the drop source is recovered before save, and macOS Spotlight is used to find a unique match by file name and original size; ambiguous same-name/same-size candidates are never overwritten automatically.\n- Fixed the save status flickering while typing: unchanged status text is no longer rewritten, fast draft saves no longer flash the saving state, and the in-progress indicator appears only for slower saves.\n- Added Save and Close to the unsaved-file confirmation: the tab closes only after a successful save, while canceling or a failed Save As keeps the tab and edited content.\n- The project panel now starts collapsed; opening it reserves layout space and narrows the editor instead of covering content, with responsive widths for smaller windows.\n- Removed the redundant bottom-panel toggle to keep the interface focused on document editing.\n- The status bar now shows the current file's full path, truncating leading directories while preserving the file name when space is limited.\n- Closing a file tab now clears the previous file's Saved notice so stale messages no longer remain.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/io.dbx.notepad-0.10.7-darwin-arm64.dbxp",
+              "sha256": "13cb9b6ea352fedba5a92aa84348e35c7c5abcf45dcf61af3ac606444bdde0c7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4267588
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/io.dbx.notepad-0.10.7-darwin-x64.dbxp",
+              "sha256": "735b28fe3f585f526489fe09875101aa2ac4408d9342a4167f80d52708c8c404",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4414243
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/io.dbx.notepad-0.10.7-linux-arm64.dbxp",
+              "sha256": "f6c8c421511eff777d5a0ef923105dfa787f2fea7539ced3259508d07e47a1c6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4262089
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/io.dbx.notepad-0.10.7-linux-x64.dbxp",
+              "sha256": "7449d75aa02ca951e554b01fe00fd17a96408eb958a4dc7a883ca5d043fd6b86",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4462484
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.notepad/0.10.7/io.dbx.notepad-0.10.7-windows-x64.dbxp",
+              "sha256": "005f2e27bdbd2574eac4c19441109713e0eb05bc1211c37cee1e7c1e4e47f513",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4494403
+            }
+          ]
+        },
         {
           "version": "0.10.6",
           "releasedAt": "2026-12-19T16:47:05.028Z",
