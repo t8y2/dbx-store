@@ -20,7 +20,7 @@
   "source": "https://github.com/nixing178/dbx-plugin-archery/tree/v0.2.1",
   "homepage": "https://github.com/nixing178/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.\n\nThe sidecar read-only gate additionally rejects MariaDB executable comments (`/*M! ... */`), PostgreSQL `FOR KEY SHARE` locking reads, session-level lock functions (`GET_LOCK`, `pg_advisory_lock`, `pg_try_advisory_lock`), and `EXPLAIN ANALYZE` with CREATE TABLE AS / CREATE MATERIALIZED VIEW AS (which really executes the DDL in PostgreSQL). Gate false positives are also fixed: read-only string functions like `REPLACE()`, semicolons inside string literals, and parenthesized read-only statements such as `(SELECT 1)`.\n\nThe sidecar SQL gate lexer now follows PostgreSQL standard_conforming_strings=on: ordinary strings only treat '' as an escaped quote (backslashes are literal), only E'...' honors backslash escapes, and $tag$...$tag$ dollar-quoted strings are masked correctly. Session-level lock functions are matched against the raw SQL before masking, covering quoted/dollar-quoted identifiers and shared lock variants. Adds regression tests for all reviewer-reported payloads.",
+  "releaseNotes": "Expands MCP with SQL workflow and query-privilege tools: list/detail/log/check/submit/audit/execute/schedule/rollback and privilege apply/audit, with read-only tools exempt from approval and write/full tools gated by manifest access plus the sidecar read-only guard. Hardens archery_run_query against WITH-prefix DML, SELECT INTO OUTFILE/DUMPFILE, locking reads, and MySQL executable comments, aligns `--` comment handling with MySQL lexical rules, and blocks MySQL 8.0 `FOR SHARE` locking reads. Locks rollback ticket group/instance/database to the original workflow and rejects mismatched caller-supplied targets. Removes the unnecessary host.ai permission while keeping tools available to the built-in AI and external dbx-mcp. Also improves todo/workflow filters and search reset, fixes review dialog state residue, test connection 403, and SQL release target database selection.\n\nThe sidecar read-only gate additionally rejects MariaDB executable comments (`/*M! ... */`), PostgreSQL `FOR KEY SHARE` locking reads, session-level lock functions (`GET_LOCK`, `pg_advisory_lock`, `pg_try_advisory_lock`), and `EXPLAIN ANALYZE` with CREATE TABLE AS / CREATE MATERIALIZED VIEW AS (which really executes the DDL in PostgreSQL). Gate false positives are also fixed: read-only string functions like `REPLACE()`, semicolons inside string literals, and parenthesized read-only statements such as `(SELECT 1)`.\n\nThe sidecar SQL gate lexer now follows PostgreSQL standard_conforming_strings=on: ordinary strings only treat '' as an escaped quote (backslashes are literal), only E'...' honors backslash escapes, and $tag$...$tag$ dollar-quoted strings are masked correctly. Session-level lock functions are detected on masked tokens, covering quoted identifiers and shared lock variants. Adds regression tests for all reviewer-reported payloads.\n\nThe SQL gate lexer now rejects dialect-ambiguous nested/unclosed block comments and unclosed dollar-quoted strings, requires whitespace between dollar quotes and preceding identifiers, and detects session-level lock functions on masked tokens (covering comments between name and '(', schema qualification, and quoted identifiers). Adds regression tests for all reviewer-reported payloads and U&'...' Unicode escape strings.",
   "localizations": {
     "zh-CN": {
       "name": "Archery 审核查询",
@@ -31,32 +31,32 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-windows-x64.dbxp",
-      "sha256": "a0a6ca48fe1f789e8aa3175d208bbe242303abb4b0ed9f3f03763fbac17cf751",
-      "size": 5417619
+      "sha256": "0ffcdcf0c650f451b562e8d06ae3cb862f420f77fc50976014c5476d28693d37",
+      "size": 5420555
     },
     {
       "target": "darwin-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-x64.dbxp",
-      "sha256": "ff6beba466996b5f7971b008fd7c6951dfb298d30b057afa4bc320163e6620a4",
-      "size": 5335975
+      "sha256": "6ad34cc3f1920c9f916ba39be5175f067ba0c57edc11cc619ad9219e1e042eb7",
+      "size": 5336734
     },
     {
       "target": "darwin-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-darwin-arm64.dbxp",
-      "sha256": "f1045d08963ab27bf1ea99aef5a000df5ff48e1d74874f76a6435a63be4d30ca",
-      "size": 5086125
+      "sha256": "bc40403fae9096dc857f0d56204e14fbfc86b5f5307221e75d6b66456885e896",
+      "size": 5087963
     },
     {
       "target": "linux-x64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-x64.dbxp",
-      "sha256": "d1106a0da2fe154574eca33287582de8f0da7d6c885b3dcc6431315b98b085a8",
-      "size": 5398405
+      "sha256": "1eda5e400ce11e7ddfd5083e309a7a33522e4586eb788cdf7f5dab2ff6245128",
+      "size": 5399297
     },
     {
       "target": "linux-arm64",
       "url": "https://github.com/nixing178/dbx-plugin-archery/releases/download/v0.2.1/io.github.nixing178.archery-0.2.1-linux-arm64.dbxp",
-      "sha256": "8d468df585a7c783d1edec87627d9e9ad3bcabc1653004e0a4768910e17a6f3c",
-      "size": 5067891
+      "sha256": "6b5068b5877329391b9a2dfa500c3d17bc5b9eb0b6e95bc362cf090c2bb70cf1",
+      "size": 5069049
     }
   ]
 }
