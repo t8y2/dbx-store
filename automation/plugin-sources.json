@@ -410,6 +410,11 @@
       "repository": "YankJun/dbx-plugin-yank-api",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "nmgwr/dbx_plugin_projectManager",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
