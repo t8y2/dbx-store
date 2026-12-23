@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "io.github.boomwj.session-browser-sidecar",
   "publisher": "boomwj",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "name": "Session Browser (Direct Kill Sidecar)",
   "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse with native Windows sidecar for direct Kill/Cancel on direct TCP/HTTP connections.",
-  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.3/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.4/assets/plugin.svg",
   "tags": [
     "session-browser",
     "postgres",
@@ -22,16 +22,16 @@
     "host.storage",
     "host.binary"
   ],
-  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.3",
+  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.4",
   "homepage": "https://github.com/boomwj/dbx-session-browser",
   "license": "MIT",
-  "releaseNotes": "Switch plugin ID to io.github.boomwj.session-browser-sidecar (v1.0.3) and declare host.binary permission. Sidecar directly connects to user-configured databases over TCP/HTTP(S) (TLS cert verification disabled by default via rejectUnauthorized: false / trustServerCertificate: true) to execute Kill/Cancel commands and invokes powershell.exe for optional Windows DPAPI password encryption.",
+  "releaseNotes": "Release v1.0.4 (io.github.boomwj.session-browser-sidecar) with host.binary permission. Sidecar directly connects to user-configured databases over TCP/HTTP(S) (TLS cert verification disabled by default via rejectUnauthorized: false / trustServerCertificate: true) to execute Kill/Cancel commands and invokes powershell.exe for optional Windows DPAPI password encryption.",
   "targets": [
     {
       "target": "windows-x64",
-      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.3/io.github.boomwj.session-browser-sidecar-1.0.3-windows-x64.dbxp",
-      "sha256": "941fdf3d8d920a199e267b4109ab3654c31db6ac0f4366dea6a1d0b6e6105f4d",
-      "size": 83179282
+      "url": "https://github.com/boomwj/dbx-session-browser/releases/download/v1.0.4/io.github.boomwj.session-browser-sidecar-1.0.4-windows-x64.dbxp",
+      "sha256": "2633898b1ac16de0a9d7ebec86972fb797ed7369e16d2e5d09aafe0737f9f8b5",
+      "size": 83178823
     }
   ]
 }
