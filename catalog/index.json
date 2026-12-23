@@ -23891,7 +23891,7 @@
       "description": "A professional JSON editing workspace featuring Code, Tree and Table views, dual-pane editing, formatting, validation and diff.",
       "publisher": "story",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.1/icon.svg",
       "tags": [
         "json",
         "editor",
@@ -23904,8 +23904,22 @@
       "source": "https://github.com/any-stories/dbx-plugin-json-editor",
       "homepage": "https://github.com/any-stories/dbx-plugin-json-editor",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-23T11:12:31.800Z",
+          "releaseNotes": "0.1.1: preserve big numbers and number formatting across format, sort, smart format, diff, transform, CSV and schema validation; honor configured indentation in smart format and Transform; fix schema validation for boolean schemas, patternProperties and LosslessNumber values; improve CSV delimiter detection and error feedback; fix blank-pane document save naming and concurrent workspace persistence; UI and interaction polish.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.1/org.story.dbx-json-editor-0.1.1-universal.dbxp",
+              "sha256": "fab343e8b1ef1447b4984ae163b869b1b8740dd0a89bde83c52cd2edeef4d02d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 729999
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-18T16:18:41.332Z",
