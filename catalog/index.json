@@ -6993,6 +6993,39 @@
       }
     },
     {
+      "id": "com.zz.pctrainer",
+      "name": "PC肌训练助手",
+      "description": "离线节奏训练、语音引导、悬浮计时和本地记录。",
+      "publisher": "zz",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.zz.pctrainer/1.0.1/icon.svg",
+      "tags": [],
+      "permissions": [
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.1",
+      "homepage": "https://github.com/a18700339798/pctrainer-dbx",
+      "license": "MIT",
+      "latestVersion": "1.0.1",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-23T11:12:55.892Z",
+          "releaseNotes": "新增晓晓、晓伊、晓贝三种离线普通话合成人声及七类阶段口令，支持试听、切换声音和调节音量。新安装默认启用语音。已使用仅音效版的用户可在训练设置中选择「仅语音」或「语音 + 音效」并保存。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.zz.pctrainer/1.0.1/com.zz.pctrainer-1.0.1-universal.dbxp",
+              "sha256": "bba30040c358fb46ca8dbe94c983c07c45ba6ebd1b2fcac3a8289cb41ab623d3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1172442
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "dbx-mybatis-tool",
       "name": "dbx-mybatis-tool",
       "description": "Community fork of MyBatis SQL Fill (sunsugary, Apache-2.0): paste MyBatis DEBUG logs or mapper XML to get executable SQL, adding a mapper-XML dynamic SQL engine and custom log-format templates.",
