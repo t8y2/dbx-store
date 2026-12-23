@@ -4717,7 +4717,7 @@
       "description": "Lightweight project management inside DBX: workspaces, kanban tasks, Markdown docs, asset files, and an AI assistant.",
       "publisher": "nmgjiahang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.2/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/icon.png",
       "tags": [
         "project-management",
         "kanban",
@@ -4732,11 +4732,53 @@
         "host.observe:ai",
         "host.events"
       ],
-      "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.2",
+      "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.3",
       "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
       "license": "MIT",
-      "latestVersion": "0.8.2",
+      "latestVersion": "0.8.3",
       "versions": [
+        {
+          "version": "0.8.3",
+          "releasedAt": "2026-12-23T11:12:45.954Z",
+          "releaseNotes": "修复数据目录或 SQLite 初始化失败时插件后端提前退出、无法创建工作空间的问题。\n\n- 建库失败不再中断 DBX 初始化握手，界面会显示具体错误原因。\n- 空工作空间界面提供设置入口，可切换到可写的数据目录恢复。\n- 存储不可用时默认不迁移旧数据，切换后支持正常创建工作空间并持久化。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-darwin-arm64.dbxp",
+              "sha256": "fd377ecfb288642a3dada0986bbe33fb8c739f598c836780e0b6a07db4f05129",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8321000
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-darwin-x64.dbxp",
+              "sha256": "71b141b0afce206ed7ec3fcb3b7f6dd318046e8af37642ccfa321d901952a36e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8607757
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-linux-arm64.dbxp",
+              "sha256": "8a7221984d367febdc1a5c9e1d47d003ca0d646316559f0f1e436741a21470b5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8317994
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-linux-x64.dbxp",
+              "sha256": "c9adc68032656ea9ba625d5fa2c7c5e5a200e79911b1e61daed0347ca3b0524f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8756217
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/com.nmgjiahang.dbx-plugin-pm-0.8.3-windows-x64.dbxp",
+              "sha256": "82527ce568959661614fc0a845030d06ef28c4f98646e0d1b77f1cfbd294e5d8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8887747
+            }
+          ]
+        },
         {
           "version": "0.8.2",
           "releasedAt": "2026-12-15T18:01:42.239Z",
