@@ -6270,7 +6270,7 @@
       "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。",
       "publisher": "yiqiui",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/icon.svg",
       "tags": [
         "leetcode",
         "algorithm",
@@ -6284,11 +6284,60 @@
         "host.network:https://leetcode.cn",
         "host.workbench"
       ],
-      "source": "https://github.com/yiqiui/dbx-plugin-leetcode-cn/tree/v0.3.10",
+      "source": "https://github.com/yiqiui/dbx-plugin-leetcode-cn/tree/v0.3.13",
       "homepage": "https://github.com/yiqiui/dbx-plugin-leetcode-cn",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.12",
+      "latestVersion": "0.3.13",
       "versions": [
+        {
+          "version": "0.3.13",
+          "releasedAt": "2026-12-23T11:13:44.941Z",
+          "releaseNotes": "0.3.13：新增力扣官方扫码登录（力扣 App「首页」右上方扫一扫，直接调用官方 createSignInQRCode / authSignInByScanWithPhone，无需网页极验滑块），保留受控浏览器登录与手动粘贴 Cookie；发布包从 3 个扩展到全部 6 个平台：windows-x64 / windows-arm64 / linux-x64 / linux-arm64 / darwin-x64 / darwin-arm64（关闭 #7）。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-darwin-arm64.dbxp",
+              "sha256": "e9a927e177d11463ad703b5e9c971218e9e8e446a1edb3b555e84351ef77942a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2597470
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-darwin-x64.dbxp",
+              "sha256": "e59b6b38a83085fa5b991b131611322afa735be8851c7957a2da912b095a69ab",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2730933
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-linux-arm64.dbxp",
+              "sha256": "b3f6d138a9ca51005ff85f6f13caa98a2b3b109f3f4cd5795266c146aeadb24f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2806436
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-linux-x64.dbxp",
+              "sha256": "e0d5ad6a0222c4f77402e5be1b2f283fa9fb83b6158be25bcb483b45d749d8fb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2888691
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-windows-arm64.dbxp",
+              "sha256": "46aa3dd7fdefec5d8061d712c41fd3621113cddef67161443bb1c5803e4dc880",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2520330
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-windows-x64.dbxp",
+              "sha256": "2fc4412d5f047a4f7b046e84f1625cb7e006746c75191f0ec5321f14eba56f23",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2707002
+            }
+          ]
+        },
         {
           "version": "0.3.12",
           "releasedAt": "2026-10-01T09:57:33.575Z",
@@ -6475,15 +6524,11 @@
       "localizations": {
         "zh-CN": {
           "name": "LeetCode 刷题",
-          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。"
-        },
-        "zh": {
-          "name": "LeetCode 刷题",
-          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。"
+          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题；支持力扣 App 扫码登录。"
         },
         "en": {
           "name": "LeetCode Practice",
-          "description": "Sign in to leetcode.cn inside the DBX plugin center, browse the problemset with the official category tabs and topic tags, sort and filter, favourite questions, see the daily question and study plans, then write code and run or submit it."
+          "description": "Sign in to leetcode.cn in the DBX plugin center (including official QR scan sign-in via the LeetCode app), browse the problemset with official category tabs and topic tags, sort and filter, favourite questions, see the daily question and study plans, then write code and run or submit it."
         }
       }
     },
