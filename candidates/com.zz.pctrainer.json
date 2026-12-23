@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "id": "com.zz.pctrainer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "zz",
   "name": "PC肌训练助手",
-  "description": "离线节奏训练、阶段音效、悬浮计时和本地记录。",
+  "description": "离线节奏训练、语音引导、悬浮计时和本地记录。",
   "permissions": [
     "host.storage",
     "host.workbench"
   ],
-  "icon": "https://raw.githubusercontent.com/a18700339798/pctrainer-dbx/v1.0.0/app-icon.svg",
+  "icon": "https://raw.githubusercontent.com/a18700339798/pctrainer-dbx/v1.0.1/app-icon.svg",
   "license": "MIT",
-  "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.0",
+  "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.1",
   "homepage": "https://github.com/a18700339798/pctrainer-dbx",
-  "releaseNotes": "首次发布，提供自定义训练节奏、离线音效、悬浮计时和本地记录。",
+  "releaseNotes": "新增晓晓、晓伊、晓贝三种离线普通话合成人声及七类阶段口令，支持试听、切换声音和调节音量。新安装默认启用语音。已使用仅音效版的用户可在训练设置中选择「仅语音」或「语音 + 音效」并保存。",
   "targets": [
     {
       "target": "universal",
-      "url": "https://github.com/a18700339798/pctrainer-dbx/releases/download/v1.0.0/com.zz.pctrainer-1.0.0-universal.dbxp",
-      "sha256": "2d294ee35072ccfcbc96b5b2886589a92737f08846028c0578416f64fb95f055",
-      "size": 53931
+      "url": "https://github.com/a18700339798/pctrainer-dbx/releases/download/v1.0.1/com.zz.pctrainer-1.0.1-universal.dbxp",
+      "sha256": "a0ac02731e9e32c08287abcd97ad6422ad293a2916c2b134d54e47283e10568b",
+      "size": 1171653
     }
   ]
 }
