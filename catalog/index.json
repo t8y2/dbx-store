@@ -1058,6 +1058,47 @@
       }
     },
     {
+      "id": "com.bakciam.win7-minesweeper",
+      "name": "Win7 Minesweeper",
+      "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, and auto-save.",
+      "publisher": "bakciam",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.0.0/icon.svg",
+      "tags": [
+        "game",
+        "minesweeper"
+      ],
+      "permissions": [
+        "host.storage"
+      ],
+      "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.0.0",
+      "homepage": "https://github.com/bakciam/dbx-plugin-win7-minesweeper",
+      "license": "Apache-2.0",
+      "latestVersion": "1.0.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-23T11:12:08.567Z",
+          "releaseNotes": "Initial release of Win7 Minesweeper for DBX.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.0.0/com.bakciam.win7-minesweeper-1.0.0-universal.dbxp",
+              "sha256": "50a79e1a77cc04dee2bb2fbf63555373677baadd35ddc716f023da12cbe8b3c1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 38348
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Win7 经典扫雷",
+          "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计与残局保存。"
+        }
+      }
+    },
+    {
       "id": "com.caiyq925.qrcode",
       "name": "QR Code Generator",
       "description": "Generate QR codes from text, Wi-Fi networks or contact cards, with custom colors, module shapes and a centered logo. Decode QR images locally (paste/drop/upload), export PNG or SVG, copy to clipboard, keep a history and named style presets.",
@@ -6271,7 +6312,7 @@
       "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。",
       "publisher": "yiqiui",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/icon.svg",
       "tags": [
         "leetcode",
         "algorithm",
@@ -6285,11 +6326,60 @@
         "host.network:https://leetcode.cn",
         "host.workbench"
       ],
-      "source": "https://github.com/yiqiui/dbx-plugin-leetcode-cn/tree/v0.3.10",
+      "source": "https://github.com/yiqiui/dbx-plugin-leetcode-cn/tree/v0.3.13",
       "homepage": "https://github.com/yiqiui/dbx-plugin-leetcode-cn",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.12",
+      "latestVersion": "0.3.13",
       "versions": [
+        {
+          "version": "0.3.13",
+          "releasedAt": "2026-12-23T11:13:44.941Z",
+          "releaseNotes": "0.3.13：新增力扣官方扫码登录（力扣 App「首页」右上方扫一扫，直接调用官方 createSignInQRCode / authSignInByScanWithPhone，无需网页极验滑块），保留受控浏览器登录与手动粘贴 Cookie；发布包从 3 个扩展到全部 6 个平台：windows-x64 / windows-arm64 / linux-x64 / linux-arm64 / darwin-x64 / darwin-arm64（关闭 #7）。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-darwin-arm64.dbxp",
+              "sha256": "e9a927e177d11463ad703b5e9c971218e9e8e446a1edb3b555e84351ef77942a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2597470
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-darwin-x64.dbxp",
+              "sha256": "e59b6b38a83085fa5b991b131611322afa735be8851c7957a2da912b095a69ab",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2730933
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-linux-arm64.dbxp",
+              "sha256": "b3f6d138a9ca51005ff85f6f13caa98a2b3b109f3f4cd5795266c146aeadb24f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2806436
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-linux-x64.dbxp",
+              "sha256": "e0d5ad6a0222c4f77402e5be1b2f283fa9fb83b6158be25bcb483b45d749d8fb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2888691
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-windows-arm64.dbxp",
+              "sha256": "46aa3dd7fdefec5d8061d712c41fd3621113cddef67161443bb1c5803e4dc880",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2520330
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yiqiui.leetcode-cn/0.3.13/com.yiqiui.leetcode-cn-0.3.13-windows-x64.dbxp",
+              "sha256": "2fc4412d5f047a4f7b046e84f1625cb7e006746c75191f0ec5321f14eba56f23",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2707002
+            }
+          ]
+        },
         {
           "version": "0.3.12",
           "releasedAt": "2026-10-01T09:57:33.575Z",
@@ -6476,15 +6566,11 @@
       "localizations": {
         "zh-CN": {
           "name": "LeetCode 刷题",
-          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。"
-        },
-        "zh": {
-          "name": "LeetCode 刷题",
-          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题。"
+          "description": "在 DBX 插件中心登录力扣（leetcode.cn）账号，按官方分类与标签浏览题库、排序与筛选、收藏题目、查看每日一题与学习计划，并选择语言编写代码运行 / 提交判题；支持力扣 App 扫码登录。"
         },
         "en": {
           "name": "LeetCode Practice",
-          "description": "Sign in to leetcode.cn inside the DBX plugin center, browse the problemset with the official category tabs and topic tags, sort and filter, favourite questions, see the daily question and study plans, then write code and run or submit it."
+          "description": "Sign in to leetcode.cn in the DBX plugin center (including official QR scan sign-in via the LeetCode app), browse the problemset with official category tabs and topic tags, sort and filter, favourite questions, see the daily question and study plans, then write code and run or submit it."
         }
       }
     },
@@ -7033,6 +7119,39 @@
           "description": "apifox-polaris-api（com.zsky1.apifox）——把磁盘上的 .http 文件当作唯一真源的 DBX API 请求客户端；请求由本机 Rust sidecar（reqwest）发出，没有浏览器的 CORS / 混合内容 / 禁发头限制。\n\n侧栏就是「文件夹 → .http 文件 → ### 接口」目录：从侧栏挂载文件或把文件拖进窗口；既能填表单，也能直接改 .http 源码（高亮 + 自动保存）。点请求左侧的 ▶ 发一条，工具条「▶▶ 全部运行」顺序跑整个文件并支持前序响应引用，运行中「■ 停止」会真断连接。multipart 表单、SSE 流式响应、WebSocket 长连接都在同一个 tab；每次调用记进 _history/（每接口 10 条），完整快照存 _results/（每接口 10 份）。\n\n接口位置随便调：拖到别的文件夹 / .http 文件里，或在同一个文件里上下拖调顺序；点 ✎ 可以一边改名一边选目标文件夹 / 文件。搬移时注释、身份行、脚本整段原样保留。\n\nApifox 只读：点侧栏「⇅ Apifox」填 Project ID 和 Access Token，测试连接后拉取；插件从接口树、内部列表、OpenAPI 导出三处择优写成 Apifox-*.http，本地改动绝不回写 Apifox，搬出去的接口下次拉取不会重复出现。\n\n前置 / 后置脚本写在 .http 里，由 sidecar 内嵌 QuickJS 执行（pm.* / CryptoJS / pm.test），无网络、无文件、无进程访问，日志在响应区「脚本」标签；变量来自 @name 与 http-client.env.json。\n\n本项目是 polaris-api 的社区 fork（Apache-2.0），自 0.3.0 起独立演进，上游署名见 NOTICE。"
         }
       }
+    },
+    {
+      "id": "com.zz.pctrainer",
+      "name": "PC肌训练助手",
+      "description": "离线节奏训练、语音引导、悬浮计时和本地记录。",
+      "publisher": "zz",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.zz.pctrainer/1.0.1/icon.svg",
+      "tags": [],
+      "permissions": [
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.1",
+      "homepage": "https://github.com/a18700339798/pctrainer-dbx",
+      "license": "MIT",
+      "latestVersion": "1.0.1",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "releasedAt": "2026-12-23T11:12:55.892Z",
+          "releaseNotes": "新增晓晓、晓伊、晓贝三种离线普通话合成人声及七类阶段口令，支持试听、切换声音和调节音量。新安装默认启用语音。已使用仅音效版的用户可在训练设置中选择「仅语音」或「语音 + 音效」并保存。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.zz.pctrainer/1.0.1/com.zz.pctrainer-1.0.1-universal.dbxp",
+              "sha256": "bba30040c358fb46ca8dbe94c983c07c45ba6ebd1b2fcac3a8289cb41ab623d3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1172442
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "dbx-mybatis-tool",
@@ -23933,7 +24052,7 @@
       "description": "A professional JSON editing workspace featuring Code, Tree and Table views, dual-pane editing, formatting, validation and diff.",
       "publisher": "story",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.1/icon.svg",
       "tags": [
         "json",
         "editor",
@@ -23946,8 +24065,22 @@
       "source": "https://github.com/any-stories/dbx-plugin-json-editor",
       "homepage": "https://github.com/any-stories/dbx-plugin-json-editor",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.1.1",
       "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-23T11:12:31.800Z",
+          "releaseNotes": "0.1.1: preserve big numbers and number formatting across format, sort, smart format, diff, transform, CSV and schema validation; honor configured indentation in smart format and Transform; fix schema validation for boolean schemas, patternProperties and LosslessNumber values; improve CSV delimiter detection and error feedback; fix blank-pane document save naming and concurrent workspace persistence; UI and interaction polish.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/org.story.dbx-json-editor/0.1.1/org.story.dbx-json-editor-0.1.1-universal.dbxp",
+              "sha256": "fab343e8b1ef1447b4984ae163b869b1b8740dd0a89bde83c52cd2edeef4d02d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 729999
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-11-18T16:18:41.332Z",
