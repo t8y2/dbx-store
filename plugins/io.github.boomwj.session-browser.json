@@ -1,0 +1,42 @@
+{
+  "id": "io.github.boomwj.session-browser",
+  "name": "Session Browser",
+  "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse (Universal frontend-only with 1-click Copy Kill SQL).",
+  "publisher": "boomwj",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/boomwj/dbx-session-browser/v1.0.4/assets/plugin.svg",
+  "tags": [
+    "session-browser",
+    "postgres",
+    "oracle",
+    "sqlserver",
+    "mysql",
+    "clickhouse"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.plans:read",
+    "host.storage"
+  ],
+  "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.4",
+  "homepage": "https://github.com/boomwj/dbx-session-browser",
+  "license": "MIT",
+  "latestVersion": "1.0.4",
+  "versions": [
+    {
+      "version": "1.0.4",
+      "releasedAt": "2026-12-23T15:11:55.760Z",
+      "releaseNotes": "Release v1.0.4 (io.github.boomwj.session-browser). Universal variant remains strictly frontend-only (read-only session/SQL/plan/lock/wait inspection + 1-click Copy Kill SQL).",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/io.github.boomwj.session-browser/1.0.4/io.github.boomwj.session-browser-1.0.4-universal.dbxp",
+          "sha256": "b198c955135c65d5635744867fbdf76bb6710c563087e7fdaa5c797d5a92f8e4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 140662
+        }
+      ]
+    }
+  ]
+}

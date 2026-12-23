@@ -15625,6 +15625,92 @@
       }
     },
     {
+      "id": "io.github.boomwj.session-browser",
+      "name": "Session Browser",
+      "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse (Universal frontend-only with 1-click Copy Kill SQL).",
+      "publisher": "boomwj",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.boomwj.session-browser/1.0.4/icon.svg",
+      "tags": [
+        "session-browser",
+        "postgres",
+        "oracle",
+        "sqlserver",
+        "mysql",
+        "clickhouse"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.plans:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.4",
+      "homepage": "https://github.com/boomwj/dbx-session-browser",
+      "license": "MIT",
+      "latestVersion": "1.0.4",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "releasedAt": "2026-12-23T15:11:55.760Z",
+          "releaseNotes": "Release v1.0.4 (io.github.boomwj.session-browser). Universal variant remains strictly frontend-only (read-only session/SQL/plan/lock/wait inspection + 1-click Copy Kill SQL).",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/io.github.boomwj.session-browser/1.0.4/io.github.boomwj.session-browser-1.0.4-universal.dbxp",
+              "sha256": "b198c955135c65d5635744867fbdf76bb6710c563087e7fdaa5c797d5a92f8e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 140662
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "io.github.boomwj.session-browser-sidecar",
+      "name": "Session Browser (Direct Kill Sidecar)",
+      "description": "Live Session Browser for PostgreSQL, Oracle, SQL Server, MySQL family, and ClickHouse with native Windows sidecar for direct Kill/Cancel on direct TCP/HTTP connections.",
+      "publisher": "boomwj",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.boomwj.session-browser-sidecar/1.0.4/icon.svg",
+      "tags": [
+        "session-browser",
+        "postgres",
+        "oracle",
+        "sqlserver",
+        "mysql",
+        "clickhouse",
+        "sidecar"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.plans:read",
+        "host.storage",
+        "host.binary"
+      ],
+      "source": "https://github.com/boomwj/dbx-session-browser/tree/v1.0.4",
+      "homepage": "https://github.com/boomwj/dbx-session-browser",
+      "license": "MIT",
+      "latestVersion": "1.0.4",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "releasedAt": "2026-12-23T15:11:55.720Z",
+          "releaseNotes": "Release v1.0.4 (io.github.boomwj.session-browser-sidecar) with host.binary permission. Sidecar directly connects to user-configured databases over TCP/HTTP(S) (TLS cert verification disabled by default via rejectUnauthorized: false / trustServerCertificate: true) to execute Kill/Cancel commands and invokes powershell.exe for optional Windows DPAPI password encryption.",
+          "artifacts": [
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.boomwj.session-browser-sidecar/1.0.4/io.github.boomwj.session-browser-sidecar-1.0.4-windows-x64.dbxp",
+              "sha256": "308d501517c3b460c1aebdf68c5d87ac4bf3e1bc7e08c77ee2a97e62a0c3f417",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 83179565
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "io.github.caichangqing1120.apollo",
       "name": "Apollo Portal Console",
       "description": "Manage Apollo 2.x configuration with independently authored pages and password login. Known visual parity gaps remain.",
