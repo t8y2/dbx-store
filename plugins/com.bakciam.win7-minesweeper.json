@@ -1,10 +1,9 @@
 {
-  "schemaVersion": 1,
   "id": "com.bakciam.win7-minesweeper",
-  "publisher": "bakciam",
-  "version": "1.0.0",
   "name": "Win7 Minesweeper",
   "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, and auto-save.",
+  "publisher": "bakciam",
+  "verified": false,
   "icon": "https://raw.githubusercontent.com/bakciam/dbx-plugin-win7-minesweeper/v1.0.0/assets/plugin.svg",
   "tags": [
     "game",
@@ -16,19 +15,27 @@
   "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.0.0",
   "homepage": "https://github.com/bakciam/dbx-plugin-win7-minesweeper",
   "license": "Apache-2.0",
-  "releaseNotes": "Initial release of Win7 Minesweeper for DBX.",
+  "latestVersion": "1.0.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "releasedAt": "2026-12-23T11:12:08.567Z",
+      "releaseNotes": "Initial release of Win7 Minesweeper for DBX.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.0.0/com.bakciam.win7-minesweeper-1.0.0-universal.dbxp",
+          "sha256": "50a79e1a77cc04dee2bb2fbf63555373677baadd35ddc716f023da12cbe8b3c1",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 38348
+        }
+      ]
+    }
+  ],
   "localizations": {
     "zh-CN": {
       "name": "Win7 经典扫雷",
       "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计与残局保存。"
     }
-  },
-  "targets": [
-    {
-      "target": "universal",
-      "url": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/releases/download/v1.0.0/com.bakciam.win7-minesweeper-1.0.0-universal.dbxp",
-      "sha256": "f1405453da760a7f736cab2ea953528e9e2139dfbb157ccae7567fbd7e11cc7f",
-      "size": 37439
-    }
-  ]
+  }
 }
