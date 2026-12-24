@@ -16,7 +16,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/thinkgem/ermaster",
+  "source": "https://github.com/thinkgem/ermaster/tree/v1.0.2",
   "homepage": "https://github.com/thinkgem/ermaster",
   "license": "GPL-3.0-only",
   "latestVersion": "1.0.2",
