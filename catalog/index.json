@@ -5786,7 +5786,7 @@
       "permissions": [
         "host.events"
       ],
-      "source": "https://github.com/vyrnax/dbx-plugin-translation",
+      "source": "https://github.com/vyrnax/dbx-plugin-translation/tree/v0.2.6",
       "homepage": "https://github.com/vyrnax/dbx-plugin-translation",
       "license": "Apache-2.0",
       "latestVersion": "0.2.6",
