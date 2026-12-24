@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zz.pctrainer",
+  "publisher": "zz",
+  "version": "1.0.4",
+  "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.4",
+  "icon": "https://raw.githubusercontent.com/a18700339798/pctrainer-dbx/v1.0.4/app-icon.svg",
+  "releaseNotes": "悬浮窗新增整次训练进度环，优化点击与拖动。主界面恢复紧凑计时圆盘，增加节奏装饰和训练提示。更新三组离线语音。",
+  "targets": [
+    {
+      "target": "universal",
+      "url": "https://github.com/a18700339798/pctrainer-dbx/releases/download/v1.0.4/com.zz.pctrainer-1.0.4-universal.dbxp",
+      "sha256": "889bd2daf876bf9873b765583c5a53acd3d01ab06b6dd6747faadf07e5b32c7b",
+      "size": 1371561
+    }
+  ]
+}
