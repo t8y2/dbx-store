@@ -4,16 +4,16 @@
   "description": "离线节奏训练、语音引导、悬浮计时和本地记录。",
   "publisher": "zz",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/a18700339798/pctrainer-dbx/v1.0.1/app-icon.svg",
+  "icon": "https://raw.githubusercontent.com/a18700339798/pctrainer-dbx/v1.0.4/app-icon.svg",
   "tags": [],
   "permissions": [
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.1",
+  "source": "https://github.com/a18700339798/pctrainer-dbx/tree/v1.0.4",
   "homepage": "https://github.com/a18700339798/pctrainer-dbx",
   "license": "MIT",
-  "latestVersion": "1.0.1",
+  "latestVersion": "1.0.4",
   "versions": [
     {
       "version": "1.0.1",
@@ -26,6 +26,20 @@
           "sha256": "bba30040c358fb46ca8dbe94c983c07c45ba6ebd1b2fcac3a8289cb41ab623d3",
           "signingKeyId": "dbx-store-release-2026",
           "size": 1172442
+        }
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "releasedAt": "2026-12-24T09:45:23.697Z",
+      "releaseNotes": "悬浮窗新增整次训练进度环，优化点击与拖动。主界面恢复紧凑计时圆盘，增加节奏装饰和训练提示。更新三组离线语音。",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.zz.pctrainer/1.0.4/com.zz.pctrainer-1.0.4-universal.dbxp",
+          "sha256": "7c44aa0958efbaf5eb0718f06bde31e65850d9d84911995d99c3b3d12750a372",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1372351
         }
       ]
     }
