@@ -2056,7 +2056,7 @@
       "description": "ERMaster is a database ER modeling tool for viewing and editing ERMaster .erm diagrams in DBX. Design once, export everywhere: generate DDL for multiple database dialects plus HTML model reports, Excel workbooks and images (SVG/PNG).",
       "publisher": "jeesite",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.2/icon.svg",
       "tags": [
         "database",
         "erm",
@@ -2068,11 +2068,25 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/thinkgem/ermaster/tree/v1.0.1",
+      "source": "https://github.com/thinkgem/ermaster/tree/v1.0.2",
       "homepage": "https://github.com/thinkgem/ermaster",
       "license": "GPL-3.0-only",
-      "latestVersion": "1.0.1",
+      "latestVersion": "1.0.2",
       "versions": [
+        {
+          "version": "1.0.2",
+          "releasedAt": "2026-12-24T09:42:14.943Z",
+          "releaseNotes": "Home screen now offers a primary Open project folder button, and opening a project folder no longer auto-opens the first .erm file: pick a model from the project tree, and the canvas shows a clear hint when no model is open yet.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.2/com.jeesite.erm-1.0.2-universal.dbxp",
+              "sha256": "ba59253806cbbe5783ae6b92cd550fdd50d6f4e576850267a515aabae85fd456",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 720810
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "releasedAt": "2026-12-13T17:22:16.999Z",
