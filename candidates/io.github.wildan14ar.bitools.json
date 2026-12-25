@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.wildan14ar.bitools",
+  "publisher": "wildan14ar",
+  "version": "0.20.78",
+  "name": "BITools",
+  "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
+  "icon": "https://raw.githubusercontent.com/wildan14ar/DBX-BITools-Plugin/v0.20.78/assets/plugin.svg",
+  "tags": [
+    "bi",
+    "dashboard",
+    "charts",
+    "sql",
+    "mcp",
+    "ai"
+  ],
+  "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+  "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
+  "license": "Apache-2.0",
+  "releaseNotes": "Click a row or mark to open a detail page for one customer, product or employee. AI tools now refuse wrong options, filters and SQL with what is allowed, and can move folders, delete connections and back up dashboards.",
+  "localizations": {
+    "zh-CN": {
+      "name": "BITools",
+      "description": "DBX 内的 BI 仪表板：基于现有连接，提供 17 种图表、共享筛选器、标签页和下钻。仅执行只读查询，支持导出 PNG/PDF，并为 AI 助手提供工具。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-arm64.dbxp",
+      "sha256": "96e6c5e9e61f0993d15a0c5f7ae9c7b86c144364e7c047d78f2fe00ab9665173",
+      "size": 1011008
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-x64.dbxp",
+      "sha256": "6d439e56f3a3405eaeefb64f388568c4ac402a60459c0c614a29bb801077b966",
+      "size": 1070824
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-arm64.dbxp",
+      "sha256": "4eee86d0a8e2b97603d319a9088ebe3e0b711cba23f4c290978412c55254c16b",
+      "size": 1035164
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-x64.dbxp",
+      "sha256": "3fa5c87a11042ad6941686fb575ea7b424c41e280e69be40b49a2700aae3215c",
+      "size": 1098325
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.78/io.github.wildan14ar.bitools-0.20.78-windows-x64.dbxp",
+      "sha256": "0c494fa7c5894796e03b6c7ac34387921a638c84276a42cdccccee9031c81981",
+      "size": 1036144
+    }
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage"
+  ]
+}
