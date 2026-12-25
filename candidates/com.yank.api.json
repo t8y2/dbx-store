@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "com.yank.api",
+  "publisher": "yank",
+  "version": "0.1.4",
+  "name": "YankAPI",
+  "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。",
+  "icon": "https://raw.githubusercontent.com/YankJun/dbx-plugin-yank-api/v0.1.4/assets/plugin.svg",
+  "tags": [
+    "http",
+    "api",
+    "dbx-plugin"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/YankJun/dbx-plugin-yank-api",
+  "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
+  "license": "Apache-2.0",
+  "releaseNotes": "修复商店中文元数据校验错误，保留项目分组、两级目录和请求草稿自动恢复功能。",
+  "localizations": {
+    "zh-CN": {
+      "name": "YankAPI",
+      "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/YankJun/dbx-plugin-yank-api/releases/download/v0.1.4/com.yank.api-0.1.4-darwin-arm64.dbxp",
+      "sha256": "fbf2c91b59a223a951488022c68b4d8ae44308d557760c670a192e2043a71ad5",
+      "size": 4121001
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/YankJun/dbx-plugin-yank-api/releases/download/v0.1.4/com.yank.api-0.1.4-darwin-x64.dbxp",
+      "sha256": "21134cf25e417ea46ee68e58a94bda9ac9bf6dd2276b9501d1396253921d1644",
+      "size": 4322561
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/YankJun/dbx-plugin-yank-api/releases/download/v0.1.4/com.yank.api-0.1.4-linux-arm64.dbxp",
+      "sha256": "4bd9796ee1fa45ca8f03bed8dcf9ae06428128b351c0d8e4aa440e78437eafb0",
+      "size": 4076249
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/YankJun/dbx-plugin-yank-api/releases/download/v0.1.4/com.yank.api-0.1.4-linux-x64.dbxp",
+      "sha256": "1c37d723609218e6db2baa09c0cd3adf162636eb1b5e21633a908e884fac4b32",
+      "size": 4341913
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/YankJun/dbx-plugin-yank-api/releases/download/v0.1.4/com.yank.api-0.1.4-windows-x64.dbxp",
+      "sha256": "32e91d54afff2e258dc0dcdfe6f5151b723f06090bc362d65e4bffb77f4ba577",
+      "size": 4393826
+    }
+  ]
+}
