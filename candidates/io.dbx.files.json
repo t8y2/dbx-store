@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.files",
+  "publisher": "jinpy",
+  "version": "0.1.102",
+  "name": "Files Studio",
+  "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-files/files-v0.1.102/assets/plugin.svg",
+  "tags": [
+    "files",
+    "storage",
+    "s3",
+    "transfer"
+  ],
+  "permissions": [
+    "host.binary",
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-files",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-files",
+  "license": "MIT",
+  "releaseNotes": "正式版（0.1.102）。相对 v0.1.101：修复 FTP 连接指定子目录时仍全量 LIST 父目录、大根目录导致 connect 超时（#121）——内置 rclone fork 升至 v1.76.0-dbx.2，FTP 后端 findItem 在无 MLSD 的服务器上改为「探测条目自身」（PWD+CWD 成功即目录、失败回退 LIST 条目自身）替代「全量列出父目录再按名查找」，NewFs root-is-file 检查、单文件 stat、mkdir、连接探测等全部触发点一次修复；文件根/缺失目录等语义与旧版一致，其余协议与功能不变。（#121）",
+  "localizations": {
+    "zh-CN": {
+      "name": "Files Studio",
+      "description": "统一管理本地文件夹、S3 兼容存储、Azure Blob、Google Cloud Storage、华为 OBS、WebDAV、FTP、SFTP、SMB/CIFS 等 OpenDAL 服务的文件工作台：传输任务、归档与受控运维集中在一个界面。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.102/io.dbx.files-0.1.102-darwin-arm64.dbxp",
+      "sha256": "cdc06da8d3053fc7a155c722db230fd1514899f95d2a2738779c7c79c990c7c8",
+      "size": 40836541
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.102/io.dbx.files-0.1.102-darwin-x64.dbxp",
+      "sha256": "43674a09acd4b761423d301b260afd71a519f4564c5a898ba7405b884a291c12",
+      "size": 43419362
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.102/io.dbx.files-0.1.102-linux-arm64.dbxp",
+      "sha256": "c7e0d2e54d9a0b70cf4406253c62264894d756582a0ebb29c8db5a8f13274ec2",
+      "size": 37120228
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.102/io.dbx.files-0.1.102-linux-x64.dbxp",
+      "sha256": "f9a586fef8078bbf6fbd4441859aad1c7badd91591975a315136e02116a781ff",
+      "size": 40150678
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.102/io.dbx.files-0.1.102-windows-x64.dbxp",
+      "sha256": "11dd2b96f19c3629e6c774ff10292022f379b59dd3cd14a58b2eb77d56c3e706",
+      "size": 39576557
+    }
+  ]
+}
