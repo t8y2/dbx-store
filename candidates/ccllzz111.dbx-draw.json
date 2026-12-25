@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "ccllzz111.dbx-draw",
+  "name": "DBX Draw",
+  "description": "The draw.io diagram editor bundled inside the DBX sandbox, with offline editing and mathematical typesetting.",
+  "publisher": "ccllzz111",
+  "version": "0.3.24",
+  "permissions": [],
+  "source": "https://github.com/ccllzz111/dbx-plugin-draw/tree/v0.3.24",
+  "homepage": "https://github.com/ccllzz111/dbx-plugin-draw",
+  "license": "Apache-2.0",
+  "icon": "https://raw.githubusercontent.com/ccllzz111/dbx-plugin-draw/v0.3.24/assets/plugin.svg",
+  "tags": [
+    "diagrams",
+    "drawio"
+  ],
+  "releaseNotes": "0.3.24 — Switch between Simplified Chinese, English and Follow DBX from the bottom toolbar without reloading the diagram. The choice lasts for the current tab in DBX Web 0.6.66. Includes the 0.3.23 fix for a blank editor on ordinary HTTP origins.\n\n0.3.24 — 在底部工具栏切换简体中文、English 或跟随 DBX，无需重新加载图表。DBX Web 0.6.66 的选择仅在当前标签页有效。包含 0.3.23 对普通 HTTP 域名下编辑器白屏的修复。",
+  "targets": [
+    {
+      "target": "universal",
+      "url": "https://github.com/ccllzz111/dbx-plugin-draw/releases/download/v0.3.24/ccllzz111.dbx-draw-0.3.24-universal.dbxp",
+      "sha256": "61b0e917e0b7cd847eca486b7b0cbedf808d14d5216b63d40915438f30f97fcc",
+      "size": 18681288
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "DBX Draw",
+      "description": "内嵌于 DBX 沙箱的 draw.io 图表编辑器，支持离线编辑与数学公式排版。"
+    },
+    "zh": {
+      "name": "DBX Draw",
+      "description": "内嵌于 DBX 沙箱的 draw.io 图表编辑器，支持离线编辑与数学公式排版。"
+    },
+    "en": {
+      "name": "DBX Draw",
+      "description": "The draw.io diagram editor bundled inside the DBX sandbox, with offline editing and mathematical typesetting."
+    }
+  }
+}
