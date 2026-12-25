@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.ssh",
+  "publisher": "jinpy",
+  "version": "0.7.25",
+  "name": "Terminal",
+  "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ssh/ssh-v0.7.25/assets/plugin.svg",
+  "tags": [
+    "ssh",
+    "terminal",
+    "sftp",
+    "remote"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.binary",
+    "host.clipboard:read",
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-ssh",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
+  "license": "MIT",
+  "releaseNotes": "First official store release: interactive terminal with PTY, SFTP file transfer, remote command execution, sudo with approval guards, host key management, and multi-language UI.",
+  "localizations": {
+    "zh-CN": {
+      "name": "终端",
+      "description": "面向服务器运维的终端：交互式会话、SFTP 文件传输、远程命令和受控运维操作集中在一个界面。"
+    },
+    "zh-TW": {
+      "name": "終端",
+      "description": "為 DBX 提供終端、SFTP 檔案傳輸與受控遠端維運工作流程。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ssh/releases/download/ssh-v0.7.25/io.dbx.ssh-0.7.25-darwin-arm64.dbxp",
+      "sha256": "b9be6b1a3227af85e2dec897fa893c7b9eb039938520ae1f8ef00e1feab0f2d6",
+      "size": 20567782
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ssh/releases/download/ssh-v0.7.25/io.dbx.ssh-0.7.25-darwin-x64.dbxp",
+      "sha256": "cf7f4574401b21255278e8ac70c3ace21e8d0598e52ced3af65d1c3544202e82",
+      "size": 21278317
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ssh/releases/download/ssh-v0.7.25/io.dbx.ssh-0.7.25-linux-arm64.dbxp",
+      "sha256": "1267d24b9c9b463f4e2242bbb5f90828df2088bf44415b83060127c23e873765",
+      "size": 21928062
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ssh/releases/download/ssh-v0.7.25/io.dbx.ssh-0.7.25-linux-x64.dbxp",
+      "sha256": "78845b30950d42e3f7a706e249e4894f6bfa98d7f4d08f074a5d32abbbfb5cf1",
+      "size": 22483767
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ssh/releases/download/ssh-v0.7.25/io.dbx.ssh-0.7.25-windows-x64.dbxp",
+      "sha256": "c177c016683b43211da6e05cd527329df53ef8409a8949a2ec8a9e982d16ee25",
+      "size": 20245245
+    }
+  ]
+}
