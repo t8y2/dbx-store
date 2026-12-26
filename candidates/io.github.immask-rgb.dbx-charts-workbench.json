@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.immask-rgb.dbx-charts-workbench",
+  "publisher": "immask-rgb",
+  "version": "0.1.0",
+  "name": "DBX Charts",
+  "description": "ECharts visualization workbench for DBX: project tree, multi-chart canvas, live configuration, read-only multi-source datasets, 15 chart types (scatter fit/outliers/custom formula, K-line, heatmap, Pareto, waterfall and more), PNG/CSV export, and AI/MCP tools.",
+  "icon": "https://raw.githubusercontent.com/Immask-rgb/dbx-charts-workbench/v0.1.0/assets/plugin.svg",
+  "tags": [
+    "visualization",
+    "charts",
+    "dashboard",
+    "ai",
+    "mcp"
+  ],
+  "permissions": [
+    "host.workbench",
+    "host.connections:read",
+    "host.data:read",
+    "host.schema:read",
+    "host.events",
+    "host.ai"
+  ],
+  "source": "https://github.com/Immask-rgb/dbx-charts-workbench/tree/v0.1.0",
+  "homepage": "https://github.com/Immask-rgb/dbx-charts-workbench",
+  "license": "Apache-2.0",
+  "releaseNotes": "Initial release. ECharts chart workbench with read-only data sources, paged fetch and downsampling for 100k+ points, 15 chart types (line, area, bar, hbar, combo, scatter with fit/outliers/custom formula, bubble, pie/donut, boxplot, histogram, radar, heatmap, K-line, Pareto, waterfall), error bars, large chart viewer, PNG/CSV export, and AI/MCP tools.",
+  "localizations": {
+    "zh-CN": {
+      "name": "DBX Charts",
+      "description": "基于 ECharts 的数据可视化工作台：项目树、多图表、实时配置、只读多数据源、15 种图表（散点拟合/离群点/自定义公式、K 线、热力图、帕累托、瀑布图等）、PNG/CSV 导出与 AI/MCP 工具。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/Immask-rgb/dbx-charts-workbench/releases/download/v0.1.0/io.github.immask-rgb.dbx-charts-workbench-0.1.0-darwin-arm64.dbxp",
+      "sha256": "7d1459d19ccd17fe959f003054a2e372b30d2b2b26f2bd95a0c6d362afaa7103",
+      "size": 928206
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/Immask-rgb/dbx-charts-workbench/releases/download/v0.1.0/io.github.immask-rgb.dbx-charts-workbench-0.1.0-darwin-x64.dbxp",
+      "sha256": "b29c0e3c04341b889803554603acecb3b05af73705e53bec1596679ab6b1d8c0",
+      "size": 956813
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/Immask-rgb/dbx-charts-workbench/releases/download/v0.1.0/io.github.immask-rgb.dbx-charts-workbench-0.1.0-linux-arm64.dbxp",
+      "sha256": "3cc5e1a9172c3a3595f4f8aaa643c89c62c3ead2deab114c8b1d0efa3ff1f5b2",
+      "size": 954362
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/Immask-rgb/dbx-charts-workbench/releases/download/v0.1.0/io.github.immask-rgb.dbx-charts-workbench-0.1.0-linux-x64.dbxp",
+      "sha256": "f8f647de048eedd24fed9249d02c18f130b824f288b61430b0ea01123fb77110",
+      "size": 983151
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/Immask-rgb/dbx-charts-workbench/releases/download/v0.1.0/io.github.immask-rgb.dbx-charts-workbench-0.1.0-windows-x64.dbxp",
+      "sha256": "d6f6084afe568ec61ff8354333277e3778feaa23a2f83f4efb4ee78eba39a1ab",
+      "size": 923408
+    }
+  ]
+}
