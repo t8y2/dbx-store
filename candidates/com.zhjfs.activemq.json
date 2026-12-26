@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhjfs.activemq",
+  "publisher": "zhjfs",
+  "version": "0.1.3",
+  "name": "ActiveMQ Console",
+  "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/activemq-v0.1.3/dbx-plugin-activemq/assets/plugin.svg",
+  "license": "Apache-2.0",
+  "releaseNotes": "Added sending BytesMessage: byte payloads go out through the broker's STOMP connector (Jolokia's DestinationView only exposes sendTextMessage), with UTF-8/Base64 body encoding in the send dialog and new stomp_port/stomp_ssl connection settings. Text messages keep using Jolokia and behave as before; an unreachable STOMP connector fails loudly instead of degrading to text.",
+  "localizations": {
+    "zh-CN": {
+      "name": "ActiveMQ 控制台",
+      "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.3/com.zhjfs.activemq-0.1.3-darwin-arm64.dbxp",
+      "sha256": "f3c72d6837fff14f9dd885e671938898c1429e9181ff970c4528ca7fc8bd40e5",
+      "size": 4359919
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.3/com.zhjfs.activemq-0.1.3-darwin-x64.dbxp",
+      "sha256": "ef0d4e83bb6aa112b52010f3ea6a1562ef23ab9727ed5f64b779e26fea384a85",
+      "size": 4580159
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.3/com.zhjfs.activemq-0.1.3-linux-arm64.dbxp",
+      "sha256": "06026d4fd02d6d83f74080d5281a8da8424ab50d5d9455f43c486ee4df1a05ee",
+      "size": 4345012
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.3/com.zhjfs.activemq-0.1.3-linux-x64.dbxp",
+      "sha256": "e64bf5d68619e57bd639b666d71a9e64f8b4551757f5e6c37124f2b122055536",
+      "size": 4643854
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.3/com.zhjfs.activemq-0.1.3-windows-x64.dbxp",
+      "sha256": "d89c871de0a1749bd31df5d20c54d57a72d76d49006cf81b129d34ff24abfa5b",
+      "size": 4662041
+    }
+  ]
+}
