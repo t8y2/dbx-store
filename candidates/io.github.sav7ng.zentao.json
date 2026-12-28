@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "io.github.sav7ng.zentao",
   "publisher": "sav7ng",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "ZenTao",
   "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
-  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.1/assets/plugin.svg",
   "tags": [
     "zentao",
     "project-management",
@@ -21,46 +21,46 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.0",
+  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.1",
   "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
   "license": "MIT",
-  "releaseNotes": "Initial release v0.1.0: ZenTao Open Source 20.4+ dual-API Go sidecar (REST v1 + built-in JSON), 38 MCP tools across 6 toolsets (19 read / 14 write / 5 full), and React 18 + Ant Design 5 workbench console (My Dashboard, My Dynamics, Message Center, Products/Stories, Projects/Executions, Tasks with recordWorkhour, Bugs).",
+  "releaseNotes": "v0.1.1: 40 MCP tools across 6 toolsets (adds generate_work_report, get_unread_message_count, message center tools, and filtered my_assigned_items), fixes ZenTao 20.4 task close/finish transitions, top-bar notification bell & /messages page, user profile avatar popover, My Dashboard greeting banner & 3 analytics charts with animated KPI numbers, daily/weekly/monthly work report generators with optional ZenTao links, direct TaskDetailDrawer actions, click-to-copy list IDs, wider responsive drawers, lively semantic tags, and spacious activity timeline.",
   "localizations": {
     "zh-CN": {
       "name": "禅道（ZenTao）",
-      "description": "在 DBX 内一站式管理禅道开源版 20.4+ 并提供 38 个 MCP 工具给外部 AI：覆盖我的地盘、我的动态、消息中心、待办、产品与需求、项目与执行、任务与工时登记、Bug 跟踪。"
+      "description": "在 DBX 内一站式管理禅道开源版 20.4+ 并提供 40 个 MCP 工具给外部 AI：覆盖我的地盘、动态与工作报告、消息中心、待办、产品与需求、项目与执行、任务与工时登记、Bug 跟踪。"
     }
   },
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.0/io.github.sav7ng.zentao-0.1.0-darwin-arm64.dbxp",
-      "sha256": "f1f8dae927adbe9abc87f524864fa7ad3068a1ff949b3f84ef92fa4aa32389fb",
-      "size": 5833365
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-darwin-arm64.dbxp",
+      "sha256": "0bc6b31f032f75354ca4fc38817da35466626fa2ca0c83def97c567160de772a",
+      "size": 5893113
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.0/io.github.sav7ng.zentao-0.1.0-darwin-x64.dbxp",
-      "sha256": "2ec299025d4d37d18696f9431b3304d71a3fb5095566c9d93755588ea126e273",
-      "size": 6203555
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-darwin-x64.dbxp",
+      "sha256": "036c7b0ef82086a7cc9347812421bb9bc9b8ecbc3f1ea07a7a5f1c948802beae",
+      "size": 6273212
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.0/io.github.sav7ng.zentao-0.1.0-linux-arm64.dbxp",
-      "sha256": "f1811773fbbfd2101a6a6172ca3a1532a2cdd80f68528dc9f5135b3ccdf93cd4",
-      "size": 5603914
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-linux-arm64.dbxp",
+      "sha256": "ced84168d7c197f8c687df04e049e247e3f6e01c66879dce396702f38e58a4be",
+      "size": 5664206
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.0/io.github.sav7ng.zentao-0.1.0-linux-x64.dbxp",
-      "sha256": "865ca823a22412c6c06f0f852b848fae005d498698954a81a9f6d2f285e1dfc8",
-      "size": 6077439
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-linux-x64.dbxp",
+      "sha256": "08c2526fed5a4901d9566abba438904ef5d18135def4acda04aaafe820cf751f",
+      "size": 6141551
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.0/io.github.sav7ng.zentao-0.1.0-windows-x64.dbxp",
-      "sha256": "1207a23ba593fdf1c18811a13909ac5accbe726e4fe08b4b9f21c5ad3bf584a7",
-      "size": 6066733
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-windows-x64.dbxp",
+      "sha256": "3f5486587d793a98ba59e89e8855fcd2b325fa54a4242a1ea7e50b4405636264",
+      "size": 6134059
     }
   ]
 }
