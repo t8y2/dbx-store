@@ -6849,14 +6849,56 @@
       "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
       "publisher": "zhjfs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/icon.svg",
       "tags": [],
       "permissions": [],
       "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
       "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-28T04:19:42.379Z",
+          "releaseNotes": "Added sending BytesMessage: byte payloads go out through the broker's STOMP connector (Jolokia's DestinationView only exposes sendTextMessage), with UTF-8/Base64 body encoding in the send dialog and new stomp_port/stomp_ssl connection settings. Text messages keep using Jolokia and behave as before; an unreachable STOMP connector fails loudly instead of degrading to text.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-arm64.dbxp",
+              "sha256": "a9f56f485fa1427839d634c3f92b5374c4256b5c475579ab7c0bb56e4f503aa1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4360496
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-x64.dbxp",
+              "sha256": "7418aa3baa3f41dab6f6c49a1fd7b536f6d5147943a4c53ddfbe84743dbddcf5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4580732
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-arm64.dbxp",
+              "sha256": "30ccfd558cec47fb27995a0b514a888b387363c4a51278fe2562ae578af033de",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4345587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-x64.dbxp",
+              "sha256": "87ab324d60e4a10647e50b9e1b59e8665ac7aafa5728a668181f644df7fae7b6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4644427
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-windows-x64.dbxp",
+              "sha256": "7a752b56c5e64376f15f5a1d140c7204d5b21196dc66c7be1a79f9e46bc66d25",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4662621
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-12-11T01:44:37.948Z",
