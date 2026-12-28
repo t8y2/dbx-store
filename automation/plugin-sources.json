@@ -415,6 +415,11 @@
       "repository": "nmgwr/dbx_plugin_projectManager",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "wildan14ar/DBX-BITools-Plugin",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
