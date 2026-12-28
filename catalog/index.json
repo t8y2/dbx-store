@@ -5543,23 +5543,45 @@
     {
       "id": "com.ux168.yapi",
       "name": "YApi",
-      "description": "浏览 YApi 分组和项目，编写接口文档和项目 Wiki。",
+      "description": "Browse and edit YApi documents, manage categories, members and settings, and control MCP access per connection. By angang.zhou.",
       "publisher": "ux168",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/icon.svg",
       "tags": [
         "yapi",
         "api",
         "mcp"
       ],
       "permissions": [
-        "host.workbench"
+        "host.workbench",
+        "host.openUrl:https://sre-yapi.ux168.cn"
       ],
-      "source": "https://github.com/shallowdream1997/dbx-mcp/tree/yapi-v0.1.1/yapi",
+      "source": "https://github.com/shallowdream1997/dbx-mcp/tree/yapi-v0.2.0/yapi",
       "homepage": "https://github.com/shallowdream1997/dbx-mcp",
       "license": "Proprietary",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-28T04:20:27.039Z",
+          "releaseNotes": "作者 angang.zhou。工作台改用顶部导航，支持跳转到项目、分类和接口。新增接口分类管理、嵌套 JSON Schema 预览和编辑、成员管理、项目设置及按连接控制的 MCP 权限与调用记录。MCP 写入默认关闭。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/com.ux168.yapi-0.2.0-darwin-arm64.dbxp",
+              "sha256": "88ca366084011a8be8e79ee482ef9d5718d66c3103905c15d9e8ac6057d64214",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3087264
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/com.ux168.yapi-0.2.0-windows-x64.dbxp",
+              "sha256": "e811ce419643bc31cd44dae2573d0753fd9299bec6241ad0c72980b0b95ef358",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3396027
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-12-22T07:54:24.786Z",
@@ -5581,7 +5603,13 @@
             }
           ]
         }
-      ]
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "YApi",
+          "description": "按分组和项目浏览接口与分类，预览和编辑文档，管理成员、设置和 MCP 权限。作者 angang.zhou。"
+        }
+      }
     },
     {
       "id": "com.vyrnax.cronpulse",
