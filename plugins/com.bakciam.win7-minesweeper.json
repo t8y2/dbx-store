@@ -1,21 +1,22 @@
 {
   "id": "com.bakciam.win7-minesweeper",
   "name": "Win7 Minesweeper",
-  "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, and auto-save.",
+  "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, auto-save, and Cloud Leaderboards (Daily/Weekly/Monthly).",
   "publisher": "bakciam",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/bakciam/dbx-plugin-win7-minesweeper/v1.0.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/bakciam/dbx-plugin-win7-minesweeper/v1.1.0/assets/plugin.svg",
   "tags": [
     "game",
     "minesweeper"
   ],
   "permissions": [
-    "host.storage"
+    "host.storage",
+    "host.network:https://minesweeper-api.bakeiam.com"
   ],
-  "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.0.0",
+  "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.1.0",
   "homepage": "https://github.com/bakciam/dbx-plugin-win7-minesweeper",
   "license": "Apache-2.0",
-  "latestVersion": "1.0.0",
+  "latestVersion": "1.1.0",
   "versions": [
     {
       "version": "1.0.0",
@@ -30,12 +31,26 @@
           "size": 38348
         }
       ]
+    },
+    {
+      "version": "1.1.0",
+      "releasedAt": "2026-12-28T04:18:23.780Z",
+      "releaseNotes": "Add cloud leaderboards (Daily / Weekly / Monthly) with player nickname score submission; personal all-time stats remain local.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.1.0/com.bakciam.win7-minesweeper-1.1.0-universal.dbxp",
+          "sha256": "57d11a468eefe13f64dbd4631444aa241ff3a9b9b8653df366e0316e09d4c923",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 44570
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "Win7 经典扫雷",
-      "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计与残局保存。"
+      "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计、残局保存与云端排行榜（日/周/月榜）。"
     }
   }
 }
