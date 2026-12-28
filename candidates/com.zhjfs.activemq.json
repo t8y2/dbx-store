@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "com.zhjfs.activemq",
+  "publisher": "zhjfs",
+  "version": "0.1.4",
+  "name": "ActiveMQ Console",
+  "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
+  "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/activemq-v0.1.4/dbx-plugin-activemq/assets/plugin.svg",
+  "license": "Apache-2.0",
+  "releaseNotes": "New send history: every send is recorded (ok/failed) per connection and destination, the send dialog shows a history sidebar with one-click refill and resend, and a global history window lets you resend across destinations. Added bulk delete for queues/topics (checkbox multi-select + a gated Delete button with one confirmation and per-destination error reporting). Message list now shows the newest messages first. Fixed the message-panel sticky header being painted over by row content, and selecting the blank template now restores the default body {}.",
+  "localizations": {
+    "zh-CN": {
+      "name": "ActiveMQ 控制台",
+      "description": "在 DBX 中浏览、发送、移动和清空 ActiveMQ Classic 队列与主题。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.4/com.zhjfs.activemq-0.1.4-darwin-arm64.dbxp",
+      "sha256": "f3f7e17a3522146fcebf30ccbcf46b1fda22f7ce7581e61b7ddaa02fa085aaee",
+      "size": 4368817
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.4/com.zhjfs.activemq-0.1.4-darwin-x64.dbxp",
+      "sha256": "93d00806a3875e0d66e78ca6dba0191a75d6f622c022b7a97ecabdb3681e3c1d",
+      "size": 4592666
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.4/com.zhjfs.activemq-0.1.4-linux-arm64.dbxp",
+      "sha256": "a965727fbe11a6fbf41b38a9de17552a16d62a759c8722dc0d059dacc1ca1d6f",
+      "size": 4360825
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.4/com.zhjfs.activemq-0.1.4-linux-x64.dbxp",
+      "sha256": "7c35728e6beee4447760db2d08ec48116372e251207ac0e144ac803a85c8b58a",
+      "size": 4652061
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/ZHJ-FSLife/dbx-plugin/releases/download/activemq-v0.1.4/com.zhjfs.activemq-0.1.4-windows-x64.dbxp",
+      "sha256": "a4e97fdd91ff7bacd261c34cb7f6544d77eeb804058763de6c75b7f906641142",
+      "size": 4676000
+    }
+  ],
+  "permissions": [
+    "host.storage"
+  ]
+}
