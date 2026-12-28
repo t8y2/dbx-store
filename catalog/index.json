@@ -618,17 +618,31 @@
       "description": "The draw.io diagram editor bundled inside the DBX sandbox, with offline editing and mathematical typesetting.",
       "publisher": "ccllzz111",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.22/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.24/icon.svg",
       "tags": [
         "diagrams",
         "drawio"
       ],
       "permissions": [],
-      "source": "https://github.com/ccllzz111/dbx-plugin-draw/tree/v0.3.22",
+      "source": "https://github.com/ccllzz111/dbx-plugin-draw/tree/v0.3.24",
       "homepage": "https://github.com/ccllzz111/dbx-plugin-draw",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.22",
+      "latestVersion": "0.3.24",
       "versions": [
+        {
+          "version": "0.3.24",
+          "releasedAt": "2026-12-28T04:19:36.780Z",
+          "releaseNotes": "0.3.24 — Switch between Simplified Chinese, English and Follow DBX from the bottom toolbar without reloading the diagram. The choice lasts for the current tab in DBX Web 0.6.66. Includes the 0.3.23 fix for a blank editor on ordinary HTTP origins.\n\n0.3.24 — 在底部工具栏切换简体中文、English 或跟随 DBX，无需重新加载图表。DBX Web 0.6.66 的选择仅在当前标签页有效。包含 0.3.23 对普通 HTTP 域名下编辑器白屏的修复。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.24/ccllzz111.dbx-draw-0.3.24-universal.dbxp",
+              "sha256": "50b62040853d971c7ee8f04479d2676d67acfeb3c33b61a957ef545152fd29d1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18714305
+            }
+          ]
+        },
         {
           "version": "0.3.22",
           "releasedAt": "2026-09-20T09:08:45.775Z",
@@ -6849,14 +6863,56 @@
       "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
       "publisher": "zhjfs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/icon.svg",
       "tags": [],
       "permissions": [],
       "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
       "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-28T04:19:42.379Z",
+          "releaseNotes": "Added sending BytesMessage: byte payloads go out through the broker's STOMP connector (Jolokia's DestinationView only exposes sendTextMessage), with UTF-8/Base64 body encoding in the send dialog and new stomp_port/stomp_ssl connection settings. Text messages keep using Jolokia and behave as before; an unreachable STOMP connector fails loudly instead of degrading to text.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-arm64.dbxp",
+              "sha256": "a9f56f485fa1427839d634c3f92b5374c4256b5c475579ab7c0bb56e4f503aa1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4360496
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-x64.dbxp",
+              "sha256": "7418aa3baa3f41dab6f6c49a1fd7b536f6d5147943a4c53ddfbe84743dbddcf5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4580732
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-arm64.dbxp",
+              "sha256": "30ccfd558cec47fb27995a0b514a888b387363c4a51278fe2562ae578af033de",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4345587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-x64.dbxp",
+              "sha256": "87ab324d60e4a10647e50b9e1b59e8665ac7aafa5728a668181f644df7fae7b6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4644427
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-windows-x64.dbxp",
+              "sha256": "7a752b56c5e64376f15f5a1d140c7204d5b21196dc66c7be1a79f9e46bc66d25",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4662621
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-12-11T01:44:37.948Z",
@@ -8453,7 +8509,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.101/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -8467,11 +8523,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.101",
+      "source": "https://github.com/jinpy666/dbx-plugin-files",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.101",
+      "latestVersion": "0.1.102",
       "versions": [
+        {
+          "version": "0.1.102",
+          "releasedAt": "2026-12-28T04:16:23.714Z",
+          "releaseNotes": "正式版（0.1.102）。相对 v0.1.101：修复 FTP 连接指定子目录时仍全量 LIST 父目录、大根目录导致 connect 超时（#121）——内置 rclone fork 升至 v1.76.0-dbx.2，FTP 后端 findItem 在无 MLSD 的服务器上改为「探测条目自身」（PWD+CWD 成功即目录、失败回退 LIST 条目自身）替代「全量列出父目录再按名查找」，NewFs root-is-file 检查、单文件 stat、mkdir、连接探测等全部触发点一次修复；文件根/缺失目录等语义与旧版一致，其余协议与功能不变。（#121）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-darwin-arm64.dbxp",
+              "sha256": "182f96e516370a10f866305d325da072357a0b1d5224011a67244d98d9c477a0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40837195
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-darwin-x64.dbxp",
+              "sha256": "c11c78b2182acd91b636052a540045aaf91d853246a0dd6eb8cb8d5ab642424f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 43420012
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-linux-arm64.dbxp",
+              "sha256": "fafb213fe72a859dded776258d25e7dee06026ca76c6e890d7210854035084f3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 37120879
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-linux-x64.dbxp",
+              "sha256": "30119d94cbc447961c9e6d5bbc5f0bf599bea057372fd37b1da410a52a4b198f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40151325
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-windows-x64.dbxp",
+              "sha256": "a8ef6282242363929cfac5ba2132eedab62bda82dd0c9fc7a8e3afc4ba12bec2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39577217
+            }
+          ]
+        },
         {
           "version": "0.1.101",
           "releasedAt": "2026-12-20T11:53:37.926Z",
@@ -21919,6 +22017,81 @@
         "en": {
           "name": "S3 Browser",
           "description": "S3-compatible object storage plugin for DBX."
+        }
+      }
+    },
+    {
+      "id": "io.github.wildan14ar.bitools",
+      "name": "BITools",
+      "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
+      "publisher": "wildan14ar",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/icon.svg",
+      "tags": [
+        "bi",
+        "dashboard",
+        "charts",
+        "sql",
+        "mcp",
+        "ai"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+      "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
+      "license": "Apache-2.0",
+      "latestVersion": "0.20.78",
+      "versions": [
+        {
+          "version": "0.20.78",
+          "releasedAt": "2026-12-28T04:15:27.296Z",
+          "releaseNotes": "Click a row or mark to open a detail page for one customer, product or employee. AI tools now refuse wrong options, filters and SQL with what is allowed, and can move folders, delete connections and back up dashboards.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-arm64.dbxp",
+              "sha256": "35c4a9ecc493966f211ba7e697806de85558f3cd94769ac063fa7212a113be64",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1011737
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-x64.dbxp",
+              "sha256": "15ad25ccde77d28666ae5dc5d5abd9abffed9cb3401c29ca4a9e24106393a667",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1071552
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-arm64.dbxp",
+              "sha256": "a67d15e644a0a7a338c4677972f24e3db941165c816b0b67e3393d14c8ae9388",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1035892
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-x64.dbxp",
+              "sha256": "a604799cd6f4ffd2580aa4a44df37a396fb149f9dc110b4bdc6653ee8082f84c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1099050
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-windows-x64.dbxp",
+              "sha256": "d4d2009c079709da43b935348b58033df427ed90e3d162cd2f6e825b6b744f23",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1036877
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "BITools",
+          "description": "DBX 内的 BI 仪表板：基于现有连接，提供 17 种图表、共享筛选器、标签页和下钻。仅执行只读查询，支持导出 PNG/PDF，并为 AI 助手提供工具。"
         }
       }
     },
