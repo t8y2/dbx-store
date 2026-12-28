@@ -21923,6 +21923,81 @@
       }
     },
     {
+      "id": "io.github.wildan14ar.bitools",
+      "name": "BITools",
+      "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
+      "publisher": "wildan14ar",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/icon.svg",
+      "tags": [
+        "bi",
+        "dashboard",
+        "charts",
+        "sql",
+        "mcp",
+        "ai"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+      "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
+      "license": "Apache-2.0",
+      "latestVersion": "0.20.78",
+      "versions": [
+        {
+          "version": "0.20.78",
+          "releasedAt": "2026-12-28T04:15:27.296Z",
+          "releaseNotes": "Click a row or mark to open a detail page for one customer, product or employee. AI tools now refuse wrong options, filters and SQL with what is allowed, and can move folders, delete connections and back up dashboards.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-arm64.dbxp",
+              "sha256": "35c4a9ecc493966f211ba7e697806de85558f3cd94769ac063fa7212a113be64",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1011737
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-x64.dbxp",
+              "sha256": "15ad25ccde77d28666ae5dc5d5abd9abffed9cb3401c29ca4a9e24106393a667",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1071552
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-arm64.dbxp",
+              "sha256": "a67d15e644a0a7a338c4677972f24e3db941165c816b0b67e3393d14c8ae9388",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1035892
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-x64.dbxp",
+              "sha256": "a604799cd6f4ffd2580aa4a44df37a396fb149f9dc110b4bdc6653ee8082f84c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1099050
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-windows-x64.dbxp",
+              "sha256": "d4d2009c079709da43b935348b58033df427ed90e3d162cd2f6e825b6b744f23",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1036877
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "BITools",
+          "description": "DBX 内的 BI 仪表板：基于现有连接，提供 17 种图表、共享筛选器、标签页和下钻。仅执行只读查询，支持导出 PNG/PDF，并为 AI 助手提供工具。"
+        }
+      }
+    },
+    {
       "id": "io.github.yuwengueen.dbx-code-editor",
       "name": "Code Editor",
       "description": "Browse, search, and edit local project files inside DBX.",
