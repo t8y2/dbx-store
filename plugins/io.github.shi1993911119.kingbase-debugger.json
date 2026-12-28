@@ -16,7 +16,7 @@
     "host.events",
     "host.workbench"
   ],
-  "source": "https://github.com/shi1993911119/dbx-kingbase-debugger",
+  "source": "https://github.com/shi1993911119/dbx-kingbase-debugger/tree/v0.10.3",
   "homepage": "https://github.com/shi1993911119/dbx-kingbase-debugger",
   "license": "MIT",
   "latestVersion": "0.10.3",

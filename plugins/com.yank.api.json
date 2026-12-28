@@ -1,7 +1,7 @@
 {
   "id": "com.yank.api",
   "name": "YankAPI",
-  "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。",
+  "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
   "publisher": "yank",
   "verified": false,
   "icon": "https://raw.githubusercontent.com/YankJun/dbx-plugin-yank-api/v0.1.4/assets/plugin.svg",
@@ -13,7 +13,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/YankJun/dbx-plugin-yank-api",
+  "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.4",
   "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
   "license": "Apache-2.0",
   "latestVersion": "0.1.4",

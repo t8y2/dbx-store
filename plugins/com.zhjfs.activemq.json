@@ -7,7 +7,7 @@
   "icon": "https://raw.githubusercontent.com/ZHJ-FSLife/dbx-plugin/activemq-v0.1.3/dbx-plugin-activemq/assets/plugin.svg",
   "tags": [],
   "permissions": [],
-  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.3",
   "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
   "license": "Apache-2.0",
   "latestVersion": "0.1.3",
