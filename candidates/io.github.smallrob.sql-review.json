@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.smallrob.sql-review",
+  "publisher": "smallrob",
+  "version": "0.3.2",
+  "name": "SQL Review",
+  "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能（含慢查询形态与执行计划）与结构质量；附按方言组织的最佳实践库与跨文件架构评审。v0.3.2 新增插件内 AI 解读/优化（支持 DeepSeek 等 OpenAI 兼容模型），并提供「SQL Review 工作区」连接，让 DBX 内置 AI 助手（Agent 模式）可实际调用 6 个只读评审工具。不连数据库、不执行 SQL。",
+  "icon": "https://raw.githubusercontent.com/SmallRob/dbx-sql-review/v0.3.2/assets/plugin.svg",
+  "tags": [
+    "sql",
+    "review",
+    "lint",
+    "migration",
+    "security",
+    "best-practices",
+    "performance",
+    "ai"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/SmallRob/dbx-sql-review/tree/v0.3.2",
+  "homepage": "https://github.com/SmallRob/dbx-sql-review",
+  "license": "Apache-2.0",
+  "releaseNotes": "v0.3.2：修复内置 AI 助手无法调用评审工具的问题——新增无需数据库凭据的「SQL Review 工作区」连接（connection-provider）；新建并打开连接、在 AI 助手的 Agent 模式中附加后，模型即可调用 sql_review / sql_review_result / sql_optimize / sql_rules / sql_best_practices / sql_schema_review 六个只读工具。新增插件内 AI 解读、优化建议与追问（可在插件内配置 DeepSeek 等 OpenAI 兼容模型；API Key 默认仅页面内存或服务端环境变量 DEEPSEEK_API_KEY，显式勾选才保存到插件数据目录 0600；仅点击时发送当前 SQL 与静态评审摘要）。同时整合 v0.3.1 慢查询静态规则（SQL028 深分页 / SQL029 超大 IN / SQL039 多表扇出）与执行计划评审（ShowPlan XML / MySQL EXPLAIN / PostgreSQL EXPLAIN / SQLite，SQL045–SQL049、SQL055–SQL057），规则总数 72。仍不连接数据库、不执行被评审 SQL。",
+  "localizations": {
+    "en": {
+      "name": "SQL Review",
+      "description": "Static SQL review workbench: rule-based checks for destructive changes, migration hygiene, performance (including slow-query shapes and execution plans) and schema quality, plus a dialect-aware best-practice catalog and cross-file architecture review. v0.3.2 adds in-plugin AI interpretation/optimization for OpenAI-compatible models such as DeepSeek and a credential-free 'SQL Review 工作区' connection so DBX's built-in AI assistant can actually call the six read-only review tools. Never connects to a database and never executes the SQL under review."
+    },
+    "zh-CN": {
+      "name": "SQL 评审台",
+      "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能（含慢查询形态与执行计划）与结构质量；附按方言组织的最佳实践库与跨文件架构评审。支持插件内 AI 解读/优化（可选配置 DeepSeek 等 OpenAI 兼容模型），并提供「SQL Review 工作区」连接供 DBX 内置 AI 调用 6 个只读评审工具。不连数据库、不执行 SQL。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/SmallRob/dbx-sql-review/releases/download/v0.3.2/io.github.smallrob.sql-review-0.3.2-darwin-arm64.dbxp",
+      "sha256": "ef3276d2b66c5d7baa392fb73c029f6df7b5a7ec0dc7f81e010da6d832759371",
+      "size": 3140319
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/SmallRob/dbx-sql-review/releases/download/v0.3.2/io.github.smallrob.sql-review-0.3.2-darwin-x64.dbxp",
+      "sha256": "699e68720c74e2537f9a7171b23b05085e51041c788f3d8b2518cd4b5d85fc48",
+      "size": 5140369
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/SmallRob/dbx-sql-review/releases/download/v0.3.2/io.github.smallrob.sql-review-0.3.2-linux-arm64.dbxp",
+      "sha256": "9c6cecf1d77e150a54222d78627de8ce5b48f2a958a041222c81443d0d689429",
+      "size": 4868422
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/SmallRob/dbx-sql-review/releases/download/v0.3.2/io.github.smallrob.sql-review-0.3.2-linux-x64.dbxp",
+      "sha256": "c50ec1f20376be57b7c76ec17567094ccf1bc2a57b7419158fdbf4715e121f82",
+      "size": 5202311
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/SmallRob/dbx-sql-review/releases/download/v0.3.2/io.github.smallrob.sql-review-0.3.2-windows-x64.dbxp",
+      "sha256": "ee7842860c40f3a7719aba26dc489a7ba04e3b8b1835ceb35c0630913001970e",
+      "size": 5215213
+    }
+  ]
+}
