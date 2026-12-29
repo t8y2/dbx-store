@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "io.github.sav7ng.zentao",
   "publisher": "sav7ng",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "name": "ZenTao",
   "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
-  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.1/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.2/assets/plugin.svg",
   "tags": [
     "zentao",
     "project-management",
@@ -21,10 +21,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.1",
+  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.2",
   "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
   "license": "MIT",
-  "releaseNotes": "v0.1.1: 40 MCP tools across 6 toolsets (adds generate_work_report, get_unread_message_count, message center tools, and filtered my_assigned_items), fixes ZenTao 20.4 task close/finish transitions, top-bar notification bell & /messages page, user profile avatar popover, My Dashboard greeting banner & 3 analytics charts with animated KPI numbers, daily/weekly/monthly work report generators with optional ZenTao links, direct TaskDetailDrawer actions, click-to-copy list IDs, wider responsive drawers, lively semantic tags, and spacious activity timeline.",
+  "releaseNotes": "v0.1.2: Transparent auto-reconnect for ZenTao 20.4 built-in JSON page and REST v1 sessions on overnight timeout (handles boolean result:false / load:login envelopes, purges stale tokens and cookies, concurrency-safe generation invalidation, plus one-click Re-login action on the degraded warning banner). Includes all v0.1.1 features (40 MCP tools across 6 toolsets, work report generators, notification center, dashboard charts, and task close/finish fixes).",
   "localizations": {
     "zh-CN": {
       "name": "禅道（ZenTao）",
@@ -34,33 +34,33 @@
   "targets": [
     {
       "target": "darwin-arm64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-darwin-arm64.dbxp",
-      "sha256": "0bc6b31f032f75354ca4fc38817da35466626fa2ca0c83def97c567160de772a",
-      "size": 5893113
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.2/io.github.sav7ng.zentao-0.1.2-darwin-arm64.dbxp",
+      "sha256": "c31195c2bc17bad7acc0daf6e14765e542a40b5bcd7e7c2df54acac2f657fff7",
+      "size": 5903559
     },
     {
       "target": "darwin-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-darwin-x64.dbxp",
-      "sha256": "036c7b0ef82086a7cc9347812421bb9bc9b8ecbc3f1ea07a7a5f1c948802beae",
-      "size": 6273212
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.2/io.github.sav7ng.zentao-0.1.2-darwin-x64.dbxp",
+      "sha256": "3dfbd7275a5f88469725287c54098c85de036d1da2f6b7ff79f042b38728eae7",
+      "size": 6278972
     },
     {
       "target": "linux-arm64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-linux-arm64.dbxp",
-      "sha256": "ced84168d7c197f8c687df04e049e247e3f6e01c66879dce396702f38e58a4be",
-      "size": 5664206
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.2/io.github.sav7ng.zentao-0.1.2-linux-arm64.dbxp",
+      "sha256": "e10af0bc0b5d4f10b2546c26ab4ec55d20d292c4711b842d593864ad1d2b9882",
+      "size": 5672300
     },
     {
       "target": "linux-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-linux-x64.dbxp",
-      "sha256": "08c2526fed5a4901d9566abba438904ef5d18135def4acda04aaafe820cf751f",
-      "size": 6141551
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.2/io.github.sav7ng.zentao-0.1.2-linux-x64.dbxp",
+      "sha256": "b2846ad5cabc7d75c1be7ebe33ab2ef8dae093a94e481f7bf9d743c9f2f916bc",
+      "size": 6152128
     },
     {
       "target": "windows-x64",
-      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.1/io.github.sav7ng.zentao-0.1.1-windows-x64.dbxp",
-      "sha256": "3f5486587d793a98ba59e89e8855fcd2b325fa54a4242a1ea7e50b4405636264",
-      "size": 6134059
+      "url": "https://github.com/sav7ng/dbx-plugin-zentao/releases/download/v0.1.2/io.github.sav7ng.zentao-0.1.2-windows-x64.dbxp",
+      "sha256": "6ae3d118539aadd1e10b052e39174668e75746747d6e489038f17d0fc40f0a0f",
+      "size": 6144205
     }
   ]
 }
