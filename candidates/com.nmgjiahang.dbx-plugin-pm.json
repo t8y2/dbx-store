@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nmgjiahang.dbx-plugin-pm",
+  "publisher": "nmgjiahang",
+  "version": "0.8.4",
+  "name": "轻量项目管理",
+  "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。",
+  "icon": "https://raw.githubusercontent.com/nmgwr/dbx_plugin_projectManager/v0.8.4/assets/plugin.png",
+  "license": "MIT",
+  "releaseNotes": "修复 Windows 下数据目录无法打开数据库、创建工作空间报错的问题（解决 #1 反馈）。\n\n- 修复 Windows 数据目录带 `\\\\?\\` 扩展路径前缀导致 SQLite 连接路径被截断、报 `storage initialization failed ... out of memory (14)` 的问题。\n- 统一 Windows、macOS、Linux 数据目录规整与标准 SQLite `file:` URI 路径格式，兼容中文、空格和 `?`、`#`、`%` 等特殊字符目录。\n- 切换数据目录改为先确认新库可用再写入配置，避免失败后重启仍报错；修复 Windows 目录选择器中文路径乱码。",
+  "localizations": {
+    "zh-CN": {
+      "name": "轻量项目管理",
+      "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-arm64.dbxp",
+      "sha256": "65d6f059c3cec473b7bdaac189e8a40c4c0b691de9f4e55e28b0fc11f025d4cb",
+      "size": 8320577
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-x64.dbxp",
+      "sha256": "b7f689f4ff930040120d52dbd131eb25dd79f570b68f9854864d4e3470d27f53",
+      "size": 8610190
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-arm64.dbxp",
+      "sha256": "75deedd3bed19c964f4a0cf18b17c29e785706da2671cffab10398d81e0a1313",
+      "size": 8326490
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-x64.dbxp",
+      "sha256": "7ede088cf5872fc78d8bf2c8f406e9a4000fc9ee074c1cb1e616c86e39ba88e6",
+      "size": 8763768
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-windows-x64.dbxp",
+      "sha256": "098ecff8f785ca18dfa5ba23a20aa4dee8420efe6e8a80b8be0afbc3a434d0df",
+      "size": 8894039
+    }
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.observe:ai",
+    "host.storage",
+    "host.workbench"
+  ]
+}
