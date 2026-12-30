@@ -20578,6 +20578,83 @@
       }
     },
     {
+      "id": "io.github.sav7ng.zentao",
+      "name": "ZenTao",
+      "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
+      "publisher": "sav7ng",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/icon.svg",
+      "tags": [
+        "zentao",
+        "project-management",
+        "agile",
+        "mcp",
+        "tasks",
+        "bugs"
+      ],
+      "permissions": [
+        "host.ai",
+        "host.events",
+        "host.openUrl:https://github.com",
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.6",
+      "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
+      "license": "MIT",
+      "latestVersion": "0.1.6",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "releasedAt": "2026-12-30T03:47:25.662Z",
+          "releaseNotes": "v0.1.6: Security hardening release — replaces custom SafeHtml filter with DOMPurify + strict C0/C1 control-char stripping and http/https URL allowlist (removing srcset/ping/xlink:href/formaction and routing links through host openUrl with XSS regression tests), enforces same-origin redirects and strips Token/Authorization/Cookie on cross-origin 302s, defaults connection scheme to https (port 443) with explicit plaintext HTTP warning, and unifies secret redaction across auth error paths.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/io.github.sav7ng.zentao-0.1.6-darwin-arm64.dbxp",
+              "sha256": "1a83f7567a18be58ec7966e841cc4973f384427fa3804afdb005e3f48c2037be",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5983797
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/io.github.sav7ng.zentao-0.1.6-darwin-x64.dbxp",
+              "sha256": "7e16df5816e15af0239f6eda78a074b108477a5e8b48917b1e18672dcb740c83",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6359861
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/io.github.sav7ng.zentao-0.1.6-linux-arm64.dbxp",
+              "sha256": "e0af09041e7d05ab7636751a82cf10cff45c0624584f5f34d6ce61203b719dca",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5750862
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/io.github.sav7ng.zentao-0.1.6-linux-x64.dbxp",
+              "sha256": "7964252e9c005db40e7c121684094388072409b89d321751b60f95083bcca9ed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6231980
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/io.github.sav7ng.zentao-0.1.6-windows-x64.dbxp",
+              "sha256": "f9791413f192c8e59e55e955be633f4b4b7cd15eee1db232bd06a854635f4afb",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6224338
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "禅道（ZenTao）",
+          "description": "在 DBX 内一站式管理禅道开源版 20.4+ 并提供 40 个 MCP 工具给外部 AI：覆盖我的地盘、动态与工作报告、消息中心、待办、产品与需求、项目与执行、任务与工时登记、Bug 跟踪。"
+        }
+      }
+    },
+    {
       "id": "io.github.seaways1015-afk.loki",
       "name": "Loki",
       "description": "Query, browse and live-tail Grafana Loki logs with LogQL inside DBX, with read-only AI tools.",
