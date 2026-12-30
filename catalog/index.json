@@ -17924,6 +17924,83 @@
       }
     },
     {
+      "id": "io.github.immask-rgb.dbx-charts-workbench",
+      "name": "DBX Charts",
+      "description": "ECharts-based data visualization workbench: project tree, multi-chart canvas, live configuration, read-only multiple data sources, 15 chart types (scatter fit/outliers/custom formula, K-line, heatmap, Pareto, waterfall and more), PNG/CSV export and AI/MCP tools.",
+      "publisher": "immask-rgb",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/icon.svg",
+      "tags": [
+        "visualization",
+        "charts",
+        "dashboard",
+        "ai",
+        "mcp"
+      ],
+      "permissions": [
+        "host.workbench",
+        "host.connections:read",
+        "host.data:read",
+        "host.schema:read",
+        "host.events",
+        "host.ai"
+      ],
+      "source": "https://github.com/Immask-rgb/dbx-charts-workbench/tree/v0.1.1",
+      "homepage": "https://github.com/Immask-rgb/dbx-charts-workbench",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.1",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-30T02:44:16.201Z",
+          "releaseNotes": "v0.1.1 — Security fix: escape dynamic labels (heatmap X/Y categories and cell value; waterfall step name, delta and running total) before interpolating them into custom ECharts HTML tooltips, preventing stored XSS from query results or AI/MCP-written chart data. Added regression tests with malicious label strings. Store descriptions now match the packaged manifest (15 chart types). Supersedes 0.1.0, which was not signed or listed.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-darwin-arm64.dbxp",
+              "sha256": "dd9a9df00ee012ae93119c7b0423abd2d8082aa244383c84f828df5a19b213b3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 933428
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-darwin-x64.dbxp",
+              "sha256": "a6e1ba8bc9a1b4c3787349ce956cd8ddc27b32689dacfad158926a7b0cbef020",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 960543
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-linux-arm64.dbxp",
+              "sha256": "5984ef28c599189885220fb92dbafcb46439b864a7723f27941efe3d55b35d96",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 957174
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-linux-x64.dbxp",
+              "sha256": "aafd47a4214ff75fec312cdf22ec152f384b295e7173ba52a1e3d9b72c8e3a9f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 986536
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-windows-x64.dbxp",
+              "sha256": "51aa8375db08c5911400869fd4400b63c0681a739ce03551bf2e90d6dd2aa846",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 930460
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX Charts",
+          "description": "基于 ECharts 的数据可视化工作台：项目树、多图表画布、实时配置、只读多数据源、15 种图表（散点拟合/离群点/自定义公式、K 线、热力图、帕累托、瀑布图等）、PNG/CSV 导出与 AI/MCP 工具。"
+        }
+      }
+    },
+    {
       "id": "io.github.jianfeigan.archery",
       "name": "Archery SQL Audit & Query (MCP)",
       "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
