@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "com.lwai.todo",
+  "publisher": "lwai",
+  "version": "1.0.0",
+  "name": "待办 Todo",
+  "description": "轻量待办（Todo）插件：分组管理任务，支持优先级、起止时间、子任务与里程碑、完成度进度条，以及列表 / 日历双视图。",
+  "tags": [
+    "todo",
+    "task",
+    "gtd",
+    "productivity",
+    "calendar"
+  ],
+  "icon": "https://raw.githubusercontent.com/lukelwai/dbx-todo/1.0.0/assets/plugin.svg",
+  "permissions": [],
+  "source": "https://github.com/lukelwai/dbx-todo",
+  "homepage": "https://github.com/lukelwai/dbx-todo",
+  "license": "Apache-2.0",
+  "releaseNotes": "1.增加周期任务类型，支持创建周期任务。2.记录模式新增按钮统一放到右上角。",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/lukelwai/dbx-todo/releases/download/1.0.0/com.lwai.todo-1.0.0-darwin-arm64.dbxp",
+      "sha256": "77870995cf74145ea1d603df73d465c82bbc57bc63c375a33664af730827075d",
+      "size": 5677003
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/lukelwai/dbx-todo/releases/download/1.0.0/com.lwai.todo-1.0.0-darwin-x64.dbxp",
+      "sha256": "7ea24510b9df7daf5f7ef41c95cee4cf5f0f38fd4ac86a38168ac631e53edaa6",
+      "size": 5886792
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/lukelwai/dbx-todo/releases/download/1.0.0/com.lwai.todo-1.0.0-linux-arm64.dbxp",
+      "sha256": "eddcb9fdf12dc2d6ead24b5b5ed02a0501908683b8345b7a144e4d58140b5bb7",
+      "size": 5362909
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/lukelwai/dbx-todo/releases/download/1.0.0/com.lwai.todo-1.0.0-linux-x64.dbxp",
+      "sha256": "673449ecdeb0645a3b0a89fb6bb4612d89f38b3bf200742670989b1c39bdd4a3",
+      "size": 5735039
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/lukelwai/dbx-todo/releases/download/1.0.0/com.lwai.todo-1.0.0-windows-x64.dbxp",
+      "sha256": "f2001963ffca2c73729f8b4bd26975ef2b33305ea5d7671e3c251b7aa813df46",
+      "size": 5801650
+    }
+  ]
+}
