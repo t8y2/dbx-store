@@ -4760,7 +4760,7 @@
       "description": "Lightweight project management inside DBX: workspaces, kanban tasks, Markdown docs, asset files, and an AI assistant.",
       "publisher": "nmgjiahang",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.3/icon.png",
+      "icon": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/icon.png",
       "tags": [
         "project-management",
         "kanban",
@@ -4769,17 +4769,59 @@
         "ai"
       ],
       "permissions": [
-        "host.workbench",
-        "host.storage",
         "host.ai",
+        "host.events",
         "host.observe:ai",
-        "host.events"
+        "host.storage",
+        "host.workbench"
       ],
-      "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.3",
+      "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.4",
       "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
       "license": "MIT",
-      "latestVersion": "0.8.3",
+      "latestVersion": "0.8.4",
       "versions": [
+        {
+          "version": "0.8.4",
+          "releasedAt": "2026-12-30T02:50:11.971Z",
+          "releaseNotes": "修复 Windows 下数据目录无法打开数据库、创建工作空间报错的问题（解决 #1 反馈）。\n\n- 修复 Windows 数据目录带 `\\\\?\\` 扩展路径前缀导致 SQLite 连接路径被截断、报 `storage initialization failed ... out of memory (14)` 的问题。\n- 统一 Windows、macOS、Linux 数据目录规整与标准 SQLite `file:` URI 路径格式，兼容中文、空格和 `?`、`#`、`%` 等特殊字符目录。\n- 切换数据目录改为先确认新库可用再写入配置，避免失败后重启仍报错；修复 Windows 目录选择器中文路径乱码。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-arm64.dbxp",
+              "sha256": "7ba0c21274e6fa1af9f3dea057b9a85585ef8777d22f2f911f073c8128119225",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8326838
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-x64.dbxp",
+              "sha256": "a4b1e4dbdd0c7a65f325f0b10b2cfa73f5cd5db1169a902c1cf9ce3fc9d08ec8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8616448
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-arm64.dbxp",
+              "sha256": "a27dcfe0652214ad4b34b3b64f503b3e3098f36307bd3ffe89e97fbade51f6f5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8332751
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-x64.dbxp",
+              "sha256": "ca04a8e035c0569cd98ee5291b21ca3d33bae825f85ae57f91600cf651c5ef1f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8770027
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-windows-x64.dbxp",
+              "sha256": "3f0f84f504051336f408f92a4a7f3143c49645d2a2ea08ac8d7ffcfc6c6c55a1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 8900306
+            }
+          ]
+        },
         {
           "version": "0.8.3",
           "releasedAt": "2026-12-23T11:12:45.954Z",
@@ -5830,7 +5872,7 @@
       "description": "Translation 即时翻译 —— 多引擎翻译插件，内置 9 类引擎：开箱即用的免费翻译服务、OpenAI 兼容大模型（DeepSeek、通义、智谱、Kimi、Ollama、vLLM 等）、本地 CLI 代理（claude / codex / 自定义）、DeepL、Google、百度、有道、阿里云、腾讯云；含流式输出、输入即译、引擎管理与翻译历史。",
       "publisher": "vyrnax",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.6/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/icon.svg",
       "tags": [
         "translation",
         "translate",
@@ -5843,11 +5885,53 @@
       "permissions": [
         "host.events"
       ],
-      "source": "https://github.com/vyrnax/dbx-plugin-translation/tree/v0.2.6",
+      "source": "https://github.com/vyrnax/dbx-plugin-translation/tree/v0.2.7",
       "homepage": "https://github.com/vyrnax/dbx-plugin-translation",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.6",
+      "latestVersion": "0.2.7",
       "versions": [
+        {
+          "version": "0.2.7",
+          "releasedAt": "2026-12-30T02:44:43.119Z",
+          "releaseNotes": "0.2.7：\n1、修复首次进入闪现「侧车不可用」误报\n2、必填项未填时就地标红并自动定位\n3、一次标出全部缺失项，不再逐个挤牙膏\n4、测试连接也先做本地校验，不再空跑一趟\n5、下拉框悬停高亮统一，深浅主题都清晰可见\n6、菜单光标改为原生惯例的箭头",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-darwin-arm64.dbxp",
+              "sha256": "6275b1b283a69b76039e10a367e7ac908fdd487342057351faaf76d0c9db1146",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4336609
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-darwin-x64.dbxp",
+              "sha256": "737f8266f83409816f4a45bc5c59a7d5bf06d8b83173322f487d04406adbd523",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4525393
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-linux-arm64.dbxp",
+              "sha256": "6e59f304e65a05def6e9c7ab399652a59dce505bc7214fc5b53bc565768f5951",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4043587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-linux-x64.dbxp",
+              "sha256": "016771585a75b49ce65c33284c7c98a977ff4f75235c5d479850c398079db4dd",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4378241
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-windows-x64.dbxp",
+              "sha256": "88f6e14128f6ecb1bb7764358d148a717c35c27b56ef41ebf5ca0f76cef04794",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4473994
+            }
+          ]
+        },
         {
           "version": "0.2.6",
           "releasedAt": "2026-12-24T09:47:23.870Z",
@@ -6464,10 +6548,10 @@
     {
       "id": "com.yank.api",
       "name": "YankAPI",
-      "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
+      "description": "HTTP 接口调试、项目与环境管理，支持 cURL 导入导出、接口文档导出和图片预览。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
       "publisher": "yank",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/icon.svg",
       "tags": [
         "http",
         "api",
@@ -6476,11 +6560,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.4",
+      "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.5",
       "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.4",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-30T02:44:39.205Z",
+          "releaseNotes": "新增项目接口文档导出，支持 OpenAPI 3.0.3（JSON、YAML）、Markdown 和 Word。图片响应可直接预览、查看和复制 Base64。响应体上限从 1 MiB 提高到 10 MiB。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-darwin-arm64.dbxp",
+              "sha256": "ebcb539cae7a579fcbfeb9866fdac0518a7ea4b4a3ef4ef815cbaa8973c27370",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4295613
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-darwin-x64.dbxp",
+              "sha256": "8162684ba01d9e5ab0538f748797795bc141b4717de9bc51292d16171b1e658e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4497187
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-linux-arm64.dbxp",
+              "sha256": "b7652c171641a8469fca81f08b36189280df522843577b5444a7099b2d865d5a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4250898
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-linux-x64.dbxp",
+              "sha256": "6742977532305fafccf76b162483387056840e773dc96040d4b858e9987cdba3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4516508
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-windows-x64.dbxp",
+              "sha256": "c57fe8611eacb5397af9ba2a64ba9db5423f42fce0bfa73e01031ebe661410e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4569217
+            }
+          ]
+        },
         {
           "version": "0.1.4",
           "releasedAt": "2026-12-28T04:36:52.146Z",
@@ -6527,7 +6653,7 @@
       "localizations": {
         "zh-CN": {
           "name": "YankAPI",
-          "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。"
+          "description": "HTTP 接口调试、项目与环境管理，支持 cURL 导入导出、接口文档导出和图片预览。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。"
         }
       }
     },
@@ -7018,14 +7144,58 @@
       "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
       "publisher": "zhjfs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/icon.svg",
       "tags": [],
-      "permissions": [],
-      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.3",
+      "permissions": [
+        "host.storage"
+      ],
+      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.5",
       "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.1.5",
       "versions": [
+        {
+          "version": "0.1.5",
+          "releasedAt": "2026-12-30T02:50:06.575Z",
+          "releaseNotes": "Browse now shows BytesMessage content: the message drawer detects UTF-8 text previews and renders them as text, and falls back to a hex dump (offset / hex / ASCII) for binary payloads, with total byte length and the 255-byte preview limit labeled. The copy button switches between copying the text and copying base64.\n\nAlso includes changes from 0.1.4: per-connection send history with quick refill/resend (up to 20 entries, storing the full message body and custom properties locally in plaintext; no connection credentials are stored), bulk delete for queues and topics, newest messages first in the message list, and a sticky message-panel header fix. The host.storage permission is used only for this local send history.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/com.zhjfs.activemq-0.1.5-darwin-arm64.dbxp",
+              "sha256": "ab038cee3da1746a7c634f4484babd121a7046eb13bacb943d2a93d981415515",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4371455
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/com.zhjfs.activemq-0.1.5-darwin-x64.dbxp",
+              "sha256": "f05c7a4443363807ae6a215da4d2249060e447fbef937598ccdef2cd77b08e81",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4595246
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/com.zhjfs.activemq-0.1.5-linux-arm64.dbxp",
+              "sha256": "08b498fdd6c2c470c0f9106a1cf8ccb06b51b3a4a21fc145b1f3ba3d4651fb00",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4356968
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/com.zhjfs.activemq-0.1.5-linux-x64.dbxp",
+              "sha256": "5fd36fc39449d7cd821b4ee23efcf2eb871be122d9acaa32c3d585dc4d647a51",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4657864
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.5/com.zhjfs.activemq-0.1.5-windows-x64.dbxp",
+              "sha256": "4a711a22f341b5f4efbefb416f5843d0e173730016fe7998dc792c885cf2b034",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4677097
+            }
+          ]
+        },
         {
           "version": "0.1.3",
           "releasedAt": "2026-12-28T04:19:42.379Z",
@@ -12975,7 +13145,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus AI assistant, SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -12983,19 +13153,61 @@
         "remote"
       ],
       "permissions": [
-        "host.ai",
-        "host.binary",
-        "host.clipboard:read",
         "host.events",
+        "host.binary",
         "host.filesystem",
+        "host.workbench",
         "host.storage",
-        "host.workbench"
+        "host.clipboard:read",
+        "host.ai"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.8",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.9",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.8",
+      "latestVersion": "0.1.9",
       "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2026-12-30T02:43:08.279Z",
+          "releaseNotes": "Fixes Chinese IME input in the terminal: pressing Caps Lock (or any other non-IME key) while pinyin pre-edit is composing no longer leaks or duplicates the text, e.g. dock → dockdock. Also fixes duplicate commits after IME switches in main and split terminals, keeps the terminal bottom row clear of the command marker and AI fix bar, ranks command suggestions/history by usage, adds a no-session home page, redesigns the AI assistant empty state and composer toolbar with an IME-safe Enter and a 15-minute inactivity timeout, adds RDP scale factor, RDP/VNC IME-safe input and a VNC view-only mode.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-darwin-arm64.dbxp",
+              "sha256": "f191ab3aad999387a3157e2d78d7b823d7d12e86ab62e9b6206fef53fd7bf613",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16548958
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-darwin-x64.dbxp",
+              "sha256": "3e32e1286d18a7503d3a793e1cd4956adf6d48594ff7c9228c9e0187b33fde5c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17262620
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-linux-arm64.dbxp",
+              "sha256": "2388ba21aec2e9b67a77bd2ecf373c40f2dd1d12c8614dc4eb765c1298a07a54",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17980030
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-linux-x64.dbxp",
+              "sha256": "261c41eb5a164a088b249aa53babe62702b549ba6a013d2eccfbd3e68865d915",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18516052
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-windows-x64.dbxp",
+              "sha256": "9e166adef05230968537b4f6e0d19678350c02972dae841a184dd8410588c3c6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16180619
+            }
+          ]
+        },
         {
           "version": "0.1.8",
           "releasedAt": "2026-12-17T12:18:41.370Z",
@@ -13251,12 +13463,12 @@
       ],
       "localizations": {
         "zh-CN": {
-          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。",
-          "name": "终端远程X"
+          "name": "终端远程X",
+          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
-          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。",
-          "name": "终端远程X"
+          "name": "终端远程X",
+          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
     },
@@ -17373,7 +17585,7 @@
       "description": "Connect to Huawei LocalCSE (ServiceComb ServiceCenter & Kie) to manage microservices, instances, schemas, and configurations with DBX MCP support.",
       "publisher": "forthedreamhy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.1.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/icon.svg",
       "tags": [
         "localcse",
         "servicecomb",
@@ -17386,11 +17598,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.1.0",
+      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.2.0",
       "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-30T02:46:48.316Z",
+          "releaseNotes": "Rewrote the plugin sidecar backend from Go to Rust (ureq + rustls), cutting package size by ~70% while maintaining full compatibility with ServiceCenter v4, Kie v1, the workbench UI, and all 16 DBX MCP tools.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/io.github.forthedreamhy.localcse-0.2.0-darwin-arm64.dbxp",
+              "sha256": "fe602d06b56147236da16460e77ddaefe4f6a80aafd3dd1f40bab4f0f8572afa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1384524
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/io.github.forthedreamhy.localcse-0.2.0-darwin-x64.dbxp",
+              "sha256": "f4067d6702dd0e5bb9cab1036faf849cff739bf7ede38dcd636e02200c09adc7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1466750
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/io.github.forthedreamhy.localcse-0.2.0-linux-arm64.dbxp",
+              "sha256": "c66f77154bbb9b29b99819c5952acb5f929f47a168916fc2272b783615ea1cf9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1472729
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/io.github.forthedreamhy.localcse-0.2.0-linux-x64.dbxp",
+              "sha256": "49c9164bfece3b91aed8695859ec99e0e107a6c422be095b323337159c2a00f7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1534180
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/io.github.forthedreamhy.localcse-0.2.0-windows-x64.dbxp",
+              "sha256": "59c49710bc8583a29c94d6ffe7a3ab1e0a5484781a6d85d8e6e88d4a32f6dec1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1468736
+            }
+          ]
+        },
         {
           "version": "0.1.0",
           "releasedAt": "2026-12-19T17:02:15.792Z",
@@ -17920,6 +18174,83 @@
         "en": {
           "name": "Data Converter",
           "description": "Convert anything in one DBX workbench panel: 13 formats (JSON / YAML / XML / Properties / TOML / INI / .env / CSV / TSV / Query / Headers / Cookie / HTML) in any combination, JSONPath / jq queries with JSON Schema validation, eight escape tools (URL / Base64 / HTML / JSON / Unicode / Hex / SQL / Regex), batch text to SQL (IN / NOT IN / INSERT — ideographic commas, full-width commas and pipes all split, whitespace cleaned up afterwards), select anything in any editor and right-click to encode, clean up, build SQL or copy it as a QR image — results go straight to the clipboard, .xlsx / .csv / .tsv to JSON, Image ⇄ Base64, and a Byte Converter (B/KB/MB/GB/TB/PB on both the 1000 and 1024 scales, exact ⇄ human readable, batch totals, plus hex dump / byte array / binary string). A CSV Editor page puts a CodeMirror source pane next to an editable grid: 100k rows without freezing, two-way cursor sync, in-cell editing plus a CodeMirror popup for long values, editable headers, row/column insert-delete-sort with undo, find & replace one at a time, the matching cell highlighted in the source, and a Markdown preview rendered as a real table; A Code Gen page turns a JSON sample or a CREATE TABLE into TypeScript / Go / Java / Python models, and a Chart page renders an ECharts option (or bare numbers) as a real chart, 700 x 400 by default with custom width and height, exported as PNG or SVG. A Time Converter turns timestamps and dates into each other (local, T-separated, UTC, ISO 8601, relative) one value per line with foldable results. A Data Stats page turns delimited text into count / sum / mean / max / min / distinct / standard deviation, optionally grouped by another column, with source line numbers in the preview and two-way caret syncing, click a cell to copy it, hide the columns you don't need, and big tables lazy-load in batches. A SQL Analysis page queries a pasted table in place through its own plain-JS offline engine (SELECT / WHERE / GROUP BY + HAVING / ORDER BY / DISTINCT / LIMIT, six aggregates and twelve scalar functions); Chinese column names complete as you type, clicking a preview header inserts the column, right-clicking a selection runs it, the gutter triangle re-runs a single statement, `--` and `//` comments are both understood (a comment is not a statement), the result says which statement produced it, and the statement you wrote is still there next time, several statements run one at a time in their own tabs with a failing one never stopping the rest, and nothing ever runs on its own — data comes in as .csv / .tsv / .txt / .xlsx and as .json (an array is flattened into a table, top level only, nested values become one cell) and statements as .sql. A QR code page turns any text into a batch of codes (size, error correction, margin and colours adjustable, an icon in the middle, PNG or SVG export) or decodes pictures back into text. A URL analysis page splits lines of URLs into scheme / credentials / host / port / path / params / fragment, with click-to-locate between the source line numbers and the result cards, and applies per-family rules — web, FTP / SFTP, SSH / SCP and database connection strings (`jdbc` kept apart from its `mysql` driver, database names and `;databaseName=…` properties both read, default ports known per driver; bare `mysql://…` works the same way, and domestic engines such as DM, Kingbase, Oscar, GBase, HighGo and openGauss plus NebulaGraph, the TDengine / IoTDB / InfluxDB time-series family, MQTT over WebSocket and etcd are recognised); every field, key, value or single-record JSON copies on its own. The navigation bar is yours to arrange: drag the sixteen entries into your own order, pin the ones you use most (they are the last to fall into More when the window narrows), and keep the bar sticky; the setup is remembered along with the layout. Reopening lands on whatever you used last — a page, or a specific pair of formats. A JSON Formatter page indents / minifies / sorts keys (ascending or descending, big integers keep every digit) and points errors at the exact line and column; 4 MB of source stays editable and an 8 MB result stays highlighted, anything larger runs in slices with progress and a cancel button, results fold into `{ … }  // N items`, and an array of objects becomes a table (first-level keys only, virtual scrolling, per-field search, click a cell for the full value). Pure frontend, no backend, works offline."
+        }
+      }
+    },
+    {
+      "id": "io.github.immask-rgb.dbx-charts-workbench",
+      "name": "DBX Charts",
+      "description": "ECharts-based data visualization workbench: project tree, multi-chart canvas, live configuration, read-only multiple data sources, 15 chart types (scatter fit/outliers/custom formula, K-line, heatmap, Pareto, waterfall and more), PNG/CSV export and AI/MCP tools.",
+      "publisher": "immask-rgb",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/icon.svg",
+      "tags": [
+        "visualization",
+        "charts",
+        "dashboard",
+        "ai",
+        "mcp"
+      ],
+      "permissions": [
+        "host.workbench",
+        "host.connections:read",
+        "host.data:read",
+        "host.schema:read",
+        "host.events",
+        "host.ai"
+      ],
+      "source": "https://github.com/Immask-rgb/dbx-charts-workbench/tree/v0.1.1",
+      "homepage": "https://github.com/Immask-rgb/dbx-charts-workbench",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.1",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-30T02:44:16.201Z",
+          "releaseNotes": "v0.1.1 — Security fix: escape dynamic labels (heatmap X/Y categories and cell value; waterfall step name, delta and running total) before interpolating them into custom ECharts HTML tooltips, preventing stored XSS from query results or AI/MCP-written chart data. Added regression tests with malicious label strings. Store descriptions now match the packaged manifest (15 chart types). Supersedes 0.1.0, which was not signed or listed.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-darwin-arm64.dbxp",
+              "sha256": "dd9a9df00ee012ae93119c7b0423abd2d8082aa244383c84f828df5a19b213b3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 933428
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-darwin-x64.dbxp",
+              "sha256": "a6e1ba8bc9a1b4c3787349ce956cd8ddc27b32689dacfad158926a7b0cbef020",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 960543
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-linux-arm64.dbxp",
+              "sha256": "5984ef28c599189885220fb92dbafcb46439b864a7723f27941efe3d55b35d96",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 957174
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-linux-x64.dbxp",
+              "sha256": "aafd47a4214ff75fec312cdf22ec152f384b295e7173ba52a1e3d9b72c8e3a9f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 986536
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.immask-rgb.dbx-charts-workbench/0.1.1/io.github.immask-rgb.dbx-charts-workbench-0.1.1-windows-x64.dbxp",
+              "sha256": "51aa8375db08c5911400869fd4400b63c0681a739ce03551bf2e90d6dd2aa846",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 930460
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX Charts",
+          "description": "基于 ECharts 的数据可视化工作台：项目树、多图表画布、实时配置、只读多数据源、15 种图表（散点拟合/离群点/自定义公式、K 线、热力图、帕累托、瀑布图等）、PNG/CSV 导出与 AI/MCP 工具。"
         }
       }
     },
@@ -20666,10 +20997,10 @@
     {
       "id": "io.github.smallrob.sql-review",
       "name": "SQL Review",
-      "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能与结构质量；附按方言组织的最佳实践库，评审时联动推荐优化建议；v0.3.0 提供独立的跨文件架构评审页（虚拟数据字典 + ARCH 规则集，独立评分）。不连库、不执行 SQL。",
+      "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能（含慢查询形态与执行计划）与结构质量；附按方言组织的最佳实践库与跨文件架构评审。v0.3.2 新增插件内 AI 解读/优化（支持 DeepSeek 等 OpenAI 兼容模型），并提供「SQL Review 工作区」连接，让 DBX 内置 AI 助手（Agent 模式）可实际调用 6 个只读评审工具。不连数据库、不执行 SQL。",
       "publisher": "smallrob",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/icon.svg",
       "tags": [
         "sql",
         "review",
@@ -20677,16 +21008,59 @@
         "migration",
         "security",
         "best-practices",
-        "performance"
+        "performance",
+        "ai"
       ],
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/SmallRob/dbx-sql-review/tree/v0.3.1",
+      "source": "https://github.com/SmallRob/dbx-sql-review/tree/v0.3.2",
       "homepage": "https://github.com/SmallRob/dbx-sql-review",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.1",
+      "latestVersion": "0.3.2",
       "versions": [
+        {
+          "version": "0.3.2",
+          "releasedAt": "2026-12-30T02:44:10.621Z",
+          "releaseNotes": "v0.3.2：修复内置 AI 助手无法调用评审工具的问题——新增无需数据库凭据的「SQL Review 工作区」连接（connection-provider）；新建并打开连接、在 AI 助手的 Agent 模式中附加后，模型即可调用 sql_review / sql_review_result / sql_optimize / sql_rules / sql_best_practices / sql_schema_review 六个只读工具。新增插件内 AI 解读、优化建议与追问（可在插件内配置 DeepSeek 等 OpenAI 兼容模型；API Key 默认仅页面内存或服务端环境变量 DEEPSEEK_API_KEY，显式勾选才保存到插件数据目录 0600；仅点击时发送当前 SQL 与静态评审摘要）。同时整合 v0.3.1 慢查询静态规则（SQL028 深分页 / SQL029 超大 IN / SQL039 多表扇出）与执行计划评审（ShowPlan XML / MySQL EXPLAIN / PostgreSQL EXPLAIN / SQLite，SQL045–SQL049、SQL055–SQL057），规则总数 72。仍不连接数据库、不执行被评审 SQL。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/io.github.smallrob.sql-review-0.3.2-darwin-arm64.dbxp",
+              "sha256": "6f179937249992af84cfd7430798bdc409626d1a6a8791d4c2a9014c1f789fee",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3140908
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/io.github.smallrob.sql-review-0.3.2-darwin-x64.dbxp",
+              "sha256": "553af72391119845f6f139bcfc604939331e194d36d702775616b08c693a47e4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5140957
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/io.github.smallrob.sql-review-0.3.2-linux-arm64.dbxp",
+              "sha256": "1e9710e42e74eb808b4f934c8c095e2e3646adb47a30e5a4fa02953985bf0d85",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4869013
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/io.github.smallrob.sql-review-0.3.2-linux-x64.dbxp",
+              "sha256": "303c24b0bf3a840cec87202e40565c31a292a066729a02eceb67eda01bc62518",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5202898
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.smallrob.sql-review/0.3.2/io.github.smallrob.sql-review-0.3.2-windows-x64.dbxp",
+              "sha256": "d74ac222a33ea56b24dbfd676b263c0b4d1713cdbf697070031d321d35609faa",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5215806
+            }
+          ]
+        },
         {
           "version": "0.3.1",
           "releasedAt": "2026-11-25T03:10:18.188Z",
@@ -20943,11 +21317,11 @@
       "localizations": {
         "en": {
           "name": "SQL Review",
-          "description": "Static SQL review workbench: rule-based checks for destructive changes, migration hygiene, performance and schema quality, plus a dialect-aware best-practice catalog surfaced during review. v0.3.0 ships a standalone cross-file architecture review page over a virtual data dictionary with ARCH rules; the architecture score is independent of the six-dimension SQL quality score. Never connects to a database and never executes the SQL under review."
+          "description": "Static SQL review workbench: rule-based checks for destructive changes, migration hygiene, performance (including slow-query shapes and execution plans) and schema quality, plus a dialect-aware best-practice catalog and cross-file architecture review. v0.3.2 adds in-plugin AI interpretation/optimization for OpenAI-compatible models such as DeepSeek and a credential-free 'SQL Review 工作区' connection so DBX's built-in AI assistant can actually call the six read-only review tools. Never connects to a database and never executes the SQL under review."
         },
         "zh-CN": {
           "name": "SQL 评审台",
-          "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能与结构质量；附按方言组织的最佳实践库，评审时联动推荐优化建议；v0.3.0 提供独立的跨文件架构评审页（虚拟数据字典 + ARCH 规则集），架构分独立评分，不计入六维质量分。不连库、不执行 SQL。"
+          "description": "静态 SQL 评审台：规则化评审破坏性变更、迁移规范、性能（含慢查询形态与执行计划）与结构质量；附按方言组织的最佳实践库与跨文件架构评审。支持插件内 AI 解读/优化（可选配置 DeepSeek 等 OpenAI 兼容模型），并提供「SQL Review 工作区」连接供 DBX 内置 AI 调用 6 个只读评审工具。不连数据库、不执行 SQL。"
         }
       }
     },
@@ -22287,7 +22661,7 @@
       "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
       "publisher": "wildan14ar",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/icon.svg",
       "tags": [
         "bi",
         "dashboard",
@@ -22301,11 +22675,53 @@
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.80",
       "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
       "license": "Apache-2.0",
-      "latestVersion": "0.20.78",
+      "latestVersion": "0.20.80",
       "versions": [
+        {
+          "version": "0.20.80",
+          "releasedAt": "2026-12-30T02:42:49.303Z",
+          "releaseNotes": "Fixes dashboards that could be damaged when an AI tool saved while BITools was open. One Export button, a canvas that fills the screen, and choosing a connection always lets DBX ask for access. In DBX web, dashboards are stored on the server.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-darwin-arm64.dbxp",
+              "sha256": "4e75d788ca3a28a1e5a97e75b6926effbf3d8d387a99749efb5f84c53030f88b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1014707
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-darwin-x64.dbxp",
+              "sha256": "8417d90d5b6ca20e0cd75723761b5ae09cc4c15ef2b6f4e6b8b63467ac6c5fef",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1076036
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-linux-arm64.dbxp",
+              "sha256": "f835798c6d9fc57e64d4f15b31bd775c342a664c2ca4bf07e3bc79f449665fa5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1038435
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-linux-x64.dbxp",
+              "sha256": "14b752d77120ccb3c4c1ef54836d25f8e4b577965cd14bc57938e59a633bc525",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1103109
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-windows-x64.dbxp",
+              "sha256": "e96ac675af43f68b07ed51ef5382f19341adeaf91a16b502c61ed138ce0139f0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1040703
+            }
+          ]
+        },
         {
           "version": "0.20.78",
           "releasedAt": "2026-12-28T04:15:27.296Z",

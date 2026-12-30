@@ -4,7 +4,7 @@
   "description": "Translation 即时翻译 —— 多引擎翻译插件，内置 9 类引擎：开箱即用的免费翻译服务、OpenAI 兼容大模型（DeepSeek、通义、智谱、Kimi、Ollama、vLLM 等）、本地 CLI 代理（claude / codex / 自定义）、DeepL、Google、百度、有道、阿里云、腾讯云；含流式输出、输入即译、引擎管理与翻译历史。",
   "publisher": "vyrnax",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/vyrnax/dbx-plugin-translation/v0.2.6/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/vyrnax/dbx-plugin-translation/v0.2.7/assets/plugin.svg",
   "tags": [
     "translation",
     "translate",
@@ -17,10 +17,10 @@
   "permissions": [
     "host.events"
   ],
-  "source": "https://github.com/vyrnax/dbx-plugin-translation/tree/v0.2.6",
+  "source": "https://github.com/vyrnax/dbx-plugin-translation/tree/v0.2.7",
   "homepage": "https://github.com/vyrnax/dbx-plugin-translation",
   "license": "Apache-2.0",
-  "latestVersion": "0.2.6",
+  "latestVersion": "0.2.7",
   "versions": [
     {
       "version": "0.2.2",
@@ -229,6 +229,48 @@
           "sha256": "ac36c5e08da9810e0c4401ed8dcebe121353584a1420baeb3e61437a5bf6c15e",
           "signingKeyId": "dbx-store-release-2026",
           "size": 4469423
+        }
+      ]
+    },
+    {
+      "version": "0.2.7",
+      "releasedAt": "2026-12-30T02:44:43.119Z",
+      "releaseNotes": "0.2.7：\n1、修复首次进入闪现「侧车不可用」误报\n2、必填项未填时就地标红并自动定位\n3、一次标出全部缺失项，不再逐个挤牙膏\n4、测试连接也先做本地校验，不再空跑一趟\n5、下拉框悬停高亮统一，深浅主题都清晰可见\n6、菜单光标改为原生惯例的箭头",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-darwin-arm64.dbxp",
+          "sha256": "6275b1b283a69b76039e10a367e7ac908fdd487342057351faaf76d0c9db1146",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4336609
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-darwin-x64.dbxp",
+          "sha256": "737f8266f83409816f4a45bc5c59a7d5bf06d8b83173322f487d04406adbd523",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4525393
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-linux-arm64.dbxp",
+          "sha256": "6e59f304e65a05def6e9c7ab399652a59dce505bc7214fc5b53bc565768f5951",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4043587
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-linux-x64.dbxp",
+          "sha256": "016771585a75b49ce65c33284c7c98a977ff4f75235c5d479850c398079db4dd",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4378241
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.vyrnax.translation/0.2.7/com.vyrnax.translation-0.2.7-windows-x64.dbxp",
+          "sha256": "88f6e14128f6ecb1bb7764358d148a717c35c27b56ef41ebf5ca0f76cef04794",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4473994
         }
       ]
     }

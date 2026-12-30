@@ -1,10 +1,10 @@
 {
   "id": "com.yank.api",
   "name": "YankAPI",
-  "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
+  "description": "HTTP 接口调试、项目与环境管理，支持 cURL 导入导出、接口文档导出和图片预览。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
   "publisher": "yank",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/YankJun/dbx-plugin-yank-api/v0.1.4/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/YankJun/dbx-plugin-yank-api/v0.1.5/assets/plugin.svg",
   "tags": [
     "http",
     "api",
@@ -13,10 +13,10 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.4",
+  "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.5",
   "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.4",
+  "latestVersion": "0.1.5",
   "versions": [
     {
       "version": "0.1.4",
@@ -59,12 +59,54 @@
           "size": 4394910
         }
       ]
+    },
+    {
+      "version": "0.1.5",
+      "releasedAt": "2026-12-30T02:44:39.205Z",
+      "releaseNotes": "新增项目接口文档导出，支持 OpenAPI 3.0.3（JSON、YAML）、Markdown 和 Word。图片响应可直接预览、查看和复制 Base64。响应体上限从 1 MiB 提高到 10 MiB。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-darwin-arm64.dbxp",
+          "sha256": "ebcb539cae7a579fcbfeb9866fdac0518a7ea4b4a3ef4ef815cbaa8973c27370",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4295613
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-darwin-x64.dbxp",
+          "sha256": "8162684ba01d9e5ab0538f748797795bc141b4717de9bc51292d16171b1e658e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4497187
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-linux-arm64.dbxp",
+          "sha256": "b7652c171641a8469fca81f08b36189280df522843577b5444a7099b2d865d5a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4250898
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-linux-x64.dbxp",
+          "sha256": "6742977532305fafccf76b162483387056840e773dc96040d4b858e9987cdba3",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4516508
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.5/com.yank.api-0.1.5-windows-x64.dbxp",
+          "sha256": "c57fe8611eacb5397af9ba2a64ba9db5423f42fce0bfa73e01031ebe661410e6",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4569217
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "YankAPI",
-      "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。"
+      "description": "HTTP 接口调试、项目与环境管理，支持 cURL 导入导出、接口文档导出和图片预览。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。"
     }
   }
 }
