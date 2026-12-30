@@ -1,10 +1,10 @@
 {
   "id": "com.nmgjiahang.dbx-plugin-pm",
-  "name": "Light PM",
-  "description": "Lightweight project management inside DBX: workspaces, kanban tasks, Markdown docs, asset files, and an AI assistant.",
+  "name": "轻量项目管理",
+  "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。",
   "publisher": "nmgjiahang",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/nmgwr/dbx_plugin_projectManager/v0.8.0/assets/plugin.png",
+  "icon": "https://raw.githubusercontent.com/nmgwr/dbx_plugin_projectManager/v0.8.4/assets/plugin.png",
   "tags": [
     "project-management",
     "kanban",
@@ -13,16 +13,16 @@
     "ai"
   ],
   "permissions": [
-    "host.workbench",
-    "host.storage",
     "host.ai",
+    "host.events",
     "host.observe:ai",
-    "host.events"
+    "host.storage",
+    "host.workbench"
   ],
   "source": "https://github.com/nmgwr/dbx_plugin_projectManager/tree/v0.8.3",
   "homepage": "https://github.com/nmgwr/dbx_plugin_projectManager",
   "license": "MIT",
-  "latestVersion": "0.8.3",
+  "latestVersion": "0.8.4",
   "versions": [
     {
       "version": "0.8.0",
@@ -149,12 +149,54 @@
           "size": 8887747
         }
       ]
+    },
+    {
+      "version": "0.8.4",
+      "releasedAt": "2026-12-30T02:50:11.971Z",
+      "releaseNotes": "修复 Windows 下数据目录无法打开数据库、创建工作空间报错的问题（解决 #1 反馈）。\n\n- 修复 Windows 数据目录带 `\\\\?\\` 扩展路径前缀导致 SQLite 连接路径被截断、报 `storage initialization failed ... out of memory (14)` 的问题。\n- 统一 Windows、macOS、Linux 数据目录规整与标准 SQLite `file:` URI 路径格式，兼容中文、空格和 `?`、`#`、`%` 等特殊字符目录。\n- 切换数据目录改为先确认新库可用再写入配置，避免失败后重启仍报错；修复 Windows 目录选择器中文路径乱码。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-arm64.dbxp",
+          "sha256": "7ba0c21274e6fa1af9f3dea057b9a85585ef8777d22f2f911f073c8128119225",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8326838
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-darwin-x64.dbxp",
+          "sha256": "a4b1e4dbdd0c7a65f325f0b10b2cfa73f5cd5db1169a902c1cf9ce3fc9d08ec8",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8616448
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-arm64.dbxp",
+          "sha256": "a27dcfe0652214ad4b34b3b64f503b3e3098f36307bd3ffe89e97fbade51f6f5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8332751
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-linux-x64.dbxp",
+          "sha256": "ca04a8e035c0569cd98ee5291b21ca3d33bae825f85ae57f91600cf651c5ef1f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8770027
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.nmgjiahang.dbx-plugin-pm/0.8.4/com.nmgjiahang.dbx-plugin-pm-0.8.4-windows-x64.dbxp",
+          "sha256": "3f0f84f504051336f408f92a4a7f3143c49645d2a2ea08ac8d7ffcfc6c6c55a1",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 8900306
+        }
+      ]
     }
   ],
   "localizations": {
     "zh-CN": {
       "name": "轻量项目管理",
-      "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件与 AI 助手。"
+      "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。"
     }
   }
 }
