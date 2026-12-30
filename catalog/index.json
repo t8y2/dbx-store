@@ -12975,7 +12975,7 @@
       "description": "Support SSH, Telnet, VNC, RDP, serial and local shell, plus AI assistant, SFTP management, Docker panel, host monitoring, command management and more — a unified DBX terminal and remote desktop workbench.",
       "publisher": "apolloqi",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.8/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -12983,19 +12983,61 @@
         "remote"
       ],
       "permissions": [
-        "host.ai",
-        "host.binary",
-        "host.clipboard:read",
         "host.events",
+        "host.binary",
         "host.filesystem",
+        "host.workbench",
         "host.storage",
-        "host.workbench"
+        "host.clipboard:read",
+        "host.ai"
       ],
-      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.8",
+      "source": "https://github.com/apolloqi123/dbx-plugin-remotex/tree/remotex-v0.1.9",
       "homepage": "https://github.com/apolloqi123/dbx-plugin-remotex",
       "license": "MIT",
-      "latestVersion": "0.1.8",
+      "latestVersion": "0.1.9",
       "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2026-12-30T02:43:08.279Z",
+          "releaseNotes": "Fixes Chinese IME input in the terminal: pressing Caps Lock (or any other non-IME key) while pinyin pre-edit is composing no longer leaks or duplicates the text, e.g. dock → dockdock. Also fixes duplicate commits after IME switches in main and split terminals, keeps the terminal bottom row clear of the command marker and AI fix bar, ranks command suggestions/history by usage, adds a no-session home page, redesigns the AI assistant empty state and composer toolbar with an IME-safe Enter and a 15-minute inactivity timeout, adds RDP scale factor, RDP/VNC IME-safe input and a VNC view-only mode.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-darwin-arm64.dbxp",
+              "sha256": "f191ab3aad999387a3157e2d78d7b823d7d12e86ab62e9b6206fef53fd7bf613",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16548958
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-darwin-x64.dbxp",
+              "sha256": "3e32e1286d18a7503d3a793e1cd4956adf6d48594ff7c9228c9e0187b33fde5c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17262620
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-linux-arm64.dbxp",
+              "sha256": "2388ba21aec2e9b67a77bd2ecf373c40f2dd1d12c8614dc4eb765c1298a07a54",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17980030
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-linux-x64.dbxp",
+              "sha256": "261c41eb5a164a088b249aa53babe62702b549ba6a013d2eccfbd3e68865d915",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18516052
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.remotex/0.1.9/io.dbx.remotex-0.1.9-windows-x64.dbxp",
+              "sha256": "9e166adef05230968537b4f6e0d19678350c02972dae841a184dd8410588c3c6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16180619
+            }
+          ]
+        },
         {
           "version": "0.1.8",
           "releasedAt": "2026-12-17T12:18:41.370Z",
@@ -13251,12 +13293,12 @@
       ],
       "localizations": {
         "zh-CN": {
-          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。",
-          "name": "终端远程X"
+          "name": "终端远程X",
+          "description": "支持SSH、Telnet、VNC、RDP、串口与本地 Shell ，另有AI助手、Sftp文件管理、Docker面板、主机监控、命令管理等多项便捷功能，统一的 DBX 终端与远程桌面工作台。"
         },
         "zh-TW": {
-          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。",
-          "name": "终端远程X"
+          "name": "终端远程X",
+          "description": "支援 SSH、Telnet、VNC、RDP、序列埠與本機 Shell，另有 AI 助手、SFTP 檔案管理、Docker 面板、主機監控、指令管理等多項便捷功能，統一的 DBX 終端與遠端桌面工作台。"
         }
       }
     },
