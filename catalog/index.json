@@ -22406,7 +22406,7 @@
       "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
       "publisher": "wildan14ar",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/icon.svg",
       "tags": [
         "bi",
         "dashboard",
@@ -22420,11 +22420,53 @@
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.80",
       "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
       "license": "Apache-2.0",
-      "latestVersion": "0.20.78",
+      "latestVersion": "0.20.80",
       "versions": [
+        {
+          "version": "0.20.80",
+          "releasedAt": "2026-12-30T02:42:49.303Z",
+          "releaseNotes": "Fixes dashboards that could be damaged when an AI tool saved while BITools was open. One Export button, a canvas that fills the screen, and choosing a connection always lets DBX ask for access. In DBX web, dashboards are stored on the server.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-darwin-arm64.dbxp",
+              "sha256": "4e75d788ca3a28a1e5a97e75b6926effbf3d8d387a99749efb5f84c53030f88b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1014707
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-darwin-x64.dbxp",
+              "sha256": "8417d90d5b6ca20e0cd75723761b5ae09cc4c15ef2b6f4e6b8b63467ac6c5fef",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1076036
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-linux-arm64.dbxp",
+              "sha256": "f835798c6d9fc57e64d4f15b31bd775c342a664c2ca4bf07e3bc79f449665fa5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1038435
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-linux-x64.dbxp",
+              "sha256": "14b752d77120ccb3c4c1ef54836d25f8e4b577965cd14bc57938e59a633bc525",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1103109
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.80/io.github.wildan14ar.bitools-0.20.80-windows-x64.dbxp",
+              "sha256": "e96ac675af43f68b07ed51ef5382f19341adeaf91a16b502c61ed138ce0139f0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1040703
+            }
+          ]
+        },
         {
           "version": "0.20.78",
           "releasedAt": "2026-12-28T04:15:27.296Z",
