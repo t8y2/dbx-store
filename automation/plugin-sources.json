@@ -420,6 +420,11 @@
       "repository": "wildan14ar/DBX-BITools-Plugin",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "sav7ng/dbx-plugin-zentao",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
