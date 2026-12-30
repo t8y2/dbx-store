@@ -1,0 +1,70 @@
+{
+  "id": "com.yank.api",
+  "name": "YankAPI",
+  "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
+  "publisher": "yank",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/YankJun/dbx-plugin-yank-api/v0.1.4/assets/plugin.svg",
+  "tags": [
+    "http",
+    "api",
+    "dbx-plugin"
+  ],
+  "permissions": [
+    "host.workbench"
+  ],
+  "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.4",
+  "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.4",
+  "versions": [
+    {
+      "version": "0.1.4",
+      "releasedAt": "2026-12-28T04:36:52.146Z",
+      "releaseNotes": "修复商店中文元数据校验错误，保留项目分组、两级目录和请求草稿自动恢复功能。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-darwin-arm64.dbxp",
+          "sha256": "e0f03600ce42c89152284d7957cba41828eb40ed787d026102aa5123ebb77631",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4122083
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-darwin-x64.dbxp",
+          "sha256": "ac32b58a4d5612e0d7023e2d26160da9174ce1653fe523e569ac60f306db98e0",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4323640
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-linux-arm64.dbxp",
+          "sha256": "411783b353aa55e893297279a066d179cbb4f5bc359b1a25c311fc2fe208bb47",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4077330
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-linux-x64.dbxp",
+          "sha256": "bc99ad3380cce7d5f547a1196fae4a578c8c8f5d86fab7ffbc619acbc6c7de01",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4342991
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-windows-x64.dbxp",
+          "sha256": "614d8ac8f41890b90f22a56ff31e825e6e671e2d5e0fafdcd352861960f7f575",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 4394910
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "YankAPI",
+      "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。"
+    }
+  }
+}

@@ -618,17 +618,31 @@
       "description": "The draw.io diagram editor bundled inside the DBX sandbox, with offline editing and mathematical typesetting.",
       "publisher": "ccllzz111",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.22/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.24/icon.svg",
       "tags": [
         "diagrams",
         "drawio"
       ],
       "permissions": [],
-      "source": "https://github.com/ccllzz111/dbx-plugin-draw/tree/v0.3.22",
+      "source": "https://github.com/ccllzz111/dbx-plugin-draw/tree/v0.3.24",
       "homepage": "https://github.com/ccllzz111/dbx-plugin-draw",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.22",
+      "latestVersion": "0.3.24",
       "versions": [
+        {
+          "version": "0.3.24",
+          "releasedAt": "2026-12-28T04:19:36.780Z",
+          "releaseNotes": "0.3.24 — Switch between Simplified Chinese, English and Follow DBX from the bottom toolbar without reloading the diagram. The choice lasts for the current tab in DBX Web 0.6.66. Includes the 0.3.23 fix for a blank editor on ordinary HTTP origins.\n\n0.3.24 — 在底部工具栏切换简体中文、English 或跟随 DBX，无需重新加载图表。DBX Web 0.6.66 的选择仅在当前标签页有效。包含 0.3.23 对普通 HTTP 域名下编辑器白屏的修复。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/ccllzz111.dbx-draw/0.3.24/ccllzz111.dbx-draw-0.3.24-universal.dbxp",
+              "sha256": "50b62040853d971c7ee8f04479d2676d67acfeb3c33b61a957ef545152fd29d1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18714305
+            }
+          ]
+        },
         {
           "version": "0.3.22",
           "releasedAt": "2026-09-20T09:08:45.775Z",
@@ -1060,22 +1074,37 @@
     {
       "id": "com.bakciam.win7-minesweeper",
       "name": "Win7 Minesweeper",
-      "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, and auto-save.",
+      "description": "Authentic Windows 7 Minesweeper with Glossy Blue and Garden skins, 3x3 first-click safety, chording, Replay This Game, Top 5 stats, auto-save, and Cloud Leaderboards (Daily/Weekly/Monthly).",
       "publisher": "bakciam",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.0.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.1.0/icon.svg",
       "tags": [
         "game",
         "minesweeper"
       ],
       "permissions": [
-        "host.storage"
+        "host.storage",
+        "host.network:https://minesweeper-api.bakeiam.com"
       ],
-      "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.0.0",
+      "source": "https://github.com/bakciam/dbx-plugin-win7-minesweeper/tree/v1.1.0",
       "homepage": "https://github.com/bakciam/dbx-plugin-win7-minesweeper",
       "license": "Apache-2.0",
-      "latestVersion": "1.0.0",
+      "latestVersion": "1.1.0",
       "versions": [
+        {
+          "version": "1.1.0",
+          "releasedAt": "2026-12-28T04:18:23.780Z",
+          "releaseNotes": "Add cloud leaderboards (Daily / Weekly / Monthly) with player nickname score submission; personal all-time stats remain local.",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/com.bakciam.win7-minesweeper/1.1.0/com.bakciam.win7-minesweeper-1.1.0-universal.dbxp",
+              "sha256": "57d11a468eefe13f64dbd4631444aa241ff3a9b9b8653df366e0316e09d4c923",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 44570
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "releasedAt": "2026-12-23T11:12:08.567Z",
@@ -1094,7 +1123,7 @@
       "localizations": {
         "zh-CN": {
           "name": "Win7 经典扫雷",
-          "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计与残局保存。"
+          "description": "原汁原味还原 Windows 7 经典扫雷：蓝雷与花园双主题、3×3 首点保护、双键和弦、重玩本局、前 5 统计、残局保存与云端排行榜（日/周/月榜）。"
         }
       }
     },
@@ -5514,23 +5543,45 @@
     {
       "id": "com.ux168.yapi",
       "name": "YApi",
-      "description": "浏览 YApi 分组和项目，编写接口文档和项目 Wiki。",
+      "description": "Browse and edit YApi documents, manage categories, members and settings, and control MCP access per connection. By angang.zhou.",
       "publisher": "ux168",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/icon.svg",
       "tags": [
         "yapi",
         "api",
         "mcp"
       ],
       "permissions": [
-        "host.workbench"
+        "host.workbench",
+        "host.openUrl:https://sre-yapi.ux168.cn"
       ],
-      "source": "https://github.com/shallowdream1997/dbx-mcp/tree/yapi-v0.1.1/yapi",
+      "source": "https://github.com/shallowdream1997/dbx-mcp/tree/yapi-v0.2.0/yapi",
       "homepage": "https://github.com/shallowdream1997/dbx-mcp",
       "license": "Proprietary",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-28T04:20:27.039Z",
+          "releaseNotes": "作者 angang.zhou。工作台改用顶部导航，支持跳转到项目、分类和接口。新增接口分类管理、嵌套 JSON Schema 预览和编辑、成员管理、项目设置及按连接控制的 MCP 权限与调用记录。MCP 写入默认关闭。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/com.ux168.yapi-0.2.0-darwin-arm64.dbxp",
+              "sha256": "88ca366084011a8be8e79ee482ef9d5718d66c3103905c15d9e8ac6057d64214",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3087264
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.ux168.yapi/0.2.0/com.ux168.yapi-0.2.0-windows-x64.dbxp",
+              "sha256": "e811ce419643bc31cd44dae2573d0753fd9299bec6241ad0c72980b0b95ef358",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3396027
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-12-22T07:54:24.786Z",
@@ -5552,7 +5603,13 @@
             }
           ]
         }
-      ]
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "YApi",
+          "description": "按分组和项目浏览接口与分类，预览和编辑文档，管理成员、设置和 MCP 权限。作者 angang.zhou。"
+        }
+      }
     },
     {
       "id": "com.vyrnax.cronpulse",
@@ -6015,7 +6072,7 @@
       "description": "Postman-style forms and JetBrains .http source editing in one client: Params / Headers / Body / env variables next to the raw file, ▶ on a request sends it through a native reqwest sidecar. WebSocket and SSE share the tab with HTTP. Imports Postman Collection v2.0/v2.1 and multi-collection dumps in one step (Apifox / Insomnia: export as Postman v2.1; OpenAPI 3 and Swagger 2 also accepted). Community fork of polaris-api (com.polaris.api), maintained independently: this is **not** an update to the upstream plugin and its version numbers are its own (they do not track com.polaris.api).",
       "publisher": "warren",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.12/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/icon.svg",
       "tags": [
         "http",
         "api",
@@ -6033,11 +6090,53 @@
         "host.events",
         "host.storage"
       ],
-      "source": "https://github.com/nianshengmei/warren-polaris-api/tree/v1.2.12",
+      "source": "https://github.com/nianshengmei/warren-polaris-api/tree/v1.2.13",
       "homepage": "https://github.com/nianshengmei/warren-polaris-api",
       "license": "Apache-2.0",
-      "latestVersion": "1.2.12",
+      "latestVersion": "1.2.13",
       "versions": [
+        {
+          "version": "1.2.13",
+          "releasedAt": "2026-12-28T04:21:22.864Z",
+          "releaseNotes": "1.2.13 — One-click API documentation export from the .http files, as plain Markdown with no added runtime.\n\n- ui/http-doc.js is a new pure-function module (window.POLARIS_DOC, also requireable from Node). It turns parsed .http files into Markdown: one section per file, groups in first-seen @tag order, and for each operation the method, URL, @interface_id, a headers table, a fenced request body, the file variable table and pre-request / response scripts. Table cells escape pipes and newlines, fence length adapts to backtick runs inside the body, {{var}} placeholders are preserved literally, and response status or schemas that do not exist in the source are never invented.\n- A new top-bar button in ui/app.js re-reads every mounted file through DOCS.store.read and POLARIS_HTTP.parseHttpFile (the form projection loses scripts and warnings), calls formatDoc, then forces http/pickFile(mode:'save',ext:'md') before http/writeFile. Cancelling the dialog writes nothing. No Rust command was added and dbx-plugin.toml keeps the same include list, so no renderer, CDN script or vendor directory enters the package.\n- tools/doc.test.mjs adds 21 checks including real fixture integration, tools/verify.mjs adds a 1.2.13 guard group (83 checks) that also forbids renderer and CDN references, and verify-ui/check-doc.mjs adds 26 real-Chrome checks covering structure, escaping, scripts, grouping, cancel-without-write and absence of external links. tools/all.mjs is 20/20 and all 12 browser cases pass.\n\n1.2.12 — Sidebar projects: a real folder with N .http files, registered in the workspace json and drawn in its own color.\n\n- wpa-workspace.json gains projects:[{name,dir,color,collapsed,files}] next to folders and unfiled. ui/workspace-map.js normalizes, stringifies and resolves them with the same path rules, global de-duplication and file nodes; old maps get an empty array. New pure functions addProject / renameProject / removeProject / setProjectColor / moveToProject / registerProject are covered by tools/map.test.mjs (29 checks).\n- ui/app.js adds new project and import project at the bottom of the sidebar. A new project creates a same-named folder under the resource dir via http/ensureDir and starts empty; files are then linked one by one from the project head (native picker, with a path-input fallback when no dialog is available). Import takes an existing folder path and uses http/listFiles to recursively associate every .http / .rest, including subdirectories.\n- Project nodes use a per-project --pc color for the left border, the body rule, the diamond icon and the name, clearly distinct from logical folders. A 6-swatch palette switches the color and writes it back to the json; collapse, rename and delete live on the project head. Deleting only unregisters: files fall back to the root and nothing on disk is removed.\n- Dragging an existing file onto a project head or body links it through the project branch of applyFileMove; files inside a project keep the existing reorder behavior.\n- A 55-check real-Chrome case (verify-ui/check-project.mjs) covers the mixed first level, real directory creation, both link paths, color and collapse, recursive import and non-destructive delete. tools/verify.mjs guards the new map/UI surface (82 checks), tools/all.mjs is 19/19 and all 11 browser cases pass.\n\n1.2.11 — Edits in the .http source go straight to the request panel, with no reload prompt.\n\n- Single machine, single user: the .http file is the only source of truth. The old two-choice conflict bar (load the disk version / keep mine) and the panel's overwrite / load buttons are gone.\n- ui/app.js syncTabsWithDocs now writes the disk segment back into the tab even when it has unsaved edits, clears the draft marker and aligns baseMtime, so saving in the .http overlay immediately updates the method, URL, name, headers and body shown in the form. The refresh after a save is coalesced from 400 ms to 150 ms.\n- Saving from the form when the file changed no longer asks which copy to keep: it re-reads the file, syncs the tab and reports the sync in the status bar. The URL input is realigned even when it still has focus.\n- ui/http-editor.js diskChanged reconciles automatically: local edits win, otherwise the newer disk text is adopted and reparsed; a content-identical mtime change just lifts the baseline. No conflict state, no bottom conflict bar, no warning marker on the tab.\n- A 39-check real-Chrome case (verify-ui/check-live-sync.mjs) covers clean tabs, dirty tabs, external file changes and the absence of any choice UI; the static guards in tools/verify.mjs keep the old conflict flow from coming back.\n\n1.2.10 — The last ten calls can be exported as one text file, with a multi-select and a mandatory save dialog.\n\n- This is the first release from base, the new main development branch. The local mock server (.http.mock) and LAN sharing/submission were removed in that branch's first commit; main keeps the earlier line unchanged.\n- A top-bar button opens the ten most recent calls from the _results/ snapshots, newest first, all selected by default. Each row can be toggled; Select all / Clear and a live count sit in the footer. The list is capped at ten by POLARIS_EXPORT.pickRecent.\n- Exporting reads the full snapshot of each selected call through http/getResult, so the text contains the complete request (method, URL, name, source file, interface id, body type, headers, body) and the complete response (status and status text, ok flag, timing, size, content type, final URL, headers, body). Binary bodies are labelled as base64 and kept intact.\n- The save location is always chosen in a native Save dialog (http/pickFile mode:save, ext:txt) with a default name history_<timestamp>.txt. Cancelling the dialog writes nothing; there is no silent fallback to a browser download. The Windows dialog's default extension now follows the requested ext instead of always appending .http.\n- Formatting lives in a dependency-free ui/http-export.js so it is testable in Node: 24 unit checks, 80 static guards, and a 45-check real-Chrome case in verify-ui/check-export.mjs that drives real result files and reads the produced txt.\n1.2.9 — The interface name has a visible home, and every rename path now writes the same thing.\n\n- The name was only shown on the tab. Double-clicking a tab changed an in-memory label that the next file refresh overwrote from the ### title; the sidebar pencil was the only path that actually edited the .http file. There was no place on the request panel itself to change it.\n- A title row now sits directly under the tab bar: the current interface name, a small pencil button beside it, and a hint naming the .http file it came from. Clicking the pencil (or double-clicking the title) turns it into an inline input; Enter commits, Escape cancels.\n- All rename entry points funnel into one implementation: it calls writeRequest with the new title so only that segment's ### heading is rewritten, then re-reads the file and aligns the tab, sidebar and title row. A CONFLICT reloads the file instead of clobbering an external edit. An unsaved new tab only renames the tab, since there is no segment on disk yet.\n- A real Chrome case drives the chain: file, tab, sidebar and title all show the new name, the other segment stays byte-for-byte unchanged, the identity lines survive, and Escape / an empty name / an unchanged name write nothing.\n1.2.8 — A segment with no # @interface_id now gets one, and running a request from the .http panel records history like the form does.\n\n- Identity lines were written only when a request was sent from a form tab: POLARIS_HISTORY.record inserts # @file_id / # @interface_id and then appends a jsonl row. The .http panel run button (▶) went straight through runRaw, so a request could return 200 OK while its segment stayed anonymous and no history was written. Both send paths now share the same history chain. Before recording, the editor flushes pending edits so the segment line matches the file on disk; identities are already in place by then, so recording only appends the jsonl row.\n- The save-time cleanup used to fix only duplicated identities. It also covers missing ones now: ui/http-identity.js gained ensureIds, which adds a file-level id and one interface id per segment that lacks one, working backwards so line numbers never drift. Only those lines are inserted; every pre-existing line stays byte-for-byte as written.\n- Inserting whole lines needed its own caret handling: the replacement path only knew about in-place value swaps. The editor replays the insert list to map the caret forward, keeps the textarea and the disk text in sync, and reports how many requests received an id after the write succeeds (a status-bar message placed earlier was overwritten by the saved message).\n- Re-running the cleanup is idempotent, and CRLF files stay pure CRLF. A real Chrome case checks the full chain: three segments get distinct ids, the caret stays on the same content, a second save changes nothing, and clicking ▶ twice produces two jsonl rows under the same id.\n1.2.7 — a copied request keeps its `# @interface_id`, and two segments sharing one identity broke more than it first looked.\n\n- The sidebar marks the current request by comparing its id with the open tab. That id was the `@interface_id` itself, so copying a segment made two rows highlight at once; clicking the second one opened the first, and saving wrote back to the wrong segment. Identity is now unique within a snapshot: the first occurrence keeps its `@interface_id`, later duplicates fall back to `path#line`.\n- The .http panel and the response panel share one boundary. Dragging the panel's bottom grip used to swallow the response area instead of resizing it, so after enlarging the editor the response was hidden underneath and had to be dragged back into view. Both handles now move the same request-pane height: the response keeps its own scroll area and stays visible, only shorter, and the two are clamped by one rule so they cannot disagree.\n- The parser reports the duplication instead of passing it through, and points at the `@interface_id` line itself rather than at the request line.\n- A sidebar row whose identity is shared carries a permanent `!` marker, because a status-bar message gets overwritten by the next action and the marker does not. Clicking the row names the other request it collides with.\n- Saving repairs the file. Before writing, duplicates are re-issued as fresh 8-character ids: the first occurrence is left alone, the caret stays where it was, and a second save changes nothing. This runs on the auto-save path too, so a paste is fixed by itself about a second later without anyone pressing anything.\n- Only that one id value is touched — every other byte, line ending and blank line stays exactly as written.\n1.2.6 — follow-up to the 1.2.5 review. Two regressions that 1.2.5 introduced are fixed, plus the remaining hardening items.\n\n- Receiving a share was broken in 1.2.5. The fingerprint check read a variable that only existed in the neighbour-ping step, so the first thing the receive path did was throw, the error was swallowed as a generic failure, and nothing could be pulled. The fingerprint now rides on the neighbour record, and a browser test walks ping → receive with both a matching and a mismatched fingerprint.\n- The same stored-XSS class had two more holes: the request method was interpolated into the tab and sidebar markup without escaping, and that value comes straight from `curl -X` or an imported Postman backup. Rendering escapes it, the CSS-class builder strips it, and both the curl parser and the importer accept only letters and dashes (anything else falls back to the default method).\n- `PASS_ALPHABET` had 31 characters while the generator indexed it with `& 31`, so roughly one character in twenty came out as an empty string and the default password was quietly shorter than it looked. The table is 32 characters now and indexing is modulo, so it cannot go out of range. A hand-typed share password needs 12 characters, and the message says why.\n- `meta.bodySha` is mandatory when receiving: the signature covers the metadata, not the ciphertext, so a version without the hash could have its body swapped underneath a valid signature. Publishing no longer swallows the error when the hash cannot be computed.\n- Receiving into a folder that already holds a file with that name no longer overwrites it. The new copy is saved as `name (2).http` and the UI says which file it wrote.\n- Sharing binds to 127.0.0.1 by default instead of 0.0.0.0. Reaching other machines on the LAN is one explicit choice in the address dropdown, and that choice is what gets remembered.\n- `/_wpa/whoami` is rate-limited the same way as `ping` — it is unauthenticated too.\n- An over-long header line is rejected outright instead of being treated as the end of the headers, and the connection counter releases through a `Drop` guard, so a panic inside a connection thread no longer leaks a slot until the process is restarted.\n- `share-wire.test.mjs` now covers 410 after stop, 429 on the rate-limited endpoints, 503 when the connection gate is full, the inbox quota, and the shrink-back-to-localhost path. The `verify-ui/` browser scripts live in the repository now; they need a local Chromium and are not run in CI.\n- The 1.2.1 and 1.1.1 notes used to contain a line-break escape written out as two literal characters, so the published text showed them instead of breaking the line. They are real line breaks now.\n\nStill a derivative of misxzaiz/polaris-api v0.2.0 (Apache-2.0); LICENSE and NOTICE ship in the package root, no new dependencies, and version numbers are this fork's own line.\n\n1.2.5 — security release for LAN sharing. 1.2.0–1.2.4 shipped a feature that a code review showed to be unsafe in several independent ways; every item below is fixed, and each one has a regression test.\n\n- Stored XSS could give a hostile `.http` full sidecar access. The DOM helper wrote its third argument as HTML, and a multipart `filename=` parsed out of a request body reached it unescaped — a request body can come from a LAN submission, a Postman import or a file someone sent you. `el()` now always writes text (`elH()` is the explicit, audited path for real markup), `toast()` likewise, and every call site passing external text was converted.\n- The default share passphrase was brute-forceable offline: 24 words × 1000–9999 generated with `Math.random()` — 216,000 combinations. It is now 20 characters from a CSPRNG (~100 bit). `/_wpa/pair-info` — the only way to get the passphrase ciphertext — is rate limited per IP, and share responses no longer carry CORS headers, so a random web page cannot read them.\n- Request signatures covered nothing. `canonicalRequest` read `bodyBytes` while every caller passed `body`, so each signature was a hash of the empty string: it verified, and the body could be swapped freely. Fixed, and receivers now actually check what they receive — `meta.sig` against the owner public key (stored in `copies.json`), `meta.bodySha` against the decrypted text, author id, plus the public-key fingerprint in `wpa://` codes. A copy received by an older version has no stored key and will ask you to re-receive it once.\n- Stopping a share did not stop the service. `stopped` was checked inside the token gate, so `/ping`, `/whoami` and `/pair-info` kept answering and leaking the nickname, collection name and pairing ciphertext. All `/_wpa/*` endpoints now return 410 once sharing is off, and the listener narrows back to loopback when only mock remains (it used to widen and never shrink).\n- The plugin no longer starts listening on 0.0.0.0:8787 by itself on launch. If a previous share was never stopped, the panel shows a \"continue sharing\" card and waits for a click; the start form has an explicit bind-address choice, and that choice is remembered.\n- Unauthenticated resource exhaustion is bounded: per-line read caps (a single line without CRLF used to grow a String without limit), body limits chosen by path instead of a blanket 16 MiB pre-allocation, read timeouts set before the first byte, a 128-connection concurrency cap, an inbox quota of 200 and a 500-entry cap on `commits/`.\n\nAlso: `iterations` from the peer is clamped before PBKDF2; member names are stripped of newlines/control characters before they are written into the `# ====== … ======` separator; accepting a submission now shows what the block would do (`< path` uploads, inline `@var` definitions, variables you do not have, `# @disabled`) and refuses if the file changed since the preview, writing atomically; `identity.json` / `copies.json` / `share.json` are written 0600 via a new `http/writeSecret` and a corrupt identity file is reported instead of silently treated as \"no identity\"; mock CORS only echoes origins that are loopback/private (no more `Allow-Private-Network` for public pages); pending file names are hex, so half of all submissions no longer fail (`/` in base64 was both an extra directory and an illegal `safe_id`).\n\nNotes 1.2.1 / 1.1.1 previously contained a line-break escape written out as literal characters; they are real line breaks now.\n\n1.2.4 — fixes the identity Unlock button doing nothing.\n\nThe workbench runs in a sandboxed frame without allow-modals, so the browser silently disables window.prompt / confirm / alert: no dialog, no error, no exception — the call just returns null. Identity unlock, change passphrase, rename, import identity, the share passphrase prompt, the reject reason, force-push confirmation, the pull-conflict confirmation and the post-restart passphrase prompt all used a native prompt, so Unlock entered the function and returned on its first line. All nine now use the in-page modal: the passphrase field is a real password input, pasting a whole identity file gets a multi-line box where Enter inserts a newline instead of submitting, and cancelling (button, backdrop or Esc) resolves to null instead of leaving the caller awaiting forever. A static guard now fails the build if any UI file other than the dialog module calls a native prompt / confirm / alert, and a browser test drives the whole path: create identity, reload back to locked, unlock with a wrong passphrase (rejected, still locked), unlock with the right one, cancel with Esc.\n\n1.2.3 — LAN sharing is now asynchronous review instead of live co-editing. Your .http stays yours: nobody else can write it. Teammates get a folder of their own, edit freely, and Submit only drops their requests into your review queue — your file is untouched until you accept. The preview is editable, so you can fix wording or drop a request before it lands; accepting appends a separator comment (`# ====== <name> 的提交  <time> ======`) plus the content at the very end of your file, leaving every existing byte exactly as it was. Rejecting keeps a local record and notifies nobody. Because a submission is just a delivery, the lock / lease-renewal / version-conflict machinery from 1.2.2 is gone entirely — there is no \"who is editing\" state to get out of sync. Force push publishes the current file as a new version and overwrites every teammate copy on their next sync, after backing their previous file up under 历史/.\n\n1.2.2 — import Postman collections and OpenAPI specs, with colour-coded source tags.\n\nOne entry point, two inputs. The top-bar button is now 导入: it offers pasting a cURL command (unchanged) or picking a JSON file whose format is detected automatically — Postman Collection v2.0/v2.1, a Postman data dump (several collections in one export), OpenAPI 3.x, Swagger 2.0.\n\nWhichever it is, you see what will happen before anything is written: request count, sources, how many carry a body, and every degradation spelled out. A disabled Postman header is dropped because .http has no equivalent syntax; a formdata file field keeps only a local absolute path; scripts are carried over verbatim but never executed; GraphQL bodies degrade to raw JSON; OAuth2 becomes a placeholder bearer header. Then you pick a destination: a new .http file, or appended to an existing one. Appending only concatenates at the end — not a byte of what is already in the file is rewritten, and a concurrent external edit aborts the write instead of clobbering it.\n\nMultiple collections in one file. A tag belongs to the collection, not to each request: one `# @tag <name>` sits above a batch of sections and every following request inherits it, so a twenty-collection backup becomes twenty headers instead of twenty repeated labels. A bare `# @tag` ends the scope. The colour is deliberately not stored in the file: it is derived from the name (FNV-1a into twelve hues), so the same tag is the same colour on any machine, for anyone, with no palette to keep in sync. The sidebar follows the file — a colour-coded band header carrying the collection name and its request count, with no repeated chips inside the band; a single-collection file shows no tags at all — while the request bar always shows where the current request came from.\n\nApifox and Insomnia native exports are recognised and rejected with the exact instruction to re-export as Postman v2.1 or OpenAPI 3, rather than failing with a generic parse error.\n\n1.2.1 — mock and LAN sharing now share a single listener, and the two switches stay independent.\n\nUntil now they each bound a port: 8787 for mock, 17878 for sharing. Sharing a collection meant opening the firewall twice, watching two addresses, and starting a service even when you only wanted the other one. There is now one TcpListener. Requests whose path starts with /_wpa go to the sharing side; everything else goes to mock. Both default to 8787, whichever starts first owns the port, and the other one reuses it and reports the real port back.\n\nSharing the port does not share the switch, which is the part that needed care:\n\n- Mock off: the port is still listening (sharing is using it), but a mock path now answers 404 with {\"mock\":\"off\"} and a line telling you to start the service. It used to be a connection refused, and after this change it would otherwise have looked like a wrong path.\n- Mock on but LAN off: because the port may now be bound to 0.0.0.0, requests from other machines are refused with 403 {\"mock\":\"local-only\"}. Without that check, merging the listeners would have quietly published everyone's mock endpoints, tokens included, to the whole office.\n- Stopping one side leaves the port up if the other is still running, and the panel says so instead of claiming the port was released.\n\nThe read layer is now a single implementation (wire.rs). mock.rs never used to read request bodies at all; that was two parsers drifting apart, and after merging there is only one place a request can be read.\n\n1.2.0 — LAN sharing, P1: a local identity, a share service, and copies you can pull over HTTP.\n\nEverything is offline. There is no account, no cloud, no relay: two machines on the same subnet talk to each other directly over http://ip:port.\n\n**Identity.** One file, `~/.wpa-share/identity.json`, holding a uuid, a nickname, an RSA-2048 keypair and an address book. Your passphrase is never stored — what is stored is a PBKDF2 verifier plus the private key sealed with the key derived from that passphrase, so 'log in' means 'derive it again and see whether it opens'. Changing the passphrase re-seals the key and keeps the userId and public key byte-identical, so nobody else's member list breaks.\n\n**Sharing.** Pick a collection, pick read-only or editable, get a generated passphrase like `jade-1683`. The service binds 0.0.0.0 on 17878 (both host and port are yours to change) and answers ten endpoints. Contents travel AES-GCM encrypted, and every version carries an RSA signature over its metadata.\n\n**Receiving.** Paste a `wpa://ip:port/shareId` code, type the passphrase, and the copy lands in `<workspace>/_shared/` and is filed under a 共享 group in the sidebar.\n\nThree things worth knowing about how it is built:\n\n- **The passphrase binds the public key.** Pairing returns the member list sealed under a key derived from the passphrase. Being able to open it proves both 'the passphrase is right' and 'this really is their public key' — after that one step nothing trusts the network again, only signatures.\n- **The Rust side does no cryptography at all.** Adding a crate would change Cargo.lock, and CI builds with --locked; hand-rolling SHA-256 would have no way to be verified locally, and a wrong hash looks like 'everyone pairs fine but every request is rejected'. So the gate is a random 256-bit token sealed inside the passphrase container, compared with ==. All signing happens in the UI via WebCrypto (measured: RSA-2048 keygen 212 ms, sign 2 ms).\n- **Nothing is claimed that is not built.** This version does not yet accept edits — a commit lands in an inbox and is answered with an explicit 501 rather than being silently dropped. Versions, leases and commits are the next step.\n\nPulled copies are plain `.http` files: open them, run them, keep them.\n\n1.1.5 — the JSON body editor now colours what you are typing, and can pretty-print or minify it in one click.\n\nThe Body tab used to be a plain textarea: everything one colour, and a single 格式化 button that only rewrote the underlying string without repainting, so the caret and the undo stack were lost. JSON bodies are now edited on a highlighted layer: a coloured <pre> sits underneath the textarea, whose own text is transparent so only the caret and the selection show through. Nothing new is bundled — it reuses the same tokenizer and the same tok-key / tok-str / tok-num / tok-bool / tok-null colours as the response raw view, so the request and the response read the same way. Native typing, IME, selection and Ctrl+Z are untouched; the two layers share font, size, line-height and padding, and scroll together so they cannot drift apart.\n\nThe toolbar has two buttons now. 美化 reparses and re-indents with 2 spaces (Ctrl/Cmd+Shift+F), 压缩 reparse and drops every optional whitespace onto one line (Ctrl/Cmd+Shift+M). Both go through JSON.parse, so an invalid body reports its error and changes nothing instead of mangling the text, and both report the before/after byte count in the status bar. The replacement is done via execCommand insertText so one Ctrl+Z puts the original back. A small chip next to the buttons shows ✓ JSON or the 1-based line where parsing failed; above 200 KB the colouring switches off and the box behaves like before, to keep typing responsive.\n\n1.1.4 — the mock server now writes responses other HTTP clients can actually read.\n\nEvery mock response was missing the blank line between the headers and the body: the head was joined with CRLF and then terminated with a single CRLF, which ends the last header line but does not produce the empty line HTTP/1.1 requires. Strict clients therefore parsed the body as headers — curl reported \"transfer closed with N bytes remaining to read\", Hoppscotch showed \"Could not get response / invalid character in response header key\", Postman failed to parse. All three response paths (200 with a route, 404 for a miss or a disabled route, 204 preflight) now go through one write_head() that appends CRLF CRLF.\n\nThis was invisible to the test suite because the mock end-to-end runs against dev/mock-svc.mjs, a Node reimplementation that emits correct responses by construction. There is now tools/mock-wire.test.mjs: it drives the real sidecar binary over its JSON-lines protocol, keeps the socket raw, and asserts the blank line, the byte-counted Content-Length and the 404 body. It runs in CI right after cargo build.\n\nAlso, when a .http.mock ends up with nothing enabled (every request answers 404 {\"reason\":\"disabled\"}), the management page now says so in a red banner instead of leaving it to a small tag in the last column, and offers 全部启用 — it deletes the in-segment # @disabled lines only, never the file-header one (that switch means \"close this whole collection\"). The gutter dot refuses to touch an unsaved draft now: editing the text there and then saving used to carry # @disabled into the file, which is exactly how the 404-only state appeared.\n\n1.1.3 — the MOCK button now looks like the switch it is.\n\nThe management page is an overlay, so opening it left no trace on the top bar: the button looked exactly the same before and after, and nothing told you that clicking it again closes the panel (the mock service keeps running). Now:\n\n- While the panel is open the top-bar MOCK button stays lit (purple outline + tint), and goes back to normal when the panel closes — whichever way it was closed (button, the ✕ in the panel header, or an automatic close during file creation). One source of truth: the panel reports open/close, the button just paints.\n- Each click pops a one-line hint under the button (\"click again to collapse, the service keeps running in the background\"), which fades out by itself after about 1.5s. It has pointer-events: none, so it never swallows a click, never takes focus, and does not interrupt typing.\n\n1.1.2 — create a mock straight from the tab bar, and pick where it goes on save.\n\nThe \"+\" at the left of the tab bar used to open a blank request tab and nothing else. It now opens a small menu with two entries: 新建请求 (blank request tab) and 新建 mock.\n\nThe mock entry opens a draft in the editor that has no file behind it yet: you write the routes and bodies first, and the file only exists once you press 保存. Saving then asks two things — the file name, and which collection (folder) it belongs to, including creating a new folder on the spot. Nothing is written before that dialog is confirmed, so cancelling leaves no stray file.\n\nRoute toggles in the gutter are disabled for an unsaved draft (they write back into a file, and there is no file yet) — the overlay says so instead of failing silently.\n\nThe existing ways in still work: the sidebar 新建 mock button creates the file up front, and the MOCK management page has the same button.\n\n1.1.1 — mock collections can now be created from inside the plugin.\n\n1.1.0 shipped the mock server but no way to get a .http.mock file: you had to create it in Explorer/Finder and drag it in, because the native file dialog only listed *.http and *.rest. Now:\n\n- Sidebar \"＋ 新建 mock\" creates a .http.mock with one /ping route (status 200, a JSON body, a {{}} placeholder), mounts it into wpa-workspace.json and opens it straight in mock mode.\n- The collection card in the MOCK management page has the same \"＋ 新建\", and the empty state has a big button; entering from there closes the panel first so the editor is not hidden underneath.\n- The file dialog now also lists *.mock, so an existing .http.mock can be picked and mounted directly.\n- Naming: typing demo produces demo.http.mock; renaming keeps the .mock suffix instead of silently turning it into a .http.\n\n1.1.0 — .http.mock: a mock HTTP service inside the plugin.\n\nA .http.mock file uses the same syntax as .http, except that the block after the blank line is what gets returned instead of what gets sent. The top bar \"◎ MOCK\" starts a local server (127.0.0.1:8787, falling through to 8797 when the port is taken) that front-end code, colleagues and phones on the same LAN can hit: CORS preflight, path parameters, per-route status and delay, an access log, and three levels of switches (global stop-listening / per collection / per route via # @disabled). The gutter dot in the overlay toggles a single route and writes it back into the file.\n\nA management tab lists collections and routes, flags path conflicts instead of guessing, and shows who called what and when (time, IP, path, interface id — not request bodies). One click turns a mock collection into a .http file, appending without overwriting anything already in it.\n\nNo new dependencies: the server is a hand-written std::net listener, so the sidecar stays a single reqwest-only binary and cargo build --locked still passes on all three platforms.\n\nStill a derivative of misxzaiz/polaris-api v0.2.0 (Apache-2.0); LICENSE and NOTICE ship in the package root. Version numbers are this fork's own line and are not comparable with upstream 0.2.0.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/com.warren.polaris.api-1.2.13-darwin-arm64.dbxp",
+              "sha256": "0db84e88cb05d843cc5a0d6039413d7778639b44ba8c54928e5254b42f2d92b9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1795535
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/com.warren.polaris.api-1.2.13-darwin-x64.dbxp",
+              "sha256": "a1245625ba03c1baf93ebaa08f089b7737d9cae7c98f188663e2edf44e166580",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1881475
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/com.warren.polaris.api-1.2.13-linux-arm64.dbxp",
+              "sha256": "93934338c29f975b9cf2ce79e1f215258feba84258d6db95ad1437e513238c35",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1891483
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/com.warren.polaris.api-1.2.13-linux-x64.dbxp",
+              "sha256": "c5824755b0128d1d6e1b8d109398fdea8dc7af4dcfdec526e8b24b65644c9ee4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1966928
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.warren.polaris.api/1.2.13/com.warren.polaris.api-1.2.13-windows-x64.dbxp",
+              "sha256": "0d8c1b15c2559eb3c6151f56c06f139ae966fe6e20630e174db39e0f3862acbf",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1972832
+            }
+          ]
+        },
         {
           "version": "1.2.12",
           "releasedAt": "2026-12-22T07:54:58.399Z",
@@ -6359,6 +6458,76 @@
         "en": {
           "name": "AggressiveWar",
           "description": "You've conquered SQL in DBX — why not conquer the world here? 27 nations, procedural maps, AI rivals. Opening a LAN room listens on a local port (only after you press \"Start relay\")."
+        }
+      }
+    },
+    {
+      "id": "com.yank.api",
+      "name": "YankAPI",
+      "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。请求草稿与凭证以明文保存在插件数据目录，请仅在可信的单用户环境中使用。",
+      "publisher": "yank",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/icon.svg",
+      "tags": [
+        "http",
+        "api",
+        "dbx-plugin"
+      ],
+      "permissions": [
+        "host.workbench"
+      ],
+      "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.4",
+      "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.4",
+      "versions": [
+        {
+          "version": "0.1.4",
+          "releasedAt": "2026-12-28T04:36:52.146Z",
+          "releaseNotes": "修复商店中文元数据校验错误，保留项目分组、两级目录和请求草稿自动恢复功能。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-darwin-arm64.dbxp",
+              "sha256": "e0f03600ce42c89152284d7957cba41828eb40ed787d026102aa5123ebb77631",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4122083
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-darwin-x64.dbxp",
+              "sha256": "ac32b58a4d5612e0d7023e2d26160da9174ce1653fe523e569ac60f306db98e0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4323640
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-linux-arm64.dbxp",
+              "sha256": "411783b353aa55e893297279a066d179cbb4f5bc359b1a25c311fc2fe208bb47",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4077330
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-linux-x64.dbxp",
+              "sha256": "bc99ad3380cce7d5f547a1196fae4a578c8c8f5d86fab7ffbc619acbc6c7de01",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4342991
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.yank.api/0.1.4/com.yank.api-0.1.4-windows-x64.dbxp",
+              "sha256": "614d8ac8f41890b90f22a56ff31e825e6e671e2d5e0fafdcd352861960f7f575",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4394910
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "YankAPI",
+          "description": "HTTP 接口调试、请求集合与环境管理，支持 cURL 导入导出。"
         }
       }
     },
@@ -6849,14 +7018,56 @@
       "description": "Browse, send, move and purge ActiveMQ Classic queues and topics from DBX.",
       "publisher": "zhjfs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.2/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/icon.svg",
       "tags": [],
       "permissions": [],
-      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/v0.1.2",
+      "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.3",
       "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.2",
+      "latestVersion": "0.1.3",
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-28T04:19:42.379Z",
+          "releaseNotes": "Added sending BytesMessage: byte payloads go out through the broker's STOMP connector (Jolokia's DestinationView only exposes sendTextMessage), with UTF-8/Base64 body encoding in the send dialog and new stomp_port/stomp_ssl connection settings. Text messages keep using Jolokia and behave as before; an unreachable STOMP connector fails loudly instead of degrading to text.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-arm64.dbxp",
+              "sha256": "a9f56f485fa1427839d634c3f92b5374c4256b5c475579ab7c0bb56e4f503aa1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4360496
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-darwin-x64.dbxp",
+              "sha256": "7418aa3baa3f41dab6f6c49a1fd7b536f6d5147943a4c53ddfbe84743dbddcf5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4580732
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-arm64.dbxp",
+              "sha256": "30ccfd558cec47fb27995a0b514a888b387363c4a51278fe2562ae578af033de",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4345587
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-linux-x64.dbxp",
+              "sha256": "87ab324d60e4a10647e50b9e1b59e8665ac7aafa5728a668181f644df7fae7b6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4644427
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.zhjfs.activemq/0.1.3/com.zhjfs.activemq-0.1.3-windows-x64.dbxp",
+              "sha256": "7a752b56c5e64376f15f5a1d140c7204d5b21196dc66c7be1a79f9e46bc66d25",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 4662621
+            }
+          ]
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-12-11T01:44:37.948Z",
@@ -8453,7 +8664,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.101/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -8467,11 +8678,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.101",
+      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.102",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.101",
+      "latestVersion": "0.1.102",
       "versions": [
+        {
+          "version": "0.1.102",
+          "releasedAt": "2026-12-28T04:16:23.714Z",
+          "releaseNotes": "正式版（0.1.102）。相对 v0.1.101：修复 FTP 连接指定子目录时仍全量 LIST 父目录、大根目录导致 connect 超时（#121）——内置 rclone fork 升至 v1.76.0-dbx.2，FTP 后端 findItem 在无 MLSD 的服务器上改为「探测条目自身」（PWD+CWD 成功即目录、失败回退 LIST 条目自身）替代「全量列出父目录再按名查找」，NewFs root-is-file 检查、单文件 stat、mkdir、连接探测等全部触发点一次修复；文件根/缺失目录等语义与旧版一致，其余协议与功能不变。（#121）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-darwin-arm64.dbxp",
+              "sha256": "182f96e516370a10f866305d325da072357a0b1d5224011a67244d98d9c477a0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40837195
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-darwin-x64.dbxp",
+              "sha256": "c11c78b2182acd91b636052a540045aaf91d853246a0dd6eb8cb8d5ab642424f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 43420012
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-linux-arm64.dbxp",
+              "sha256": "fafb213fe72a859dded776258d25e7dee06026ca76c6e890d7210854035084f3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 37120879
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-linux-x64.dbxp",
+              "sha256": "30119d94cbc447961c9e6d5bbc5f0bf599bea057372fd37b1da410a52a4b198f",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40151325
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/io.dbx.files-0.1.102-windows-x64.dbxp",
+              "sha256": "a8ef6282242363929cfac5ba2132eedab62bda82dd0c9fc7a8e3afc4ba12bec2",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39577217
+            }
+          ]
+        },
         {
           "version": "0.1.101",
           "releasedAt": "2026-12-20T11:53:37.926Z",
@@ -10190,7 +10443,7 @@
       "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.61/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/icon.svg",
       "tags": [
         "kafka",
         "streaming",
@@ -10202,11 +10455,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.61",
+      "source": "https://github.com/jinpy666/dbx-plugin-kafka/tree/kafka-v0.1.62",
       "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
       "license": "MIT",
-      "latestVersion": "0.1.61",
+      "latestVersion": "0.1.62",
       "versions": [
+        {
+          "version": "0.1.62",
+          "releasedAt": "2026-12-28T04:21:57.474Z",
+          "releaseNotes": "正式版（0.1.62）。相对 v0.1.61：依赖例行升级——backend cel.dev/cel-go 0.32.0 → 0.33.5、aws-sdk-go-v2/service/glue 1.167.0 → 1.181.1（dependabot PR #105/#108，go test 全绿后合并）；frontend vite 8.3.6 → 8.4.4、@vitejs/plugin-vue 6.0.10 → 6.1.2（PR #106/#107，typecheck/单测全绿）。无功能与协议变更。（#105、#106、#107、#108）",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/io.dbx.kafka-0.1.62-darwin-arm64.dbxp",
+              "sha256": "d89c884e4d020fe6f33e895654da8bc611ceb1b4929d6aef0afed3b09b6a66a3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 17773783
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/io.dbx.kafka-0.1.62-darwin-x64.dbxp",
+              "sha256": "c81a946c7168e0c5916164f148065eecd220bf64b309576e02d7fd118a2214b7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18840107
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/io.dbx.kafka-0.1.62-linux-arm64.dbxp",
+              "sha256": "f93049204a00456f05dbdc7ff5ecb1b3ea3968f9c72bbdb7fa36dc33f6287b37",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 16690204
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/io.dbx.kafka-0.1.62-linux-x64.dbxp",
+              "sha256": "26c228044a0368356690984e05eb303b46629fd0278c0187c46567f4e953dd00",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18094172
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.kafka/0.1.62/io.dbx.kafka-0.1.62-windows-x64.dbxp",
+              "sha256": "f9039b34bf5df8158b2e8a32b2e2f9248b94ac3ed65ce2fdbe15e7509eee438d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 18281213
+            }
+          ]
+        },
         {
           "version": "0.1.61",
           "releasedAt": "2026-12-22T07:55:13.319Z",
@@ -13191,7 +13486,7 @@
       "description": "A secure terminal for interactive sessions, SFTP file transfer, remote commands, and guarded server operations.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.23/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/icon.svg",
       "tags": [
         "ssh",
         "terminal",
@@ -13207,11 +13502,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.23",
+      "source": "https://github.com/jinpy666/dbx-plugin-ssh/tree/ssh-v0.7.25",
       "homepage": "https://github.com/jinpy666/dbx-plugin-ssh",
       "license": "MIT",
-      "latestVersion": "0.7.23",
+      "latestVersion": "0.7.25",
       "versions": [
+        {
+          "version": "0.7.25",
+          "releasedAt": "2026-12-28T04:22:16.828Z",
+          "releaseNotes": "正式版，汇总 0.7.24-beta.1 与 0.7.25-beta.1（0.7.24 未单独发正式版，随 0.7.25 一并转正）：同一工作台跨会话分屏（布局图格选布局 · 田字平铺 · 存活会话镜像填充，#369）· 快速命令导出（#371）· 上传任务卡落点路径显示（#370）· sz 下载单次定位回归加固（#350）。插件代码与 [v0.7.25-beta.1](https://github.com/jinpy666/dbx-plugin-ssh/releases/tag/ssh-v0.7.25-beta.1) 一致，收口正式。\n\n## ✨ 新功能与增强\n\n**🖥️ 跨会话分屏**（0.7.25-beta.1，#369）\n\n- **工具条分屏菜单（布局图示）**：分屏入口在「服务器监控」图标旁，点击弹出的面板不再让用户选数字，而是一片 5 列 × 4 行的小方格矩阵；鼠标滑到哪一格，就从左上角到该格铺出矩形选区（阴影高亮），矩形本身即分屏预览——列×行＝布局，格子数＝含主窗格在内的窗格总数（主窗格占掉左上角一格，所以选 2 格就是「主 + 1 个新窗格」），下方同步显示「N × M · 共几个窗格」，点击即按该矩形摆出 总数 - 1 个空窗格（超过剩余配额时截断并提示）；单行 / 单列矩形沿用贴边分屏（宽＝右侧列、高＝底部横排），多行多列的矩形则铺满整个终端区：主窗格占左上角一格，空窗格行主序填满其余格子，2×2 就是标准「田」字，提示行写出格数与「并排 / 堆叠」，不再让人靠猜。悬停选区收在独立组件 `SplitLayoutPicker` 里，矩阵滑动只重渲染那 20 个格子，不再牵动整棵工作台模板。空窗格标题显示「终端 N」，点窗格里的「选择会话」或右键窗格标题即可填进去（空窗格填充 / 已绑定窗格替换）。已绑定窗格替换时，旧会话若由本工作台创建则随替换关闭，镜像会话只本地摘除。面板另有「挂载其他会话」（先补一格再挑会话）与「显示 / 隐藏分屏窗格」，右键同一个工具条按钮也能打开。窗格总数仍受分屏组上限约束（含主窗格 20 个），达到上限时给出可见提示而不是静默失败。\n- **会话选择器只列存活会话（#369 review）**：选择器不提供「保存的连接」一键拨号入口——连接多选/批量打开与分屏编排归宿主（#327 结论），且宿主桥对 `host.listConnections` 只回脱敏 id/name、插件拿不到凭据，直拨路径连不通或退化为要求重输凭据；镜像挂载只认其他连接 / 其他标签页的存活会话，需要新连接时先在宿主开标签页再镜像。选择器为空时提示先打开其他连接。\n- **终端右键定向分屏**：终端右键菜单在原有「快速分屏」之外新增「左右分屏」与「上下分屏」——先按所选方向切换布局，再自动补一格并打开会话选择器，挑中的存活会话直接填进新窗格，不需要先点工具条。窗格标题右键等价于「为该窗格挑会话」（空窗格填充 / 已绑定窗格替换），窗格标题的提示文案随之说明该手势。\n\n**⚡ 快速命令与传输**（0.7.24-beta.1）\n\n- **快速命令导出（#371）**：设置 → 终端 → 快速命令的管理视图新增「导出」（导入旁，空清单禁用）——把现有快速命令集合序列化为导入可回读的 JSON 文件（`[{name, command}]` 通用数组格式），经宿主保存通道落盘（沙箱内不弹浏览器下载），导入的去重/上限策略对导出文件照常生效。\n- **上传任务卡显示落点路径（#370）**：上传开始后任务卡直接显示完整远端落点路径——同名让位改名（默认策略）后能立刻看到文件落在哪个目录、叫什么名字，不再需要猜。\n\n## 🛠️ 修复（0.7.25-beta.1）\n\n- **空窗格不再向后端打空会话 RPC**：`state: \"empty\"` 的占位窗格在关闭、随分屏栏一起销毁、替换绑定时都不会再调用 `ssh/session/close`（此前会给空 `sessionId` 发请求）；终端输出帧路由对空 `sessionId` 直接早退，避免空窗格在填充前误匹配到别人的帧。\n- **镜像/回放首帧不再丢失（#369 review）**：窗格绑定会话后立即发起回放，但 xterm 实例要等 `SplitTerminalPane` 的 `sessionId` watch 走完 `nextTick` 才挂好——挂载前到达的回放/广播帧在「写入时实例还不存在」的分支被静默丢弃，挂载后首屏内容缺失甚至白屏。现在帧路由在实例未挂载时只入 `pending` 队列不落盘，`mountPane` 建好实例后按序补写（序号去重语义不变），单测钉住「挂载前攒帧、挂载后补写」的时序。\n\n---\n\n**验证**：沿用 beta.1 验证结论——前端 `vue-tsc`、vitest 3656 用例（含「挂载前攒帧、挂载后补写」时序锚点与 sz 整场会话 reveal 单次回归）、`pnpm run build`、`validate_repo.py`、结构白名单 `--check` 通过；beta.1 发布管线五平台构建全绿。本次正式版发布管线跑过 validate 与五平台构建。\n\n**构建**：本正式版由 `main`（`3511b7fa`，代码与 beta.1 的 `325c51e6` 一致）构建。安装包按平台选择 `io.dbx.ssh-0.7.25-<platform>.dbxp`。\n\n**Full Changelog**: https://github.com/jinpy666/dbx-plugin-ssh/compare/ssh-v0.7.23...ssh-v0.7.25",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/io.dbx.ssh-0.7.25-darwin-arm64.dbxp",
+              "sha256": "3c02c31e40cc39cfbd9a0ea98aa40c7c38279a588933e29aa5812a4be7309652",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20568571
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/io.dbx.ssh-0.7.25-darwin-x64.dbxp",
+              "sha256": "ca9a83ebcfc97028641e63d22cc910c1feb3bfe58e623d64950287b228e74ec5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21279105
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/io.dbx.ssh-0.7.25-linux-arm64.dbxp",
+              "sha256": "e571a6de691ee23830c54c0407b533bd4199e72b5dbd28858fd97872852ade53",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 21928850
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/io.dbx.ssh-0.7.25-linux-x64.dbxp",
+              "sha256": "f16a90f63fbcfe4ee43050519004eeacd7b09f78cede3fe82c6f03bf5b5cd604",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 22484554
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.ssh/0.7.25/io.dbx.ssh-0.7.25-windows-x64.dbxp",
+              "sha256": "e04fcfda67fc554627463f5528eee1495f4ab5a2288919f830dcc62c7a3bfa97",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 20246039
+            }
+          ]
+        },
         {
           "version": "0.7.23",
           "releasedAt": "2026-12-20T11:53:33.320Z",
@@ -20141,7 +20478,7 @@
       "description": "Debug KingbaseES routines in Oracle compatibility mode with breakpoints, stepping, variables, call stacks and OUT cursors. Chinese workbench UI; requires local Java 11+ and a user-provided Kingbase JDBC driver.",
       "publisher": "shi1993911119",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.shi1993911119.kingbase-debugger/0.9.3/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.shi1993911119.kingbase-debugger/0.10.3/icon.svg",
       "tags": [
         "database",
         "kingbase",
@@ -20149,14 +20486,36 @@
         "plsql"
       ],
       "permissions": [
+        "host.connections:read",
         "host.events",
         "host.workbench"
       ],
-      "source": "https://github.com/shi1993911119/dbx-kingbase-debugger/tree/v0.9.3",
+      "source": "https://github.com/shi1993911119/dbx-kingbase-debugger/tree/v0.10.3",
       "homepage": "https://github.com/shi1993911119/dbx-kingbase-debugger",
       "license": "MIT",
-      "latestVersion": "0.9.3",
+      "latestVersion": "0.10.3",
       "versions": [
+        {
+          "version": "0.10.3",
+          "releasedAt": "2026-12-28T04:21:03.586Z",
+          "releaseNotes": "Choose a JDBC JAR with the system file picker or enter its path manually. Start debugging saved parameters without a second prompt, copy full variable values and open linked Kingbase routines from the sidebar. Requires DBX 0.6.85 or later.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.shi1993911119.kingbase-debugger/0.10.3/io.github.shi1993911119.kingbase-debugger-0.10.3-darwin-arm64.dbxp",
+              "sha256": "52b3ed82a09eff7edf7d45b6671e5ad82b53baea80563ad88f595b7493655b1d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 2290777
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.shi1993911119.kingbase-debugger/0.10.3/io.github.shi1993911119.kingbase-debugger-0.10.3-windows-x64.dbxp",
+              "sha256": "8998dddeb2efa242cd9f2a2035fb7bcabc564b8948f687dd1e859c9844044a53",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 3794083
+            }
+          ]
+        },
         {
           "version": "0.9.3",
           "releasedAt": "2026-11-05T13:33:46.385Z",
@@ -21919,6 +22278,81 @@
         "en": {
           "name": "S3 Browser",
           "description": "S3-compatible object storage plugin for DBX."
+        }
+      }
+    },
+    {
+      "id": "io.github.wildan14ar.bitools",
+      "name": "BITools",
+      "description": "BI dashboards inside DBX: 17 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
+      "publisher": "wildan14ar",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/icon.svg",
+      "tags": [
+        "bi",
+        "dashboard",
+        "charts",
+        "sql",
+        "mcp",
+        "ai"
+      ],
+      "permissions": [
+        "host.connections:read",
+        "host.data:read",
+        "host.storage"
+      ],
+      "source": "https://github.com/wildan14ar/DBX-BITools-Plugin/tree/v0.20.78",
+      "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
+      "license": "Apache-2.0",
+      "latestVersion": "0.20.78",
+      "versions": [
+        {
+          "version": "0.20.78",
+          "releasedAt": "2026-12-28T04:15:27.296Z",
+          "releaseNotes": "Click a row or mark to open a detail page for one customer, product or employee. AI tools now refuse wrong options, filters and SQL with what is allowed, and can move folders, delete connections and back up dashboards.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-arm64.dbxp",
+              "sha256": "35c4a9ecc493966f211ba7e697806de85558f3cd94769ac063fa7212a113be64",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1011737
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-darwin-x64.dbxp",
+              "sha256": "15ad25ccde77d28666ae5dc5d5abd9abffed9cb3401c29ca4a9e24106393a667",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1071552
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-arm64.dbxp",
+              "sha256": "a67d15e644a0a7a338c4677972f24e3db941165c816b0b67e3393d14c8ae9388",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1035892
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-linux-x64.dbxp",
+              "sha256": "a604799cd6f4ffd2580aa4a44df37a396fb149f9dc110b4bdc6653ee8082f84c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1099050
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.wildan14ar.bitools/0.20.78/io.github.wildan14ar.bitools-0.20.78-windows-x64.dbxp",
+              "sha256": "d4d2009c079709da43b935348b58033df427ed90e3d162cd2f6e825b6b744f23",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1036877
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "BITools",
+          "description": "DBX 内的 BI 仪表板：基于现有连接，提供 17 种图表、共享筛选器、标签页和下钻。仅执行只读查询，支持导出 PNG/PDF，并为 AI 助手提供工具。"
         }
       }
     },
