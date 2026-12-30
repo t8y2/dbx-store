@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.q28.redis-protobuf",
+  "publisher": "q28",
+  "version": "0.2.1",
+  "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.1",
+  "icon": "https://raw.githubusercontent.com/Q28/dbx-redis-protobuf/v0.2.1/assets/plugin.svg",
+  "releaseNotes": "Add native macOS builds for Apple Silicon and Intel alongside Windows x64. Prevent stale saves across workbench windows, preserve drafts on configuration reload, and improve input validation and unknown-field diagnostics.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-arm64.dbxp",
+      "sha256": "faa27fe29bf6b56212542c645eab49f42ba61dcd2ff1066adb8f4372ff937427",
+      "size": 5698142
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-x64.dbxp",
+      "sha256": "71f5849e518fe7a8211c374e3ccda969a3a6eca4a048e3cd3433729d0d1fa475",
+      "size": 6059730
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.2.1/io.github.q28.redis-protobuf-0.2.1-windows-x64.dbxp",
+      "sha256": "fe79d498ba95fc75b81138234965cd74c9314f1a85dae40a560295cab6c9c563",
+      "size": 5991911
+    }
+  ]
+}
