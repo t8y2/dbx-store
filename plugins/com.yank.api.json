@@ -13,7 +13,7 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/YankJun/dbx-plugin-yank-api",
+  "source": "https://github.com/YankJun/dbx-plugin-yank-api/tree/v0.1.5",
   "homepage": "https://github.com/YankJun/dbx-plugin-yank-api",
   "license": "Apache-2.0",
   "latestVersion": "0.1.5",

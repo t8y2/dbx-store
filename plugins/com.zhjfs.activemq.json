@@ -9,7 +9,7 @@
   "permissions": [
     "host.storage"
   ],
-  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.3",
+  "source": "https://github.com/ZHJ-FSLife/dbx-plugin/tree/activemq-v0.1.5",
   "homepage": "https://github.com/ZHJ-FSLife/dbx-plugin",
   "license": "Apache-2.0",
   "latestVersion": "0.1.5",
@@ -101,7 +101,7 @@
     {
       "version": "0.1.5",
       "releasedAt": "2026-12-30T02:50:06.575Z",
-      "releaseNotes": "Browse now shows BytesMessage content: the message drawer detects UTF-8 text previews and renders them as text, and falls back to a hex dump (offset / hex / ASCII) for binary payloads, with total byte length and the 255-byte preview limit labeled. The copy button switches between copying the text and copying base64.",
+      "releaseNotes": "Browse now shows BytesMessage content: the message drawer detects UTF-8 text previews and renders them as text, and falls back to a hex dump (offset / hex / ASCII) for binary payloads, with total byte length and the 255-byte preview limit labeled. The copy button switches between copying the text and copying base64.\n\nAlso includes changes from 0.1.4: per-connection send history with quick refill/resend (up to 20 entries, storing the full message body and custom properties locally in plaintext; no connection credentials are stored), bulk delete for queues and topics, newest messages first in the message list, and a sticky message-panel header fix. The host.storage permission is used only for this local send history.",
       "artifacts": [
         {
           "target": "darwin-arm64",
