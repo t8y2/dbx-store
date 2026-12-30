@@ -420,6 +420,11 @@
       "repository": "wildan14ar/DBX-BITools-Plugin",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "yimeng5686/dbx-plugin-capture",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
