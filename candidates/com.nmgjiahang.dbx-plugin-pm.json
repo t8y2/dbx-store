@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "com.nmgjiahang.dbx-plugin-pm",
+  "publisher": "nmgjiahang",
+  "version": "0.8.5",
+  "name": "轻量项目管理",
+  "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。",
+  "icon": "https://raw.githubusercontent.com/nmgwr/dbx_plugin_projectManager/v0.8.5/assets/plugin.png",
+  "license": "MIT",
+  "releaseNotes": "0.8.5：多连接多目录、看板卡片字段自定义与大幅增强的 AI 助手。\n\n1. 看板卡片字段自定义（issue #3）：可勾选卡片显示字段（描述前 30 字摘要、标签、负责人、子任务进度、优先级色条、截止日期、评论数、关联数），默认与旧版完全一致。\n\n2. 多入口与多连接（issue #2）：\n- 新增顶部快捷栏图标与命令面板入口；左侧「新建连接 → 插件」可添加多个轻量项目管理入口。\n- 新建连接只需填名称，程序自动分配独立存储目录（兼容 Windows/macOS/Linux 路径规范）；不同目录多套数据可同时打开互不串数据，共用同一目录的连接共享同一套数据。\n- 老用户平滑过渡：没有任何连接时，右侧插件区/快捷入口照旧直接打开原有默认数据；有连接时先显示选择页，点选连接后自动打开对应标签并关闭选择页。\n- 数据目录统一在各连接工作台的「设置」里修改：支持选择迁移数据，多个连接共用当前目录时列出名字提示一并切换，已打开的相关窗口自动同步新目录。\n\n3. AI 助手体验与稳定性升级：\n- 界面只显示干净的对话和工具执行摘要，不再显示内部 JSON 指令；支持流式输出进度与随时「停止」，保持模型原始思考配置。\n- 工具扩充至 36 个：覆盖任务/看板列/子任务/评论/标签、文档/文件夹（新建、改内容、改名、移动、删除）、资料/文件夹（含直接生成 Markdown/文本文件到资料库）与任务关联，支持传中文名称定位、跨栏目使用。\n- 更稳更可靠：写已有目标文档直接更新不乱新建，长文分段写入避免截断；写总结/月报先读真实任务文档、拦截空洞占位草稿；临时报错自动重试、格式出错自动纠正，中断或失败也保留已完成写入与已收集摘要。\n- 删除更安全：删除文档/文件夹/资料/任务/列/标签等即使在「完全自动」下也弹确认卡，提示连带范围与不可恢复风险；拒绝后不再重复尝试。\n- 授权提示：首次弹出「插件 AI 生成」确认框时勾选「本工作台内不再询问」，当前标签页内后续多轮不再重复弹窗。",
+  "localizations": {
+    "zh-CN": {
+      "name": "轻量项目管理",
+      "description": "DBX 内的轻量项目管理：工作空间、任务看板、Markdown 文档、资料文件。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.5/com.nmgjiahang.dbx-plugin-pm-0.8.5-darwin-arm64.dbxp",
+      "sha256": "d8d97de0c3759be7c299ce77cdcfbebe759eb4ff0a61b67b8c094b9e2d393700",
+      "size": 8381479
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.5/com.nmgjiahang.dbx-plugin-pm-0.8.5-darwin-x64.dbxp",
+      "sha256": "e1012039d71e55f63da7fad37801cfe0d5481b08480c37bbe6c909503c0b3dd8",
+      "size": 8670260
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.5/com.nmgjiahang.dbx-plugin-pm-0.8.5-linux-arm64.dbxp",
+      "sha256": "3e1bf44ed897a8d01178877ed6137d85a935b3c32b2a9dbddbea7df220a6b7fa",
+      "size": 8386639
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.5/com.nmgjiahang.dbx-plugin-pm-0.8.5-linux-x64.dbxp",
+      "sha256": "dec8ade08fedceef8582e1fdd0c179fd418371d3639fccf05f7bc0c43f9cd7ab",
+      "size": 8825801
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/nmgwr/dbx_plugin_projectManager/releases/download/v0.8.5/com.nmgjiahang.dbx-plugin-pm-0.8.5-windows-x64.dbxp",
+      "sha256": "c9fd0f3cc26bb746f98795157c9bdd010b9f5dcbd95ef9d4e969f921a1d3c920",
+      "size": 8950892
+    }
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.observe:ai",
+    "host.storage",
+    "host.workbench"
+  ]
+}
