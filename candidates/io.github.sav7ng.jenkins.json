@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.sav7ng.jenkins",
+  "publisher": "sav7ng",
+  "version": "0.1.0",
+  "releaseNotes": "v0.1.0: Initial release featuring a zero-dependency Go Native Sidecar (API Token / Password+CSRF Crumb / Session Cookie auth, same-origin CheckRedirect, RedactAndTruncate, nested Folder/Multibranch path encoding, bounded tree= queries, progressiveText log tailing, wfapi Stage View matrix & stage logs, oneOffExecutors + PlaceholderExecutable parsing), React 18 + Ant Design 5 workbench (compact SWR Dashboard, Kuboard-style node grid, concentric pill View Tabs, inline & drawer Stage View Matrix, native sidebar Build Executor Status, persistent Pin-to-Sidebar for Views & Jobs, dynamic parameterized Build modal, live console drawer, SafeHtml DOMPurify+DOMParser XSS hardening, theme luminance polarity guard), and 24 MCP tools across 6 toolsets including Release Manager orchestration primitives.",
+  "name": "Jenkins",
+  "description": "Jenkins CI/CD console and MCP bridge inside DBX: Overview Dashboard, Jobs & Folders/Multibranch, Parameterized Builds, Pipeline Stages, Live Progressive Console Logs, Build Queue, Nodes/Executors, and Release Manager orchestration primitives.",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-jenkins/v0.1.0/assets/plugin.svg",
+  "tags": [
+    "jenkins",
+    "ci-cd",
+    "pipeline",
+    "devops",
+    "mcp",
+    "release-automation"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.openUrl:https://github.com",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/sav7ng/dbx-plugin-jenkins/tree/v0.1.0",
+  "homepage": "https://github.com/sav7ng/dbx-plugin-jenkins",
+  "license": "Apache-2.0",
+  "localizations": {
+    "zh-CN": {
+      "name": "Jenkins",
+      "description": "在 DBX 内一站式管理 Jenkins CI/CD 并提供 24 个 MCP 工具：覆盖集群概览、任务与 Folder/Multibranch 浏览、参数化构建、Pipeline 阶段、实时增量日志、构建队列、节点执行器及面向发版编排控制者的就绪门禁与波次触发原语。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-jenkins/releases/download/v0.1.0/io.github.sav7ng.jenkins-0.1.0-darwin-arm64.dbxp",
+      "sha256": "099b68639424ec5546e4d64804ed6258f35569b4829d5e2c5174aaac281b40ee",
+      "size": 5710432
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-jenkins/releases/download/v0.1.0/io.github.sav7ng.jenkins-0.1.0-darwin-x64.dbxp",
+      "sha256": "ba44e35181af7c384b875e22b268f75ceb3e6dd9c2ca98c5c3d2f68ef62e1258",
+      "size": 6070207
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-jenkins/releases/download/v0.1.0/io.github.sav7ng.jenkins-0.1.0-linux-arm64.dbxp",
+      "sha256": "97f443b851ad866b30c68b91130d0a2cbfda0904a94041884ad8270fd85a2823",
+      "size": 5492801
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-jenkins/releases/download/v0.1.0/io.github.sav7ng.jenkins-0.1.0-linux-x64.dbxp",
+      "sha256": "650f95a8e8d70d30d42bf86ba3f4a3b02ed38c82651d08ac261595ec40264dec",
+      "size": 5953761
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-jenkins/releases/download/v0.1.0/io.github.sav7ng.jenkins-0.1.0-windows-x64.dbxp",
+      "sha256": "40b496f9374f8b37b3bafda323a353532ae91a5306b8edeea8ba01d4c8846d91",
+      "size": 5942073
+    }
+  ]
+}
