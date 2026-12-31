@@ -20653,7 +20653,7 @@
       "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
       "publisher": "sav7ng",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/icon.svg",
       "tags": [
         "zentao",
         "project-management",
@@ -20669,11 +20669,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.6",
+      "source": "https://github.com/sav7ng/dbx-plugin-zentao",
       "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
-      "license": "MIT",
-      "latestVersion": "0.1.6",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.9",
       "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2026-12-31T05:12:43.878Z",
+          "releaseNotes": "v0.1.9: Adds full Task Editing (two-column edit modal with rich-text HTML protection, edit/preview/split description view, basic/workhour fields, live progress, and dirty-diff dual-API update across REST v1, built-in JSON task/edit, and MCP update_task), Jenkins-style sidebar Pin favorites for executions, tasks, bugs, and stories with per-connection persistence and global task detail/edit overlays, 60s silent background auto-refresh on My Dashboard with visibility awareness and pause/resume pill, sticky right table action columns, and improved TaskDetailDrawer header truncation. Also adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Cobalt Sapphire) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-darwin-arm64.dbxp",
+              "sha256": "3d76f5be984145b2d0e5d7cdfd2dc9982fd75f3e1ae29636f9815141735b20f7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6041516
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-darwin-x64.dbxp",
+              "sha256": "2d2e79595bd89e0a18ab5bdcb1c49fe910cb2a880650ab30aebbe88502bff32e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6431397
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-linux-arm64.dbxp",
+              "sha256": "bb34f78cc0a50a18dc558a2f093336f76565c15f9b41ae84083f0416dd5db124",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5808971
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-linux-x64.dbxp",
+              "sha256": "3137fa19b5f789af500adb576aa51f77995c95bf1a5979c82cf80215ac2bde12",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6293502
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-windows-x64.dbxp",
+              "sha256": "587bc7da6d016e9f9510bf2e87081a5889bc8c106a02036c1dc096e39a974b68",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6286723
+            }
+          ]
+        },
         {
           "version": "0.1.6",
           "releasedAt": "2026-12-30T03:47:25.662Z",
