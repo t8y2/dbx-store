@@ -47,6 +47,11 @@
       "autoUpdate": true
     },
     {
+      "repository": "billguocs/dbx-pdm-reader",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
       "repository": "caichangqing1120/dbx-plugin-apollo",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
