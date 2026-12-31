@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "com.milii.termhive",
+  "publisher": "milii",
+  "version": "0.1.2",
+  "name": "TermHive",
+  "description": "SSH terminal + SFTP file manager as native DBX connections. Open a saved connection to get a terminal and file transfers in a DBX tab.",
+  "icon": "https://raw.githubusercontent.com/Miliiiiiiiii/TermHive/0.1.2/assets/plugin.svg",
+  "tags": [
+    "ssh",
+    "terminal",
+    "sftp",
+    "files",
+    "devops"
+  ],
+  "permissions": [
+    "host.binary",
+    "host.clipboard:read",
+    "host.events",
+    "host.workbench"
+  ],
+  "source": "https://github.com/Miliiiiiiiii/TermHive/tree/0.1.2",
+  "homepage": "https://github.com/Miliiiiiiiii/TermHive",
+  "license": "MIT",
+  "releaseNotes": "Store-review hardening round 2: the exec_readonly classifier now parses arguments with getopt semantics (short-option clusters, unique-prefix long abbreviations, brace expansion and ANSI-C quoting are all normalized and checked), ip subcommands require show/list action verbs, e2e tests match the 9-tool surface, and CI builds no longer dirty the tree (vcs.modified=false, npm ci).",
+  "localizations": {
+    "zh-CN": {
+      "name": "TermHive",
+      "description": "把保存的 SSH 连接变成 DBX 原生标签页：终端、SFTP 文件管理、文件上传下载。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.2/com.milii.termhive-0.1.2-darwin-arm64.dbxp",
+      "sha256": "c23ff07a702699abb289ca1e1ba43bad283c74907ed7a7629f8c622f627f20da",
+      "size": 4465180
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.2/com.milii.termhive-0.1.2-darwin-x64.dbxp",
+      "sha256": "5addc5df33bc0c2ce1ec5ab503d599479a2b9314e4e76b439a144f8dcd195f85",
+      "size": 4643145
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.2/com.milii.termhive-0.1.2-linux-arm64.dbxp",
+      "sha256": "98bab160d774d902a456658b588972b78cff2b619e0777b1060749e8708ca36e",
+      "size": 4446363
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.2/com.milii.termhive-0.1.2-linux-x64.dbxp",
+      "sha256": "ed1ae494893dd9fd0890acd98ce4619de7155a40a514d0ab66b49e0b3bd26c2b",
+      "size": 4699954
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/Miliiiiiiiii/TermHive/releases/download/0.1.2/com.milii.termhive-0.1.2-windows-x64.dbxp",
+      "sha256": "1d1d42b63ce3d3392dea46ea4f4b815679e185cbcf7a845209a6a1955c612620",
+      "size": 4898453
+    }
+  ]
+}
