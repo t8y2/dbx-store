@@ -16260,7 +16260,7 @@
         "host.data:read",
         "host.storage"
       ],
-      "source": "https://github.com/billguocs/dbx-pdm-reader/tree/v0.1.1",
+      "source": "https://github.com/billguocs/dbx-pdm-reader/tree/v0.2.0",
       "homepage": "https://github.com/billguocs/dbx-pdm-reader",
       "license": "Apache-2.0",
       "latestVersion": "0.2.0",
