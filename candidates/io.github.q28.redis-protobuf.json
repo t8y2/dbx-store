@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.q28.redis-protobuf",
+  "publisher": "q28",
+  "version": "0.3.0",
+  "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.3.0",
+  "icon": "https://raw.githubusercontent.com/Q28/dbx-redis-protobuf/v0.3.0/assets/plugin.svg",
+  "releaseNotes": "Add native Windows ARM64 and Linux x64/ARM64 packages. Jump to Proto errors, search large JSON results and compare profiles before importing or switching. Protect concurrent edits across processes, preserve drafts on reload and apply the 2 MiB output limit consistently.",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-arm64.dbxp",
+      "sha256": "4b60974e8978aefb73abd08062d0ee252a500aff1d9fb9fd361f3b72c0935d9e",
+      "size": 5709246
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-x64.dbxp",
+      "sha256": "2402ee0be88262998818c1925c513e005e34258fd0e57efb0861bde1c58754bc",
+      "size": 6073040
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-arm64.dbxp",
+      "sha256": "ec8634d993ec6b262e1af8b711f481f8ea47f5549478d67a830d138fbebe4d60",
+      "size": 5466917
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-x64.dbxp",
+      "sha256": "34f891aa7c0aa333fc77c0703820fc31af0645ee1b79961e618e8e5663c2b7f6",
+      "size": 5956106
+    },
+    {
+      "target": "windows-arm64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-arm64.dbxp",
+      "sha256": "c66c57f6d18dd79c84fa5f43911dddb92661d1247e8c83f30119622a3457bd49",
+      "size": 5477200
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/Q28/dbx-redis-protobuf/releases/download/v0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-x64.dbxp",
+      "sha256": "031ab7a6e0e0d65b7237fa1034761dc80e6e40062901599b94b05f52a9c52043",
+      "size": 6005031
+    }
+  ]
+}
