@@ -16247,7 +16247,7 @@
       "description": "Explore PowerDesigner PDM and PDB XML models, inspect ER diagrams and fields, and compare snapshots locally.",
       "publisher": "billguocs",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.billguocs.pdm-reader/0.1.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.billguocs.pdm-reader/0.2.0/icon.svg",
       "tags": [
         "powerdesigner",
         "pdm",
@@ -16256,13 +16256,29 @@
         "schema"
       ],
       "permissions": [
+        "host.connections:read",
+        "host.data:read",
         "host.storage"
       ],
       "source": "https://github.com/billguocs/dbx-pdm-reader/tree/v0.1.1",
       "homepage": "https://github.com/billguocs/dbx-pdm-reader",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.2.0",
       "versions": [
+        {
+          "version": "0.2.0",
+          "releasedAt": "2026-12-31T05:25:28.663Z",
+          "releaseNotes": "## 更新内容\n- 从 DBX 数据库连接读取结构并生成 ER 图，支持推断未声明的表关系。\n- 在表详情中复制 DDL 或 Markdown，保留字段说明、默认值和键信息（#1）。DDL 为通用 SQL，执行前请核对数据库方言。\n- 支持工作区恢复，统一下拉菜单样式与对齐。\n\n## 安装与权限\n下载 universal.dbxp 后缀的文件，通过 DBX 插件中心本地安装。此包未签名，需宿主允许安装。商店签名版需另行审核。\n\n数据库导入新增 host.connections:read 和 host.data:read 权限，用于列出连接和读取系统目录，不读取业务表行。打开本地模型无需连接数据库。",
+          "artifacts": [
+            {
+              "target": "universal",
+              "url": "https://dl.dbxio.com/plugins/io.github.billguocs.pdm-reader/0.2.0/io.github.billguocs.pdm-reader-0.2.0-universal.dbxp",
+              "sha256": "9cf8ae5f6bfcbde87768cab217f25483631940e271ed2e084ce207ea3a30ade1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 658377
+            }
+          ]
+        },
         {
           "version": "0.1.1",
           "releasedAt": "2026-12-15T17:45:45.769Z",
