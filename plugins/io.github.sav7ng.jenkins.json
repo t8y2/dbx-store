@@ -1,0 +1,77 @@
+{
+  "id": "io.github.sav7ng.jenkins",
+  "name": "Jenkins",
+  "description": "Jenkins CI/CD console and MCP bridge inside DBX: Overview Dashboard, Jobs & Folders/Multibranch, Parameterized Builds, Pipeline Stages, Live Progressive Console Logs, Build Queue, Nodes/Executors, and Release Manager orchestration primitives.",
+  "publisher": "sav7ng",
+  "verified": false,
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-jenkins/v0.1.2/assets/plugin.svg",
+  "tags": [
+    "jenkins",
+    "ci-cd",
+    "pipeline",
+    "devops",
+    "mcp",
+    "release-automation"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.openUrl:https://github.com",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/sav7ng/dbx-plugin-jenkins",
+  "homepage": "https://github.com/sav7ng/dbx-plugin-jenkins",
+  "license": "Apache-2.0",
+  "latestVersion": "0.1.2",
+  "versions": [
+    {
+      "version": "0.1.2",
+      "releasedAt": "2026-12-31T05:12:59.406Z",
+      "releaseNotes": "v0.1.2: Adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Crimson Ruby) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix with ZenTao and XXL-JOB. Includes all v0.1.1/v0.1.0 features and security baseline: zero-dependency Go Native Sidecar, React 18 + Ant Design 5 workbench (compact SWR Dashboard, Kuboard-style node grid, classic underline view tabs with Pin-to-Sidebar, inline & drawer Stage View Matrix, native sidebar Build Executor Status, dynamic parameterized Build modal, live progressiveText console drawer), 24 MCP tools across 6 toolsets, SafeHtml XSS hardening, same-origin CheckRedirect, default https:443, and RedactAndTruncate.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.jenkins/0.1.2/io.github.sav7ng.jenkins-0.1.2-darwin-arm64.dbxp",
+          "sha256": "3b888e337f22bc4bfad31096cd2a50ae7bbba2d42734365a76ce712182f1164c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5712024
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.jenkins/0.1.2/io.github.sav7ng.jenkins-0.1.2-darwin-x64.dbxp",
+          "sha256": "f2d77c43ed7982e8a76cd0bc1de18cada35ad486823c17bb79c1343388bc2f70",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6071786
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.jenkins/0.1.2/io.github.sav7ng.jenkins-0.1.2-linux-arm64.dbxp",
+          "sha256": "cd3e229b31e111754231263ce361b7d7d8aae216b871f8885d7fce5c5c76750e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5494381
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.jenkins/0.1.2/io.github.sav7ng.jenkins-0.1.2-linux-x64.dbxp",
+          "sha256": "a9d8fe1bb85b2b887d2cb48f25ba97481d0508ee1f3afcee2151542ca6369cf2",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5955338
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.jenkins/0.1.2/io.github.sav7ng.jenkins-0.1.2-windows-x64.dbxp",
+          "sha256": "d4fde6c17e7fa9f2c386cbafcc2c4f018b28ac089e90cafb8292987ae5dd2da4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5943669
+        }
+      ]
+    }
+  ],
+  "localizations": {
+    "zh-CN": {
+      "name": "Jenkins",
+      "description": "在 DBX 内一站式管理 Jenkins CI/CD 并提供 24 个 MCP 工具：覆盖集群概览、任务与 Folder/Multibranch 浏览、参数化构建、Pipeline 阶段、实时增量日志、构建队列、节点执行器及面向发版编排控制者的就绪门禁与波次触发原语。"
+    }
+  }
+}
