@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.sav7ng.xxljob",
+  "publisher": "sav7ng",
+  "version": "0.1.2",
+  "name": "XXL-JOB",
+  "description": "XXL-JOB 2.4.0+ distributed task scheduler console and MCP bridge inside DBX: Dashboard, Jobs, Live Logs, Executors, GLUE Code, Users, and release orchestration primitives.",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-xxl-job/v0.1.2/assets/plugin.svg",
+  "tags": [
+    "xxl-job",
+    "scheduler",
+    "cron",
+    "devops",
+    "mcp",
+    "release-automation"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.openUrl:https://github.com",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/sav7ng/dbx-plugin-xxl-job/tree/v0.1.2",
+  "homepage": "https://github.com/sav7ng/dbx-plugin-xxl-job",
+  "license": "Apache-2.0",
+  "releaseNotes": "v0.1.2: Adds sidebar Pin (置顶) support for executors and jobs with per-connection persistence, collapsible sidebar panel (plus collapsed badge quick-expand), Dashboard executor tile hover pin, Jobs/Executors row pin actions, and global JobDetailDrawer / TriggerJobModal / LiveLogDrawer / edit access from any page. Also widens all workbench drawers (JobDetail, JobForm, GlueCode, LiveLog) with responsive viewport caps for more comfortable reading and operation.",
+  "localizations": {
+    "zh-CN": {
+      "name": "XXL-JOB",
+      "description": "在 DBX 内一站式管理 XXL-JOB 2.4.0+ 分布式任务调度平台并提供 27 个 MCP 工具：覆盖运行报表、任务管理、实时调度日志、执行器管理、GLUE 代码、用户管理及面向发版编排的幂等与健康门禁原语。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-xxl-job/releases/download/v0.1.2/io.github.sav7ng.xxljob-0.1.2-darwin-arm64.dbxp",
+      "sha256": "d1e478d6f51c7f181c6fca3cabd6b825d86ae59858effb8c4240a10e1accda8c",
+      "size": 5559597
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-xxl-job/releases/download/v0.1.2/io.github.sav7ng.xxljob-0.1.2-darwin-x64.dbxp",
+      "sha256": "ba8ea65de25e8db5cd82024019dbf12cd7137567f3f1c37d129efea55243b6ed",
+      "size": 5913208
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-xxl-job/releases/download/v0.1.2/io.github.sav7ng.xxljob-0.1.2-linux-arm64.dbxp",
+      "sha256": "a4a2bf1d814a4f81e70e1e863bef4cfd64d6a7221e8647ba6a36eb0f7551f001",
+      "size": 5357307
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-xxl-job/releases/download/v0.1.2/io.github.sav7ng.xxljob-0.1.2-linux-x64.dbxp",
+      "sha256": "01be57999c021880ff606b5170e9c1efece1e9848860b4fb1fc29067dc13af35",
+      "size": 5799235
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-xxl-job/releases/download/v0.1.2/io.github.sav7ng.xxljob-0.1.2-windows-x64.dbxp",
+      "sha256": "0b3dc3b30b711f7a0e1ec8636b1188c6c19fa1dad443d8d62f593801b6d76351",
+      "size": 5788286
+    }
+  ]
+}
