@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-zentao",
+  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.9",
   "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
   "license": "Apache-2.0",
   "latestVersion": "0.1.9",
@@ -70,7 +70,7 @@
     {
       "version": "0.1.9",
       "releasedAt": "2026-12-31T05:12:43.878Z",
-      "releaseNotes": "v0.1.9: Adds full Task Editing (two-column edit modal with rich-text HTML protection, edit/preview/split description view, basic/workhour fields, live progress, and dirty-diff dual-API update across REST v1, built-in JSON task/edit, and MCP update_task), Jenkins-style sidebar Pin favorites for executions, tasks, bugs, and stories with per-connection persistence and global task detail/edit overlays, 60s silent background auto-refresh on My Dashboard with visibility awareness and pause/resume pill, sticky right table action columns, and improved TaskDetailDrawer header truncation. Also adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Cobalt Sapphire) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix.",
+      "releaseNotes": "v0.1.9: Adds full Task Editing (two-column edit modal with rich-text HTML protection, edit/preview/split description view, basic/workhour fields, live progress, and dirty-diff dual-API update across REST v1, built-in JSON task/edit, and MCP update_task), Jenkins-style sidebar Pin favorites for executions, tasks, bugs, and stories with per-connection persistence and global task detail/edit overlays, 60s silent background auto-refresh on My Dashboard with visibility awareness and pause/resume pill, sticky right table action columns, and improved TaskDetailDrawer header truncation. Also adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Cobalt Sapphire) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix. Also includes v0.1.7/v0.1.8: REST token/detail fallbacks and theme luminance guards, same-origin rich-text image proxy with click-to-zoom preview (5MB cap, raster MIME allowlist), and switch to Apache-2.0 license.",
       "artifacts": [
         {
           "target": "darwin-arm64",
