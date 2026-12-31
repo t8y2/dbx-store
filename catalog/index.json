@@ -3685,7 +3685,7 @@
       "description": "轻量待办（Todo）插件：分组管理任务，支持优先级、起止时间、子任务与里程碑、完成度进度条，以及列表 / 日历双视图。",
       "publisher": "lwai",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/0.1.25/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/icon.svg",
       "tags": [
         "todo",
         "task",
@@ -3694,11 +3694,53 @@
         "calendar"
       ],
       "permissions": [],
-      "source": "https://github.com/lukelwai/dbx-todo/tree/v0.1.25",
+      "source": "https://github.com/lukelwai/dbx-todo",
       "homepage": "https://github.com/lukelwai/dbx-todo",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.25",
+      "latestVersion": "1.0.0",
       "versions": [
+        {
+          "version": "1.0.0",
+          "releasedAt": "2026-12-31T05:12:42.038Z",
+          "releaseNotes": "1.增加周期任务类型，支持创建周期任务。2.记录模式新增按钮统一放到右上角。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/com.lwai.todo-1.0.0-darwin-arm64.dbxp",
+              "sha256": "56b7cbed8bebf820381fa8019669cd1bf38ce2f7bc012dd2fd64f4f63edfc578",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5677760
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/com.lwai.todo-1.0.0-darwin-x64.dbxp",
+              "sha256": "18a0b0fa6183abb3fe0503d033135b6c269678802ba48ef6e1834181cf259a68",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5887546
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/com.lwai.todo-1.0.0-linux-arm64.dbxp",
+              "sha256": "bb23ce8c6051c3895765dc028bd27c2064254c12b42af596f6db70484b2c3484",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5363665
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/com.lwai.todo-1.0.0-linux-x64.dbxp",
+              "sha256": "27cebc5311a35a4eab8af52dd159545ec2771889f5b20925ff88e0d282ac0da0",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5735793
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/com.lwai.todo/1.0.0/com.lwai.todo-1.0.0-windows-x64.dbxp",
+              "sha256": "c0050dd25ab7b8e2b4179ec569f8f9b6d53472ec749caed6687d22544c65cf09",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5802410
+            }
+          ]
+        },
         {
           "version": "0.1.25",
           "releasedAt": "2026-12-08T02:41:25.528Z",
@@ -20369,18 +20411,46 @@
       "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
       "publisher": "q28",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/icon.svg",
       "tags": [
         "redis",
         "protobuf",
         "decoder"
       ],
       "permissions": [],
-      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.0",
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.1",
       "homepage": "https://github.com/Q28/dbx-redis-protobuf",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2026-12-31T05:12:23.542Z",
+          "releaseNotes": "Add native macOS builds for Apple Silicon and Intel alongside Windows x64. Prevent stale saves across workbench windows, preserve drafts on configuration reload, and improve input validation and unknown-field diagnostics.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-arm64.dbxp",
+              "sha256": "006d47ac992d103c7a68222455ef3b2462e36d333c72a4e56661003a0f645786",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5699677
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-x64.dbxp",
+              "sha256": "e47d4ee6272e8eaa47e82d49d0ee5ab3e522b768918bc5db049d37927cdcf6b5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6061264
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-windows-x64.dbxp",
+              "sha256": "af90259b0f561cf92dad2aeee4557c869f4ca13e3e24ebbd68c04e205a30f182",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5993450
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "releasedAt": "2026-12-19T16:44:54.161Z",
@@ -20655,12 +20725,89 @@
       }
     },
     {
+      "id": "io.github.sav7ng.xxljob",
+      "name": "XXL-JOB",
+      "description": "XXL-JOB 2.4.0+ distributed task scheduler console and MCP bridge inside DBX: Dashboard, Jobs, Live Logs, Executors, GLUE Code, Users, and release orchestration primitives.",
+      "publisher": "sav7ng",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/icon.svg",
+      "tags": [
+        "xxl-job",
+        "scheduler",
+        "cron",
+        "devops",
+        "mcp",
+        "release-automation"
+      ],
+      "permissions": [
+        "host.ai",
+        "host.events",
+        "host.openUrl:https://github.com",
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/sav7ng/dbx-plugin-xxl-job",
+      "homepage": "https://github.com/sav7ng/dbx-plugin-xxl-job",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.3",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-31T05:12:35.859Z",
+          "releaseNotes": "v0.1.3: Adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Emerald Teal with a refined 270° active cron arc) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix. Includes all v0.1.2 features: sidebar Pin (置顶) for executors and jobs with per-connection persistence, global JobDetailDrawer / TriggerJobModal / LiveLogDrawer access, widened responsive workbench drawers, SWR Dashboard, Quartz 6/7-field visual CronEditor, and 27 MCP tools.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/io.github.sav7ng.xxljob-0.1.3-darwin-arm64.dbxp",
+              "sha256": "d9b3982a13f095104e883c00ff25a6c94bc6569fe17cd5ffe0558ca9468d767e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5561726
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/io.github.sav7ng.xxljob-0.1.3-darwin-x64.dbxp",
+              "sha256": "ee5e21ef46be16d562fb0e419624aa8c33c4ee8a081eba11218f3325cc865b62",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5915333
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/io.github.sav7ng.xxljob-0.1.3-linux-arm64.dbxp",
+              "sha256": "0e856c365b1860b377ddd85d1d6e85f51bbd214def5d747fa590e6ceb0cf46a5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5359434
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/io.github.sav7ng.xxljob-0.1.3-linux-x64.dbxp",
+              "sha256": "285a6317786b7ac666a7ea6e9be01287cf85c86d64e9a1d0076ed649bb715afc",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5801352
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.3/io.github.sav7ng.xxljob-0.1.3-windows-x64.dbxp",
+              "sha256": "df59d5ee36bc14fdc742afc759573d5042e786454e86d40a39cd61d86114e4b3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5790417
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "XXL-JOB",
+          "description": "在 DBX 内一站式管理 XXL-JOB 2.4.0+ 分布式任务调度平台并提供 27 个 MCP 工具：覆盖运行报表、任务管理、实时调度日志、执行器管理、GLUE 代码、用户管理及面向发版编排的幂等与健康门禁原语。"
+        }
+      }
+    },
+    {
       "id": "io.github.sav7ng.zentao",
       "name": "ZenTao",
       "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
       "publisher": "sav7ng",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.6/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/icon.svg",
       "tags": [
         "zentao",
         "project-management",
@@ -20676,11 +20823,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.6",
+      "source": "https://github.com/sav7ng/dbx-plugin-zentao",
       "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
-      "license": "MIT",
-      "latestVersion": "0.1.6",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.9",
       "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2026-12-31T05:12:43.878Z",
+          "releaseNotes": "v0.1.9: Adds full Task Editing (two-column edit modal with rich-text HTML protection, edit/preview/split description view, basic/workhour fields, live progress, and dirty-diff dual-API update across REST v1, built-in JSON task/edit, and MCP update_task), Jenkins-style sidebar Pin favorites for executions, tasks, bugs, and stories with per-connection persistence and global task detail/edit overlays, 60s silent background auto-refresh on My Dashboard with visibility awareness and pause/resume pill, sticky right table action columns, and improved TaskDetailDrawer header truncation. Also adopts the unified sav7ng DBX plugin family brand logo (Sculpted Ceramic × Concentric Halo Rim in Cobalt Sapphire) across plugin.svg, connection.svg, and the sidebar header, and aligns README badges and the cross-plugin matrix.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-darwin-arm64.dbxp",
+              "sha256": "3d76f5be984145b2d0e5d7cdfd2dc9982fd75f3e1ae29636f9815141735b20f7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6041516
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-darwin-x64.dbxp",
+              "sha256": "2d2e79595bd89e0a18ab5bdcb1c49fe910cb2a880650ab30aebbe88502bff32e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6431397
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-linux-arm64.dbxp",
+              "sha256": "bb34f78cc0a50a18dc558a2f093336f76565c15f9b41ae84083f0416dd5db124",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5808971
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-linux-x64.dbxp",
+              "sha256": "3137fa19b5f789af500adb576aa51f77995c95bf1a5979c82cf80215ac2bde12",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6293502
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/io.github.sav7ng.zentao-0.1.9-windows-x64.dbxp",
+              "sha256": "587bc7da6d016e9f9510bf2e87081a5889bc8c106a02036c1dc096e39a974b68",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6286723
+            }
+          ]
+        },
         {
           "version": "0.1.6",
           "releasedAt": "2026-12-30T03:47:25.662Z",
