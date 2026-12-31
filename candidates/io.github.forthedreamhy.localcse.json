@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.forthedreamhy.localcse",
+  "publisher": "forthedreamhy",
+  "version": "0.2.1",
+  "name": "Huawei LocalCSE",
+  "description": "Connect to Huawei LocalCSE (ServiceComb ServiceCenter & Kie) to manage microservices, instances, schemas, and configurations with DBX MCP support.",
+  "icon": "https://raw.githubusercontent.com/forthedreamhy/dbx-plugin-localcse/v0.2.1/assets/plugin.svg",
+  "tags": [
+    "localcse",
+    "servicecomb",
+    "kie",
+    "microservices",
+    "config-center",
+    "huawei",
+    "mcp"
+  ],
+  "permissions": [
+    "host.storage"
+  ],
+  "source": "https://github.com/forthedreamhy/dbx-plugin-localcse",
+  "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
+  "license": "MIT",
+  "releaseNotes": "Read service-scoped instances from the strongly consistent registry API (with observable cache fallback), paginate Kie configuration listings beyond 100 items while keeping overview stats lightweight, restore config status on rollback, and safely reconnect the workbench sidecar session after restarts.",
+  "localizations": {
+    "zh-CN": {
+      "name": "华为 LocalCSE",
+      "description": "连接华为 LocalCSE（ServiceComb ServiceCenter 与 Kie 配置中心），可视化管理微服务、实例、契约和配置文件，支持 YAML 缩进提示与历史 Diff 回滚，并原生支持 DBX MCP 工具。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/forthedreamhy/dbx-plugin-localcse/releases/download/v0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-arm64.dbxp",
+      "sha256": "d876e1ff57bb6c17e4845bb5b0098edd34c3c4ac4645a028a187fdfbc232d44e",
+      "size": 1394447
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/forthedreamhy/dbx-plugin-localcse/releases/download/v0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-x64.dbxp",
+      "sha256": "34773751834b9aab9726f90e5f57eb36fe320b3bba9c72e3cb9b231d1cfd9def",
+      "size": 1478089
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/forthedreamhy/dbx-plugin-localcse/releases/download/v0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-arm64.dbxp",
+      "sha256": "3f6d1446f290fdffb1b31d7761ea2a89da5921ab44a2d2a637415d0569b8a128",
+      "size": 1483089
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/forthedreamhy/dbx-plugin-localcse/releases/download/v0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-x64.dbxp",
+      "sha256": "aaecc8e51cdec2a588c3ced04ec2cdd80882a43bd219194ba542fc4e8133f18e",
+      "size": 1545488
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/forthedreamhy/dbx-plugin-localcse/releases/download/v0.2.1/io.github.forthedreamhy.localcse-0.2.1-windows-x64.dbxp",
+      "sha256": "25fd9f5a81ddee4ef2b7a436e5f7926e5f5f5461ba26712b15e3030f38d40492",
+      "size": 1480681
+    }
+  ]
+}
