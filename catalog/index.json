@@ -20369,18 +20369,46 @@
       "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
       "publisher": "q28",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/icon.svg",
       "tags": [
         "redis",
         "protobuf",
         "decoder"
       ],
       "permissions": [],
-      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.0",
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.1",
       "homepage": "https://github.com/Q28/dbx-redis-protobuf",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2026-12-31T05:12:23.542Z",
+          "releaseNotes": "Add native macOS builds for Apple Silicon and Intel alongside Windows x64. Prevent stale saves across workbench windows, preserve drafts on configuration reload, and improve input validation and unknown-field diagnostics.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-arm64.dbxp",
+              "sha256": "006d47ac992d103c7a68222455ef3b2462e36d333c72a4e56661003a0f645786",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5699677
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-darwin-x64.dbxp",
+              "sha256": "e47d4ee6272e8eaa47e82d49d0ee5ab3e522b768918bc5db049d37927cdcf6b5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6061264
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/io.github.q28.redis-protobuf-0.2.1-windows-x64.dbxp",
+              "sha256": "af90259b0f561cf92dad2aeee4557c869f4ca13e3e24ebbd68c04e205a30f182",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5993450
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "releasedAt": "2026-12-19T16:44:54.161Z",
