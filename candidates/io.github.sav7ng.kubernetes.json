@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.sav7ng.kubernetes",
+  "publisher": "sav7ng",
+  "version": "0.1.0",
+  "releaseNotes": "v0.1.0: Full-featured initial release with Kubeconfig/Bearer/mTLS auth (SSH tunnel SNI preserved), zero-dependency Go Native Sidecar, Overview/Cluster (Nodes Cordon+Drain+Labels, Namespaces, Events, Quotas, RBAC)/Workloads (+CronJob Suspend, HPAs, Aggregated Logs)/Pods (Live CPU/Mem, continue pagination, Env/Probes/Volumes detail, Logs & xterm.js Terminal)/Network (Services, Ingresses, NetworkPolicies & 127.0.0.1 Port-Forward)/Configs (ConfigMap CRUD & TLS Secret expiry badge)/Storage/CRDs & Helm v3, Create from YAML with Dry-Run, YAML Diff Apply, and 38 MCP tools across 7 toolsets.",
+  "name": "Kubernetes",
+  "description": "Kubernetes cluster console and MCP bridge inside DBX: Overview Dashboard, Nodes/Namespaces/Events, Workloads, Live Pod Logs & Interactive Terminal, Services/Ingresses & Loopback Port-Forward, ConfigMaps & Masked Secrets, Storage, CRDs & Helm v3 Read-Only Views, YAML Diff Apply, and Release Manager orchestration primitives.",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-kubernetes/v0.1.0/assets/plugin.svg",
+  "tags": [
+    "kubernetes",
+    "k8s",
+    "containers",
+    "helm",
+    "devops",
+    "mcp",
+    "release-automation"
+  ],
+  "permissions": [
+    "host.ai",
+    "host.events",
+    "host.openUrl:https://github.com",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/sav7ng/dbx-plugin-kubernetes/tree/v0.1.0",
+  "homepage": "https://github.com/sav7ng/dbx-plugin-kubernetes",
+  "license": "Apache-2.0",
+  "localizations": {
+    "zh-CN": {
+      "name": "Kubernetes",
+      "description": "在 DBX 内一站式管理 Kubernetes 集群并提供 38 个 MCP 工具：覆盖集群概览、节点（Cordon/Drain/标签）、Quotas/RBAC、工作负载（含 HPA 与 CronJob 启停、聚合日志）、Pod（实时指标/分页/日志/交互终端/明细）、Service/Ingress/NetworkPolicy 与 127.0.0.1 端口转发、ConfigMap 增删改与 TLS 过期预警 Secret、存储、CRD/Helm v3 只读视图、YAML 新建 Dry-Run 与 Diff 编辑应用。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-kubernetes/releases/download/v0.1.0/io.github.sav7ng.kubernetes-0.1.0-darwin-arm64.dbxp",
+      "sha256": "da48ca32f3b1ac535ccafc3539cced4e7c85086909a5264719719491c3ed1bf6",
+      "size": 6156198
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-kubernetes/releases/download/v0.1.0/io.github.sav7ng.kubernetes-0.1.0-darwin-x64.dbxp",
+      "sha256": "d9dff6824d8b9209aeb073534ca81087f07f122b554d830d6ac659dcf9119c57",
+      "size": 6552056
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-kubernetes/releases/download/v0.1.0/io.github.sav7ng.kubernetes-0.1.0-linux-arm64.dbxp",
+      "sha256": "521ab6ec0edb678e1279ab570fcc69a2bac9faf1a7288d4fed49f3756ee3b8b4",
+      "size": 5901130
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-kubernetes/releases/download/v0.1.0/io.github.sav7ng.kubernetes-0.1.0-linux-x64.dbxp",
+      "sha256": "ea9fb1366bd175ec83d137efe44b82a37d6b72b09c97304d387d3d62f94a78b5",
+      "size": 6402351
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-kubernetes/releases/download/v0.1.0/io.github.sav7ng.kubernetes-0.1.0-windows-x64.dbxp",
+      "sha256": "96da32106da5b194271da3640128b36e1cf145af8a6532064db00de5b553c5b0",
+      "size": 6417448
+    }
+  ]
+}
