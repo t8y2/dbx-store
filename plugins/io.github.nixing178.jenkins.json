@@ -17,10 +17,10 @@
     "host.workbench",
     "host.events"
   ],
-  "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.15.0",
+  "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.17.0",
   "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
   "license": "Apache-2.0",
-  "latestVersion": "0.15.0",
+  "latestVersion": "0.17.0",
   "versions": [
     {
       "version": "0.3.0",
@@ -313,6 +313,48 @@
           "sha256": "8e08374bf8028ef4e6b3adda533cc1a10ae3bbadf28417640331c4e4025349f9",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5387743
+        }
+      ]
+    },
+    {
+      "version": "0.17.0",
+      "releasedAt": "2027-01-01T01:50:45.556Z",
+      "releaseNotes": "Adds Git Parameter branch/tag choices in the build dialog (falls back to a text field with an error hint when choices cannot be loaded), external MCP job management tools (create, update and delete jobs, add jobs to views, paginated config and script reads), and a clearer 403 message when the connected account lacks Jenkins read permission. Also includes job favorites, the running-jobs menu, Active Choices cascade parameters, build parameter display and username/password sign-in.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-darwin-arm64.dbxp",
+          "sha256": "abbd1d1ac26af8ba4fabde7be9e882fed40bf413bb3fe39275a71684f2c739a7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5054991
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-darwin-x64.dbxp",
+          "sha256": "ed21a41cbddef0051cf4e7b47f653dd2519a65332dcea1140047155115951436",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5315902
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-linux-arm64.dbxp",
+          "sha256": "0a8c74cd56a96c6acfb1d1eb68e2106883856db87775594680358e59ade2fbb7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5039117
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-linux-x64.dbxp",
+          "sha256": "acc51c69d7356399f14b114cd43bf8438cc69093d9f3b4a3697848fdc08cf933",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5381998
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-windows-x64.dbxp",
+          "sha256": "5a0528a65b3ef6b94bb2125652101c87d941a9668a454e84d9c8f5f14e19e261",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5421968
         }
       ]
     }
