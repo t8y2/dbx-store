@@ -4,7 +4,7 @@
   "description": "Connect to Huawei LocalCSE (ServiceComb ServiceCenter & Kie) to manage microservices, instances, schemas, and configurations with DBX MCP support.",
   "publisher": "forthedreamhy",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/forthedreamhy/dbx-plugin-localcse/v0.2.0/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/forthedreamhy/dbx-plugin-localcse/v0.2.1/assets/plugin.svg",
   "tags": [
     "localcse",
     "servicecomb",
@@ -17,10 +17,10 @@
   "permissions": [
     "host.storage"
   ],
-  "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.2.0",
+  "source": "https://github.com/forthedreamhy/dbx-plugin-localcse",
   "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
   "license": "MIT",
-  "latestVersion": "0.2.0",
+  "latestVersion": "0.2.1",
   "versions": [
     {
       "version": "0.1.0",
@@ -103,6 +103,48 @@
           "sha256": "59c49710bc8583a29c94d6ffe7a3ab1e0a5484781a6d85d8e6e88d4a32f6dec1",
           "signingKeyId": "dbx-store-release-2026",
           "size": 1468736
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "releasedAt": "2027-01-01T01:50:37.171Z",
+      "releaseNotes": "Read service-scoped instances from the strongly consistent registry API (with observable cache fallback), paginate Kie configuration listings beyond 100 items while keeping overview stats lightweight, restore config status on rollback, and safely reconnect the workbench sidecar session after restarts.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-arm64.dbxp",
+          "sha256": "dcc1266b5ccdcffaf6520664f508cf7adca9a435547265009c5851c2c6964d56",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1395149
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-x64.dbxp",
+          "sha256": "b18409817b8470f60215c4d7096cc8a539de10d52e8f0f8381ac7e7618b95f46",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1478788
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-arm64.dbxp",
+          "sha256": "a79cf986ee5606e67bbdfd3867a61a5cb6340cb770c7eb9faf3d317bc6299d6e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1483789
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-x64.dbxp",
+          "sha256": "a341a6db960d49e7a947d0bf125e088c8fca9dcf7053dc54454fd3d08cc807ed",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1546188
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-windows-x64.dbxp",
+          "sha256": "1b5e1ed5a795cab60cb71f015e6c1b87eca7d4208ef8fde8d9a85945a2901cd5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 1481385
         }
       ]
     }
