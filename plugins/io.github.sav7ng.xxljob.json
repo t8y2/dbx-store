@@ -4,7 +4,7 @@
   "description": "XXL-JOB 2.4.0+ distributed task scheduler console and MCP bridge inside DBX: Dashboard, Jobs, Live Logs, Executors, GLUE Code, Users, and release orchestration primitives.",
   "publisher": "sav7ng",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-xxl-job/v0.1.3/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-xxl-job/v0.1.4/assets/plugin.svg",
   "tags": [
     "xxl-job",
     "scheduler",
@@ -20,10 +20,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-xxl-job/tree/v0.1.3",
+  "source": "https://github.com/sav7ng/dbx-plugin-xxl-job",
   "homepage": "https://github.com/sav7ng/dbx-plugin-xxl-job",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.3",
+  "latestVersion": "0.1.4",
   "versions": [
     {
       "version": "0.1.3",
@@ -64,6 +64,48 @@
           "sha256": "df59d5ee36bc14fdc742afc759573d5042e786454e86d40a39cd61d86114e4b3",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5790417
+        }
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "releasedAt": "2027-01-01T02:03:55.982Z",
+      "releaseNotes": "v0.1.4: Adds DBX global plugin shortcut support (command + appToolbar/commandPalette menus) so XXL-JOB appears in DBX Global Settings -> Displayed Plugins with zero new permissions. Launching from the shortcut bar automatically resolves and connects the active/last-used XXL-JOB instance (or displays a clean connection picker / setup guide), and the top-bar connection pill now supports quick in-workbench switching across instances.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.4/io.github.sav7ng.xxljob-0.1.4-darwin-arm64.dbxp",
+          "sha256": "4b2d2a8c9e899d8bef8908215f62fd76b9f96366903162ed4e691e7c16ffa4d9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5564358
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.4/io.github.sav7ng.xxljob-0.1.4-darwin-x64.dbxp",
+          "sha256": "e62f00ed4ea03a8cc6048e7be6581eb48895b2eae9d5f9191421c342dc1b41e5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5917988
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.4/io.github.sav7ng.xxljob-0.1.4-linux-arm64.dbxp",
+          "sha256": "c3c4c86ae083287cbdee3fb875a31addab9697620d6acaa167dd0d262f5772d5",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5362085
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.4/io.github.sav7ng.xxljob-0.1.4-linux-x64.dbxp",
+          "sha256": "f877325cf95a3282f870033fb5e980e0f420ae85a6da248d825c588f64e583b9",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5804001
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.xxljob/0.1.4/io.github.sav7ng.xxljob-0.1.4-windows-x64.dbxp",
+          "sha256": "75b5cd0bb3d1346d51be3ffbd3b123b27425ca2c9e0b97c065990b079d82272f",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5793068
         }
       ]
     }
