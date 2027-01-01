@@ -4,17 +4,17 @@
   "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
   "publisher": "q28",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/Q28/dbx-redis-protobuf/v0.2.1/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/Q28/dbx-redis-protobuf/v0.3.0/assets/plugin.svg",
   "tags": [
     "redis",
     "protobuf",
     "decoder"
   ],
   "permissions": [],
-  "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.1",
+  "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.3.0",
   "homepage": "https://github.com/Q28/dbx-redis-protobuf",
   "license": "Apache-2.0",
-  "latestVersion": "0.2.1",
+  "latestVersion": "0.3.0",
   "versions": [
     {
       "version": "0.1.0",
@@ -69,6 +69,55 @@
           "sha256": "af90259b0f561cf92dad2aeee4557c869f4ca13e3e24ebbd68c04e205a30f182",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5993450
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "releasedAt": "2027-01-01T01:50:39.804Z",
+      "releaseNotes": "Add native Windows ARM64 and Linux x64/ARM64 packages. Jump to Proto errors, search large JSON results and compare profiles before importing or switching. Protect concurrent edits across processes, preserve drafts on reload and apply the 2 MiB output limit consistently.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-arm64.dbxp",
+          "sha256": "1949946b872b971cc09f0e32f6815f58c0d582b10a376651dac8cbd750f18d8c",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5710781
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-x64.dbxp",
+          "sha256": "5788d418170f25418c67fe9f777bcf2851160fa622125b2beebcae7c1ae05c7d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6074575
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-arm64.dbxp",
+          "sha256": "df0724918c443b802e957c82aa7f1473df1909ff28119e7d9ffa623174088f0d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5468452
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-x64.dbxp",
+          "sha256": "6850a97fb12920e18db5a49c16df49cc7a5543b0e6b568e87c725b00d3f92cac",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5957637
+        },
+        {
+          "target": "windows-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-arm64.dbxp",
+          "sha256": "e3b2cbfdc7078cac018c9cfe71d6558c4a65700bfdeb4ae8d24c314c56957c4e",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5478740
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-x64.dbxp",
+          "sha256": "7dbdb513c8c8ac4e6475033f0a2882bfdbdaa475c423157c3a07f77effd610da",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6006571
         }
       ]
     }
