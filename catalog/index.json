@@ -17726,7 +17726,7 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse",
+      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.2.1",
       "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
       "license": "MIT",
       "latestVersion": "0.2.1",
@@ -18443,7 +18443,7 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.6",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "license": "Apache-2.0",
       "latestVersion": "0.3.6",
@@ -20930,7 +20930,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-jenkins",
+      "source": "https://github.com/sav7ng/dbx-plugin-jenkins/tree/v0.1.3",
       "homepage": "https://github.com/sav7ng/dbx-plugin-jenkins",
       "license": "Apache-2.0",
       "latestVersion": "0.1.3",
@@ -21049,7 +21049,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-xxl-job",
+      "source": "https://github.com/sav7ng/dbx-plugin-xxl-job/tree/v0.1.4",
       "homepage": "https://github.com/sav7ng/dbx-plugin-xxl-job",
       "license": "Apache-2.0",
       "latestVersion": "0.1.4",
@@ -21168,7 +21168,7 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-zentao",
+      "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.10",
       "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
       "license": "Apache-2.0",
       "latestVersion": "0.1.10",

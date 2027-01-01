@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-jenkins",
+  "source": "https://github.com/sav7ng/dbx-plugin-jenkins/tree/v0.1.3",
   "homepage": "https://github.com/sav7ng/dbx-plugin-jenkins",
   "license": "Apache-2.0",
   "latestVersion": "0.1.3",

@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-zentao",
+  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.10",
   "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
   "license": "Apache-2.0",
   "latestVersion": "0.1.10",

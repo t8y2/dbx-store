@@ -20,7 +20,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-xxl-job",
+  "source": "https://github.com/sav7ng/dbx-plugin-xxl-job/tree/v0.1.4",
   "homepage": "https://github.com/sav7ng/dbx-plugin-xxl-job",
   "license": "Apache-2.0",
   "latestVersion": "0.1.4",
