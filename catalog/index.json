@@ -7749,6 +7749,76 @@
       }
     },
     {
+      "id": "dbx.mmkv.viewer",
+      "name": "DBX MMKV Viewer",
+      "description": "Open and inspect Tencent MMKV key-value store files read-only: browse keys, typed values and append history.",
+      "publisher": "netcaty",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/icon.svg",
+      "tags": [
+        "mmkv",
+        "key-value",
+        "mobile",
+        "storage",
+        "viewer"
+      ],
+      "permissions": [],
+      "source": "https://github.com/netcaty/dbx-mmkv-plugin/tree/v0.1.0",
+      "homepage": "https://github.com/netcaty/dbx-mmkv-plugin",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2027-01-01T01:54:41.480Z",
+          "releaseNotes": "Initial release: open local MMKV files, browse keys/values/types, search, decrypt encrypted stores (AES-128/256), recover cleared stores, and inspect append history.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-darwin-arm64.dbxp",
+              "sha256": "a3e070b6b67b6f4056957940235604717e025b80510331d9ffa8528becee6b95",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1614224
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-darwin-x64.dbxp",
+              "sha256": "83b31f23d7e1eb239126789385233045680326e61ec5daafe1345976da399c9b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1682758
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-linux-arm64.dbxp",
+              "sha256": "3424e0252b341c70c808b2d2bd3ca11406cc65d1fdd96a5d65e5784c89cbf0e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1602786
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-linux-x64.dbxp",
+              "sha256": "05d97b249d431e2f10b189b66e4ca1e7f7d2591b2456112fd272c4e22e75cea8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1697997
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-windows-x64.dbxp",
+              "sha256": "11b1c14395df29d9bf6be3167558d3d7e6a0b6ad287391b7a45e707bbead827a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1757488
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX MMKV 查看器",
+          "description": "只读打开并查看腾讯 MMKV 键值文件：浏览 key、类型与值、搜索、解密加密存储、恢复被清空的存储，以及查看追加历史。"
+        }
+      }
+    },
+    {
       "id": "dev.doudb.suite",
       "name": "DouDB",
       "description": "Dou Dizhu card game with 3- and 4-player modes, computer opponents, LAN rooms, and switchable classic/database themes.",
