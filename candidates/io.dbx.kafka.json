@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.kafka",
+  "publisher": "jinpy",
+  "version": "0.1.63",
+  "name": "Kafka Studio",
+  "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-kafka/kafka-v0.1.63/assets/plugin.svg",
+  "tags": [
+    "kafka",
+    "streaming",
+    "messaging",
+    "schema-registry"
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-kafka",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-kafka",
+  "license": "MIT",
+  "releaseNotes": "正式版（0.1.63）。相对 v0.1.62：依赖例行升级，无功能与协议变更。backend：aws-sdk-go-v2/config 1.33.16 → 1.34.4（dependabot PR #111，rebase 后取 1.34.4）、aws-sdk-go-v2/credentials 1.21.5 → 1.22.4（PR #112，随 #111 rebase 升至 1.22.4）、aws-sdk-go-v2/service/glue 1.181.1 → 1.181.5（连带 smithy-go 1.31.2 → 1.33.1）、google/jsonschema-go 0.4.3 → 0.4.4、klauspost/compress 1.20.5 → 1.21.0、pierrec/lz4/v4 4.1.34 → 4.2.0、twmb/franz-go 1.22.4 → 1.22.5、franz-go/pkg/kadm 1.20.0 → 1.20.1。frontend：@codemirror/view 6.44.3 → 6.44.5（PR #109）、vue 3.5.43 → 3.5.48、@lucide/vue 1.90.0 → 1.97.0、vite 8.4.4 → 8.4.6、@types/node 26.6.11 → 26.6.12、vue-tsc 3.3.12 → 3.4.5。typescript 保持 6.0.3：TS 7.1.2（dependabot PR #110，已关闭）不再从 exports 暴露 typescript/lib/tsc，vue-tsc 3.4.5 启动即抛 ERR_PACKAGE_PATH_NOT_EXPORTED，且 @volar/typescript peer 声明 typescript <7，待上游支持后再评估。有意跳过 major：vitest / @vitest/coverage-v8 5.x、ag-grid-community 37。（#109、#111、#112）",
+  "localizations": {
+    "zh-CN": {
+      "name": "Kafka Studio",
+      "description": "在 DBX 工作台中运维 Apache Kafka：巡检 topic、broker 与消费组 lag，多通道过滤检索与流式消费消息并解码 payload，管理 offset、ACL 与 Schema Registry。默认只读、写操作受确认门保护，并内置 11 个 MCP 工具交给 AI 自动化。"
+    },
+    "zh-TW": {
+      "name": "Kafka Studio",
+      "description": "在 DBX 工作台維運 Apache Kafka：巡檢 topic、broker 與消費組 lag，以多通道過濾檢索與串流消費訊息並解碼 payload，管理 offset、ACL 與 Schema Registry。預設唯讀、寫入操作受確認閘保護，並內建 11 個 MCP 工具交給 AI 自動化。"
+    },
+    "en": {
+      "name": "Kafka Studio",
+      "description": "Operate Apache Kafka from one DBX workspace: inspect topics, brokers, and consumer lag; search, stream, and produce messages with multi-channel filters and payload decoding; manage offsets, ACLs, and Schema Registry. Read-only by default, with guarded writes and 11 MCP tools for AI automation."
+    },
+    "es": {
+      "name": "Kafka Studio",
+      "description": "Opere Apache Kafka desde un único espacio de trabajo de DBX: inspeccione topics, brokers y el lag de los grupos de consumo; busque, consuma en streaming y produzca mensajes con filtros multicanal y decodificación de payloads; gestione offsets, ACL y Schema Registry. Solo lectura por defecto, escrituras con confirmación y 11 herramientas MCP para automatizar con IA."
+    },
+    "it": {
+      "name": "Kafka Studio",
+      "description": "Gestisci Apache Kafka da un unico workspace DBX: ispeziona topic, broker e lag dei gruppi di consumatori; cerca, consuma in streaming e produce messaggi con filtri multicanale e decodifica dei payload; gestisci offset, ACL e Schema Registry. Sola lettura per impostazione predefinita, scritture con conferma e 11 strumenti MCP per l'automazione con l'IA."
+    },
+    "ja": {
+      "name": "Kafka Studio",
+      "description": "DBX のワークスペースで Apache Kafka を運用：トピック・ブローカー・コンシューマーラグの巡検、マルチチャネルフィルタによるメッセージ検索、ストリーミング消費とプロデュース、payload のデコード、offset・ACL・Schema Registry の管理。デフォルトは読み取り専用、書き込みは確認ゲートで保護し、AI 自動化のための 11 個の MCP ツールを内蔵。"
+    },
+    "pt-BR": {
+      "name": "Kafka Studio",
+      "description": "Opere o Apache Kafka a partir de um único workspace do DBX: inspecione tópicos, brokers e o lag dos grupos de consumidores; pesquise, consuma em streaming e produza mensagens com filtros multicanal e decodificação de payloads; gerencie offsets, ACLs e Schema Registry. Somente leitura por padrão, gravações com confirmação e 11 ferramentas MCP para automação com IA."
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-kafka/releases/download/kafka-v0.1.63/io.dbx.kafka-0.1.63-darwin-arm64.dbxp",
+      "sha256": "208d78940fee41b2f5fada0219bc9b7319ef988b792e764af0224a858df59d19",
+      "size": 18033418
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-kafka/releases/download/kafka-v0.1.63/io.dbx.kafka-0.1.63-darwin-x64.dbxp",
+      "sha256": "a3cb500826b533db6dea213aca9f0256906ab1e40a30831f2330d509f087e217",
+      "size": 19113532
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-kafka/releases/download/kafka-v0.1.63/io.dbx.kafka-0.1.63-linux-arm64.dbxp",
+      "sha256": "bfa52056a63747875fe5b207f99a97da14b80bf711fdb05f42d1fa4e1816b902",
+      "size": 16934661
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-kafka/releases/download/kafka-v0.1.63/io.dbx.kafka-0.1.63-linux-x64.dbxp",
+      "sha256": "6dbeb736e82cf18b402e985267fe624d89695c659df041299ad66896f4ba0a3c",
+      "size": 18358162
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-kafka/releases/download/kafka-v0.1.63/io.dbx.kafka-0.1.63-windows-x64.dbxp",
+      "sha256": "1540cd76b684bb0f670b4049695a34a2c762ffe8316ae6b8e7e848f6b67a4eca",
+      "size": 18546671
+    }
+  ]
+}
