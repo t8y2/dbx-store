@@ -435,6 +435,16 @@
       "repository": "sav7ng/dbx-plugin-zentao",
       "metadataPath": ".dbx-store.json",
       "autoUpdate": true
+    },
+    {
+      "repository": "sav7ng/dbx-plugin-xxl-job",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
+    },
+    {
+      "repository": "sav7ng/dbx-plugin-jenkins",
+      "metadataPath": ".dbx-store.json",
+      "autoUpdate": true
     }
   ]
 }
