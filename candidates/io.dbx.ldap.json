@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.ldap",
+  "publisher": "jinpy",
+  "version": "0.1.101",
+  "name": "LDAP Studio",
+  "description": "LDAP directory workbench for DBX: DN tree browsing, RFC 4515 search with saved presets, schema inspection, LDIF/CSV export, and guarded entry editing — enterprise auth from anonymous to Kerberos/GSSAPI, NTLM and DIGEST-MD5, over LDAP/StartTLS/LDAPS with mTLS, plus 8 MCP tools for AI automation.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ldap/ldap-v0.1.101/assets/plugin.svg",
+  "tags": [
+    "ldap",
+    "directory",
+    "auth",
+    "enterprise"
+  ],
+  "permissions": [
+    "host.events",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-ldap",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-ldap",
+  "license": "MIT",
+  "releaseNotes": "LDAP Studio v0.1.101 正式版。相对 v0.1.100：TLS 证书管理，对标 ADS 证书查看器——新增 ldap/tls/certificate 探测式证书取证：独立 TLS 握手（无 bind、零目录副作用），校验失败/未信任也能拿到服务器证书链，校验结论按连接配置口径 report-only 上报并区分「校验失败」与「配置关闭」；证书查看器渲染链层级/subject/issuer/序列号/有效期/签名与公钥算法/SAN/SHA-1+SHA-256 指纹（一键复制）与 PEM 原文，过期/未生效警示，连接面板每行入口 + 证书类检查失败行内入口；PEM/DER 单张证书导出走 fileSave 三级回退（宿主另存为 → File System Access → 浏览器下载），只含公开证书材料；ldap/tls/trust 会话级信任（ADS 信任对话框同款）：内存标志把拨号口径 TLSVerify 折成 false（与 tls_verify=false 同一条建连路径），存储配置不动、不落盘，断开/换配置即失效，每次建连 tls-trust-once 审计（区分 tls-insecure，无凭据），信任入口仅在「校验失败 + 强制校验 + 未信任」时出现，UI-only 不进 MCP（用户安全决策）；证书查看 i18n 七语；协议文档、对标清单、README 双语与 smoke 覆盖同步收口。",
+  "localizations": {
+    "zh-CN": {
+      "name": "LDAP Studio",
+      "description": "DBX 的 LDAP 目录工作台：DN 树浏览、RFC 4515 搜索与保存预设、Schema 检查、LDIF/CSV 导出，以及受护栏保护的条目编辑——企业级认证从匿名到 Kerberos/GSSAPI、NTLM、DIGEST-MD5，支持 LDAP/StartTLS/LDAPS 与 mTLS，并提供 8 个 MCP 工具供 AI 自动化。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ldap/releases/download/ldap-v0.1.101/io.dbx.ldap-0.1.101-darwin-arm64.dbxp",
+      "sha256": "7ca6bdbd426b5b4926ca94c9beec5862449979b1477b02bd2cd1708842890b15",
+      "size": 6551961
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ldap/releases/download/ldap-v0.1.101/io.dbx.ldap-0.1.101-darwin-x64.dbxp",
+      "sha256": "7f7cb3e06ead79e0fb8d73299baf076043d2a862343b174f58d97d09aeb136d4",
+      "size": 6883269
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ldap/releases/download/ldap-v0.1.101/io.dbx.ldap-0.1.101-linux-arm64.dbxp",
+      "sha256": "a0421d09954b6032514daca7aa76f8cffd04be590946e61073e5856f378affbd",
+      "size": 6535539
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ldap/releases/download/ldap-v0.1.101/io.dbx.ldap-0.1.101-linux-x64.dbxp",
+      "sha256": "13ec12ae10c648c60dc3b4d57d506047114294b930165951911e145716b09871",
+      "size": 6976626
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-ldap/releases/download/ldap-v0.1.101/io.dbx.ldap-0.1.101-windows-x64.dbxp",
+      "sha256": "e6c488967d896335337dd51e5125d191fe377ab759f66815e019682212437d7d",
+      "size": 7023856
+    }
+  ]
+}
