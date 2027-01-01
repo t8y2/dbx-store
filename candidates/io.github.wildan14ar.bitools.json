@@ -51,8 +51,8 @@
     {
       "target": "windows-x64",
       "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-windows-x64.dbxp",
-      "sha256": "d08a237e92fcac16e41527006644b25b987c2b32ad40499104b0f5377e80a355",
-      "size": 4203331
+      "sha256": "97bd7d371a1c7d67a3fe1db50f5713f61b90d66ef28c7641ac4caed3abd0b510",
+      "size": 4203328
     }
   ],
   "permissions": [
