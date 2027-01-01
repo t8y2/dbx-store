@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "io.dbx.files",
+  "publisher": "jinpy",
+  "version": "0.1.103",
+  "name": "Files Studio",
+  "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-files/files-v0.1.103/assets/plugin.svg",
+  "tags": [
+    "files",
+    "storage",
+    "s3",
+    "transfer"
+  ],
+  "permissions": [
+    "host.binary",
+    "host.events",
+    "host.filesystem",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/jinpy666/dbx-plugin-files",
+  "homepage": "https://github.com/jinpy666/dbx-plugin-files",
+  "license": "MIT",
+  "releaseNotes": "正式版（0.1.103）。相对 v0.1.102：issue #97 的 FTP 段（FTP 权限修改通道）就绪——右键「权限…」扩展到可写的 FTP 连接，files/chmod 走 SITE CHMOD；上传/新建目录自动继承目标目录权限位（文件 父目录&0o666、目录 父目录&0o777，与 SFTP 同规则；失败只提示不阻断）。内置引擎升级到携带 FTP 补丁的 v1.76.0-dbx.3：服务器不支持时提示「服务器不支持 SITE CHMOD」，支持的服务器（vsftpd/proftpd/pure-ftpd/pyftpdlib 等）即可改权限并自动继承。files/info 对 FTP 文件回显 POSIX mode（服务器提供时）。其余协议与功能不变（#97）。",
+  "localizations": {
+    "zh-CN": {
+      "name": "Files Studio",
+      "description": "统一管理本地文件夹、S3 兼容存储、Azure Blob、Google Cloud Storage、华为 OBS、WebDAV、FTP、SFTP、SMB/CIFS 等 OpenDAL 服务的文件工作台：传输任务、归档与受控运维集中在一个界面。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.103/io.dbx.files-0.1.103-darwin-arm64.dbxp",
+      "sha256": "1966a9913a811f6df682bbd1d4fda3207abd62f8bd764aa930c8ba202756e579",
+      "size": 40850616
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.103/io.dbx.files-0.1.103-darwin-x64.dbxp",
+      "sha256": "0af9eafdbf7028a0c2e457a27b4347912c45802939c8dca1831b51b9ec5fabb3",
+      "size": 43422603
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.103/io.dbx.files-0.1.103-linux-arm64.dbxp",
+      "sha256": "e81621f74c68d3597c108feab794f00feb5f2d48c72a7be0eaf068ba64c309e4",
+      "size": 37119991
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.103/io.dbx.files-0.1.103-linux-x64.dbxp",
+      "sha256": "06b2778a2ad79045afc67c1e329fe7fe751936fbd342f1d9393f7f7861f2aa0a",
+      "size": 40145846
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/jinpy666/dbx-plugin-files/releases/download/files-v0.1.103/io.dbx.files-0.1.103-windows-x64.dbxp",
+      "sha256": "05ec605a6493ce5d0f2d67321cddf2ae8b38a0966fc5b8f9fd37674671a0a16b",
+      "size": 39583714
+    }
+  ]
+}
