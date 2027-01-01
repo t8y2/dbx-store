@@ -7749,6 +7749,76 @@
       }
     },
     {
+      "id": "dbx.mmkv.viewer",
+      "name": "DBX MMKV Viewer",
+      "description": "Open and inspect Tencent MMKV key-value store files read-only: browse keys, typed values and append history.",
+      "publisher": "netcaty",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/icon.svg",
+      "tags": [
+        "mmkv",
+        "key-value",
+        "mobile",
+        "storage",
+        "viewer"
+      ],
+      "permissions": [],
+      "source": "https://github.com/netcaty/dbx-mmkv-plugin/tree/v0.1.0",
+      "homepage": "https://github.com/netcaty/dbx-mmkv-plugin",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releasedAt": "2027-01-01T01:54:41.480Z",
+          "releaseNotes": "Initial release: open local MMKV files, browse keys/values/types, search, decrypt encrypted stores (AES-128/256), recover cleared stores, and inspect append history.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-darwin-arm64.dbxp",
+              "sha256": "a3e070b6b67b6f4056957940235604717e025b80510331d9ffa8528becee6b95",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1614224
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-darwin-x64.dbxp",
+              "sha256": "83b31f23d7e1eb239126789385233045680326e61ec5daafe1345976da399c9b",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1682758
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-linux-arm64.dbxp",
+              "sha256": "3424e0252b341c70c808b2d2bd3ca11406cc65d1fdd96a5d65e5784c89cbf0e6",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1602786
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-linux-x64.dbxp",
+              "sha256": "05d97b249d431e2f10b189b66e4ca1e7f7d2591b2456112fd272c4e22e75cea8",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1697997
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/dbx.mmkv.viewer/0.1.0/dbx.mmkv.viewer-0.1.0-windows-x64.dbxp",
+              "sha256": "11b1c14395df29d9bf6be3167558d3d7e6a0b6ad287391b7a45e707bbead827a",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1757488
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "DBX MMKV 查看器",
+          "description": "只读打开并查看腾讯 MMKV 键值文件：浏览 key、类型与值、搜索、解密加密存储、恢复被清空的存储，以及查看追加历史。"
+        }
+      }
+    },
+    {
       "id": "dev.doudb.suite",
       "name": "DouDB",
       "description": "Dou Dizhu card game with 3- and 4-player modes, computer opponents, LAN rooms, and switchable classic/database themes.",
@@ -17643,7 +17713,7 @@
       "description": "Connect to Huawei LocalCSE (ServiceComb ServiceCenter & Kie) to manage microservices, instances, schemas, and configurations with DBX MCP support.",
       "publisher": "forthedreamhy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/icon.svg",
       "tags": [
         "localcse",
         "servicecomb",
@@ -17656,11 +17726,53 @@
       "permissions": [
         "host.storage"
       ],
-      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse/tree/v0.2.0",
+      "source": "https://github.com/forthedreamhy/dbx-plugin-localcse",
       "homepage": "https://github.com/forthedreamhy/dbx-plugin-localcse",
       "license": "MIT",
-      "latestVersion": "0.2.0",
+      "latestVersion": "0.2.1",
       "versions": [
+        {
+          "version": "0.2.1",
+          "releasedAt": "2027-01-01T01:50:37.171Z",
+          "releaseNotes": "Read service-scoped instances from the strongly consistent registry API (with observable cache fallback), paginate Kie configuration listings beyond 100 items while keeping overview stats lightweight, restore config status on rollback, and safely reconnect the workbench sidecar session after restarts.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-arm64.dbxp",
+              "sha256": "dcc1266b5ccdcffaf6520664f508cf7adca9a435547265009c5851c2c6964d56",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1395149
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-darwin-x64.dbxp",
+              "sha256": "b18409817b8470f60215c4d7096cc8a539de10d52e8f0f8381ac7e7618b95f46",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1478788
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-arm64.dbxp",
+              "sha256": "a79cf986ee5606e67bbdfd3867a61a5cb6340cb770c7eb9faf3d317bc6299d6e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1483789
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-linux-x64.dbxp",
+              "sha256": "a341a6db960d49e7a947d0bf125e088c8fca9dcf7053dc54454fd3d08cc807ed",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1546188
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.forthedreamhy.localcse/0.2.1/io.github.forthedreamhy.localcse-0.2.1-windows-x64.dbxp",
+              "sha256": "1b5e1ed5a795cab60cb71f015e6c1b87eca7d4208ef8fde8d9a85945a2901cd5",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 1481385
+            }
+          ]
+        },
         {
           "version": "0.2.0",
           "releasedAt": "2026-12-30T02:46:48.316Z",
@@ -18318,7 +18430,7 @@
       "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
       "publisher": "jianfeigan",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.5/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/icon.svg",
       "tags": [
         "archery",
         "sql",
@@ -18331,11 +18443,53 @@
       "permissions": [
         "host.workbench"
       ],
-      "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.5",
+      "source": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
       "license": "Apache-2.0",
-      "latestVersion": "0.3.5",
+      "latestVersion": "0.3.6",
       "versions": [
+        {
+          "version": "0.3.6",
+          "releasedAt": "2027-01-01T01:50:48.385Z",
+          "releaseNotes": "0.3.6: 修复配置上下文路径（base_path）时 CSRF Origin 头携带路径导致连接与测试连接报 403 的问题（#1）；Origin 只保留 scheme://host[:port]。 0.3.5: 商店元数据修复（移除不受支持的 mcpTools 字段），无功能变更。 0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-darwin-arm64.dbxp",
+              "sha256": "958dd3fadf3d1ac2dde06bc20643b1fb57e874426416ac7e1ceffe9eb8eb14f4",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5042183
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-darwin-x64.dbxp",
+              "sha256": "974c9fa6507f3075b52d2f7f63e48e03d06e87f3cdbbbc54c72ececc42b0e246",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5286620
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-linux-arm64.dbxp",
+              "sha256": "58359ffb5050495f771d107acaa7d8b9433288795e076a22231a60a7bbc5f701",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5024465
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-linux-x64.dbxp",
+              "sha256": "54bd893a2f1e48dd8db8b9ab9e4cc6e28293ac047e0be20d66528d1502645862",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5348631
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-windows-x64.dbxp",
+              "sha256": "04f457d73cfba3cfd7da3beee40f124277b90e4df645277747130ab5ae7fc962",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5372836
+            }
+          ]
+        },
         {
           "version": "0.3.5",
           "releasedAt": "2026-12-09T15:39:17.362Z",
@@ -19775,7 +19929,7 @@
       "description": "Manage Jenkins jobs, builds, console output, queue and nodes inside DBX, with stage view and MCP tools for AI clients.",
       "publisher": "nixing178",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.15.0/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/icon.svg",
       "tags": [
         "jenkins",
         "ci",
@@ -19788,11 +19942,53 @@
         "host.workbench",
         "host.events"
       ],
-      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.15.0",
+      "source": "https://github.com/nixing178/dbx-plugin-jenkins/tree/v0.17.0",
       "homepage": "https://github.com/nixing178/dbx-plugin-jenkins",
       "license": "Apache-2.0",
-      "latestVersion": "0.15.0",
+      "latestVersion": "0.17.0",
       "versions": [
+        {
+          "version": "0.17.0",
+          "releasedAt": "2027-01-01T01:50:45.556Z",
+          "releaseNotes": "Adds Git Parameter branch/tag choices in the build dialog (falls back to a text field with an error hint when choices cannot be loaded), external MCP job management tools (create, update and delete jobs, add jobs to views, paginated config and script reads), and a clearer 403 message when the connected account lacks Jenkins read permission. Also includes job favorites, the running-jobs menu, Active Choices cascade parameters, build parameter display and username/password sign-in.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-darwin-arm64.dbxp",
+              "sha256": "abbd1d1ac26af8ba4fabde7be9e882fed40bf413bb3fe39275a71684f2c739a7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5054991
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-darwin-x64.dbxp",
+              "sha256": "ed21a41cbddef0051cf4e7b47f653dd2519a65332dcea1140047155115951436",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5315902
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-linux-arm64.dbxp",
+              "sha256": "0a8c74cd56a96c6acfb1d1eb68e2106883856db87775594680358e59ade2fbb7",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5039117
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-linux-x64.dbxp",
+              "sha256": "acc51c69d7356399f14b114cd43bf8438cc69093d9f3b4a3697848fdc08cf933",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5381998
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.nixing178.jenkins/0.17.0/io.github.nixing178.jenkins-0.17.0-windows-x64.dbxp",
+              "sha256": "5a0528a65b3ef6b94bb2125652101c87d941a9668a454e84d9c8f5f14e19e261",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5421968
+            }
+          ]
+        },
         {
           "version": "0.15.0",
           "releasedAt": "2026-12-19T16:45:26.050Z",
@@ -20427,18 +20623,67 @@
       "description": "Decode Redis Protobuf using local .proto schemas and optional JDK byte[] unwrapping.",
       "publisher": "q28",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.2.1/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/icon.svg",
       "tags": [
         "redis",
         "protobuf",
         "decoder"
       ],
       "permissions": [],
-      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.2.1",
+      "source": "https://github.com/Q28/dbx-redis-protobuf/tree/v0.3.0",
       "homepage": "https://github.com/Q28/dbx-redis-protobuf",
       "license": "Apache-2.0",
-      "latestVersion": "0.2.1",
+      "latestVersion": "0.3.0",
       "versions": [
+        {
+          "version": "0.3.0",
+          "releasedAt": "2027-01-01T01:50:39.804Z",
+          "releaseNotes": "Add native Windows ARM64 and Linux x64/ARM64 packages. Jump to Proto errors, search large JSON results and compare profiles before importing or switching. Protect concurrent edits across processes, preserve drafts on reload and apply the 2 MiB output limit consistently.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-arm64.dbxp",
+              "sha256": "1949946b872b971cc09f0e32f6815f58c0d582b10a376651dac8cbd750f18d8c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5710781
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-darwin-x64.dbxp",
+              "sha256": "5788d418170f25418c67fe9f777bcf2851160fa622125b2beebcae7c1ae05c7d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6074575
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-arm64.dbxp",
+              "sha256": "df0724918c443b802e957c82aa7f1473df1909ff28119e7d9ffa623174088f0d",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5468452
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-linux-x64.dbxp",
+              "sha256": "6850a97fb12920e18db5a49c16df49cc7a5543b0e6b568e87c725b00d3f92cac",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5957637
+            },
+            {
+              "target": "windows-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-arm64.dbxp",
+              "sha256": "e3b2cbfdc7078cac018c9cfe71d6558c4a65700bfdeb4ae8d24c314c56957c4e",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5478740
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.q28.redis-protobuf/0.3.0/io.github.q28.redis-protobuf-0.3.0-windows-x64.dbxp",
+              "sha256": "7dbdb513c8c8ac4e6475033f0a2882bfdbdaa475c423157c3a07f77effd610da",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6006571
+            }
+          ]
+        },
         {
           "version": "0.2.1",
           "releasedAt": "2026-12-31T05:12:23.542Z",
@@ -20823,7 +21068,7 @@
       "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
       "publisher": "sav7ng",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.9/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/icon.svg",
       "tags": [
         "zentao",
         "project-management",
@@ -20839,11 +21084,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.9",
+      "source": "https://github.com/sav7ng/dbx-plugin-zentao",
       "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
       "license": "Apache-2.0",
-      "latestVersion": "0.1.9",
+      "latestVersion": "0.1.10",
       "versions": [
+        {
+          "version": "0.1.10",
+          "releasedAt": "2027-01-01T01:52:53.726Z",
+          "releaseNotes": "v0.1.10: Adds DBX global plugin shortcut support (command + appToolbar/commandPalette menus) so ZenTao appears in DBX Global Settings -> Displayed Plugins with zero new permissions. Launching from the shortcut bar automatically resolves and connects the active/last-used ZenTao instance (or displays a clean connection picker / setup guide), and the top-bar connection pill now supports quick in-workbench switching across instances.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-darwin-arm64.dbxp",
+              "sha256": "705ced7c439034bbb9e7bb5de11326b7df8901ce4921e0bb9e138eefe2847e63",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6043920
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-darwin-x64.dbxp",
+              "sha256": "18972af47c78bd0bf76115cf525806d2eae7a8849d8b296f1327ea9f3b609572",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6433898
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-linux-arm64.dbxp",
+              "sha256": "4c71babbe8d520f575bf0ab7737961a66b21a6506c547d192b263bd57c450730",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5811430
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-linux-x64.dbxp",
+              "sha256": "f077f529b6d048449c2fc47e8effdbd0f01944d2d48bbc7ade72f738d4c48042",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6296024
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-windows-x64.dbxp",
+              "sha256": "c90ff6a0c78e5a135999ccd5fceb02580c220760039791551040ace00efc1571",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6289240
+            }
+          ]
+        },
         {
           "version": "0.1.9",
           "releasedAt": "2026-12-31T05:12:43.878Z",
