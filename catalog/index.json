@@ -21084,6 +21084,84 @@
       }
     },
     {
+      "id": "io.github.sav7ng.kubernetes",
+      "name": "Kubernetes",
+      "description": "Kubernetes cluster console and MCP bridge inside DBX: Overview Dashboard, Nodes/Namespaces/Events, Workloads, Live Pod Logs & Interactive Terminal, Services/Ingresses & Loopback Port-Forward, ConfigMaps & Masked Secrets, Storage, CRDs & Helm v3 Read-Only Views, YAML Diff Apply, and Release Manager orchestration primitives.",
+      "publisher": "sav7ng",
+      "verified": false,
+      "icon": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/icon.svg",
+      "tags": [
+        "kubernetes",
+        "k8s",
+        "containers",
+        "helm",
+        "devops",
+        "mcp",
+        "release-automation"
+      ],
+      "permissions": [
+        "host.ai",
+        "host.events",
+        "host.openUrl:https://github.com",
+        "host.storage",
+        "host.workbench"
+      ],
+      "source": "https://github.com/sav7ng/dbx-plugin-kubernetes/tree/v0.1.9",
+      "homepage": "https://github.com/sav7ng/dbx-plugin-kubernetes",
+      "license": "Apache-2.0",
+      "latestVersion": "0.1.9",
+      "versions": [
+        {
+          "version": "0.1.9",
+          "releasedAt": "2027-01-02T09:23:00.314Z",
+          "releaseNotes": "v0.1.9: Lockfile-pinned pnpm release & CI builds (replacing npm install --no-package-lock with pnpm install --frozen-lockfile alongside CGO_ENABLED=0 static Go binaries) and defensive WebSocket/port-forward teardown hardening (bounded close write deadline, symmetric TCP close on upstream WS exit, and disconnect tunnel teardown test). Includes all v0.1.7/v0.1.8 security fixes and UI overflow containment.",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/io.github.sav7ng.kubernetes-0.1.9-darwin-arm64.dbxp",
+              "sha256": "cfd5a4995e3669086a30925298c6dfb051b18ae9ce8b7bfcdd7d375c8da5d969",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6301645
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/io.github.sav7ng.kubernetes-0.1.9-darwin-x64.dbxp",
+              "sha256": "31b106439df2652cc438021aaa62d5eb0a9f11e0fd094228d54b0d02fdbdc436",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6704553
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/io.github.sav7ng.kubernetes-0.1.9-linux-arm64.dbxp",
+              "sha256": "cf6bb72e2bbcd7e4cd539c58780dd8f7ae8efc3ba3f2ab124b8b27feaaf82bd3",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 5995709
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/io.github.sav7ng.kubernetes-0.1.9-linux-x64.dbxp",
+              "sha256": "43fddfc19936304231d8a2714fc6c1ae3ea604c36773dcab7b94d36f8c9e1639",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6508591
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.kubernetes/0.1.9/io.github.sav7ng.kubernetes-0.1.9-windows-x64.dbxp",
+              "sha256": "f6c20a71d6a852bd5bd7467d36a66ffa2498fe56881dfb1580e3c8c92235aaf9",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 6570446
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "zh-CN": {
+          "name": "Kubernetes",
+          "description": "在 DBX 内一站式管理 Kubernetes 集群并提供 38 个 MCP 工具：覆盖集群概览、节点（Cordon/Drain/标签）、Quotas/RBAC、工作负载（含 HPA 与 CronJob 启停、聚合日志）、Pod（实时指标/分页/日志/交互终端/明细）、Service/Ingress/NetworkPolicy 与 127.0.0.1 端口转发、ConfigMap 增删改与 TLS 过期预警 Secret、存储、CRD/Helm v3 只读视图、YAML 新建 Dry-Run 与 Diff 编辑应用。"
+        }
+      }
+    },
+    {
       "id": "io.github.sav7ng.xxljob",
       "name": "XXL-JOB",
       "description": "XXL-JOB 2.4.0+ distributed task scheduler console and MCP bridge inside DBX: Dashboard, Jobs, Live Logs, Executors, GLUE Code, Users, and release orchestration primitives.",
