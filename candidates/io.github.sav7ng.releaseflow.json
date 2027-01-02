@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.sav7ng.releaseflow",
+  "publisher": "sav7ng",
+  "version": "0.1.0",
+  "releaseNotes": "v0.1.0: Local declarative release orchestrator and dual-transport MCP Client (Streamable HTTP + local Stdio without shell exec) — free 2D draggable & pinch-to-zoom DAG parallel pipeline canvas, interactive port-to-port wiring, dedicated MCP tool catalog with localized tips, DBX host theme sync, variables, JSONPath extract, expect assertions, Pre-flight checks, parallel WaitingConfirm gates, timeout/retry/cancel/skip, pure-Go SQLite WAL persistence (0600, CGO_ENABLED=0), resume from failed steps, and hardened security baseline (blocked dangerous stdio env vars, process-group kill on close, cross-field secret redaction before truncation, bounded JSON snapshots, and same-origin redirects).",
+  "name": "Release Flow",
+  "description": "Local declarative version release orchestrator and MCP Client (Streamable HTTP & local Stdio) inside DBX: free 2D pinch-to-zoom DAG parallel canvas, MCP tool catalog with tips, YAML/visual multi-environment pipelines, JSONPath extraction, expect assertions, manual confirmation gates, full redaction, SQLite WAL persistence, and resume from failed steps.",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-release-flow/v0.1.0/assets/plugin.svg",
+  "tags": [
+    "release-flow",
+    "mcp-client",
+    "pipeline",
+    "devops",
+    "orchestration",
+    "dag",
+    "sqlite"
+  ],
+  "permissions": [
+    "host.events",
+    "host.openUrl:https://github.com",
+    "host.storage",
+    "host.workbench"
+  ],
+  "source": "https://github.com/sav7ng/dbx-plugin-release-flow/tree/v0.1.0",
+  "homepage": "https://github.com/sav7ng/dbx-plugin-release-flow",
+  "license": "Apache-2.0",
+  "localizations": {
+    "zh-CN": {
+      "name": "Release Flow",
+      "description": "在 DBX 内通过双传输 MCP Client（Streamable HTTP 与本地 Stdio）串联 DBX 官方与生态内多工具的本地版本发布编排插件：自由 2D 拖拽/双指缩放 DAG 并行流水线画布、带中文说明的 MCP 工具库、宿主主题同步、高危人工确认卡点、SQLite 0600 状态落盘、断点续跑与全链路敏感字段先脱敏再截断。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-release-flow/releases/download/v0.1.0/io.github.sav7ng.releaseflow-0.1.0-darwin-arm64.dbxp",
+      "sha256": "1fa23f61a439c2b500041563f97e326fa42555ff97ebf7c66ad0775b8c470082",
+      "size": 9729462
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-release-flow/releases/download/v0.1.0/io.github.sav7ng.releaseflow-0.1.0-darwin-x64.dbxp",
+      "sha256": "fa593e6d5a251b210e3ffb15831989f6d4536efca6cd9bd9a6156f315d87aa65",
+      "size": 10211404
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/sav7ng/dbx-plugin-release-flow/releases/download/v0.1.0/io.github.sav7ng.releaseflow-0.1.0-linux-arm64.dbxp",
+      "sha256": "8cb203c3e2083117d8474658cd28203c7d136ec119c0efeda2bef4705fd82fc6",
+      "size": 9498639
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-release-flow/releases/download/v0.1.0/io.github.sav7ng.releaseflow-0.1.0-linux-x64.dbxp",
+      "sha256": "89535c66bcf49acaca61d3d15a22e1d89b88014059d302f506de0c8896b431a9",
+      "size": 10169632
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/sav7ng/dbx-plugin-release-flow/releases/download/v0.1.0/io.github.sav7ng.releaseflow-0.1.0-windows-x64.dbxp",
+      "sha256": "95f9fb3f1f0c48a2141472c33f0ac9a853a5a1b904378466d553a084616452b3",
+      "size": 10272620
+    }
+  ]
+}
