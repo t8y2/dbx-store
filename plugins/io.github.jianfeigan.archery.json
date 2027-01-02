@@ -4,7 +4,7 @@
   "description": "Fork of the DBX Archery console with MCP tools for read-only metadata/SQL queries, query history, slow query logs, my privileges, SQL release tickets and todos, plus a SQL ticket review action; available to the built-in AI agent and external dbx MCP.",
   "publisher": "jianfeigan",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-archery/v0.3.5/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/JianFeiGan/dbx-plugin-archery/v0.3.6/assets/plugin.svg",
   "tags": [
     "archery",
     "sql",
@@ -17,10 +17,10 @@
   "permissions": [
     "host.workbench"
   ],
-  "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.5",
+  "source": "https://github.com/JianFeiGan/dbx-plugin-archery/tree/v0.3.6",
   "homepage": "https://github.com/JianFeiGan/dbx-plugin-archery",
   "license": "Apache-2.0",
-  "latestVersion": "0.3.5",
+  "latestVersion": "0.3.6",
   "versions": [
     {
       "version": "0.3.4",
@@ -103,6 +103,48 @@
           "sha256": "ce248bfe9f5f84622661f35f6b2ff128133bfc8c25c0f78ff8b3a5baaeca8770",
           "signingKeyId": "dbx-store-release-2026",
           "size": 5373921
+        }
+      ]
+    },
+    {
+      "version": "0.3.6",
+      "releasedAt": "2027-01-01T01:50:48.385Z",
+      "releaseNotes": "0.3.6: 修复配置上下文路径（base_path）时 CSRF Origin 头携带路径导致连接与测试连接报 403 的问题（#1）；Origin 只保留 scheme://host[:port]。 0.3.5: 商店元数据修复（移除不受支持的 mcpTools 字段），无功能变更。 0.3.4: security hardening for the read-only SQL guard (# is no longer treated as a comment; SELECT ... INTO is blocked) and pre-release cleanup (internal endpoints/identifiers removed, Go module path now github.com/jianfeigan/dbx-plugin-archery). 0.3.3: adds the workbench SQL tuning page (SQLAdvisor index advice, SQLTuning analysis, EXPLAIN plan, slow query log search); 0.3.2: adds the slow_query_logs MCP tool for Archery slow query logs (read-only); 0.3.1 enabled MCP tools for the built-in AI agent by removing ai_tools=false; 0.3.0 added SQL release ticket tools (sql_workflows, sql_workflow_detail, workflow_todos) and a write-scoped sql_workflow_audit action.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-darwin-arm64.dbxp",
+          "sha256": "958dd3fadf3d1ac2dde06bc20643b1fb57e874426416ac7e1ceffe9eb8eb14f4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5042183
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-darwin-x64.dbxp",
+          "sha256": "974c9fa6507f3075b52d2f7f63e48e03d06e87f3cdbbbc54c72ececc42b0e246",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5286620
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-linux-arm64.dbxp",
+          "sha256": "58359ffb5050495f771d107acaa7d8b9433288795e076a22231a60a7bbc5f701",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5024465
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-linux-x64.dbxp",
+          "sha256": "54bd893a2f1e48dd8db8b9ab9e4cc6e28293ac047e0be20d66528d1502645862",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5348631
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.jianfeigan.archery/0.3.6/io.github.jianfeigan.archery-0.3.6-windows-x64.dbxp",
+          "sha256": "04f457d73cfba3cfd7da3beee40f124277b90e4df645277747130ab5ae7fc962",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5372836
         }
       ]
     }

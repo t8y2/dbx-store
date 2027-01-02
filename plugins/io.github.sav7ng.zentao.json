@@ -4,7 +4,7 @@
   "description": "ZenTao Open Source 20.4+ console and MCP bridge inside DBX: My Dashboard, Todos, Products, Stories, Projects, Executions, Tasks with workhour logging, and Bugs.",
   "publisher": "sav7ng",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.9/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/sav7ng/dbx-plugin-zentao/v0.1.10/assets/plugin.svg",
   "tags": [
     "zentao",
     "project-management",
@@ -20,10 +20,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.9",
+  "source": "https://github.com/sav7ng/dbx-plugin-zentao/tree/v0.1.10",
   "homepage": "https://github.com/sav7ng/dbx-plugin-zentao",
   "license": "Apache-2.0",
-  "latestVersion": "0.1.9",
+  "latestVersion": "0.1.10",
   "versions": [
     {
       "version": "0.1.6",
@@ -106,6 +106,48 @@
           "sha256": "587bc7da6d016e9f9510bf2e87081a5889bc8c106a02036c1dc096e39a974b68",
           "signingKeyId": "dbx-store-release-2026",
           "size": 6286723
+        }
+      ]
+    },
+    {
+      "version": "0.1.10",
+      "releasedAt": "2027-01-01T01:52:53.726Z",
+      "releaseNotes": "v0.1.10: Adds DBX global plugin shortcut support (command + appToolbar/commandPalette menus) so ZenTao appears in DBX Global Settings -> Displayed Plugins with zero new permissions. Launching from the shortcut bar automatically resolves and connects the active/last-used ZenTao instance (or displays a clean connection picker / setup guide), and the top-bar connection pill now supports quick in-workbench switching across instances.",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-darwin-arm64.dbxp",
+          "sha256": "705ced7c439034bbb9e7bb5de11326b7df8901ce4921e0bb9e138eefe2847e63",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6043920
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-darwin-x64.dbxp",
+          "sha256": "18972af47c78bd0bf76115cf525806d2eae7a8849d8b296f1327ea9f3b609572",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6433898
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-linux-arm64.dbxp",
+          "sha256": "4c71babbe8d520f575bf0ab7737961a66b21a6506c547d192b263bd57c450730",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 5811430
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-linux-x64.dbxp",
+          "sha256": "f077f529b6d048449c2fc47e8effdbd0f01944d2d48bbc7ade72f738d4c48042",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6296024
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.github.sav7ng.zentao/0.1.10/io.github.sav7ng.zentao-0.1.10-windows-x64.dbxp",
+          "sha256": "c90ff6a0c78e5a135999ccd5fceb02580c220760039791551040ace00efc1571",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6289240
         }
       ]
     }
