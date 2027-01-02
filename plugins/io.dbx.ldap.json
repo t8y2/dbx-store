@@ -16,7 +16,7 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/jinpy666/dbx-plugin-ldap",
+  "source": "https://github.com/jinpy666/dbx-plugin-ldap/tree/ldap-v0.1.101",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ldap",
   "license": "MIT",
   "latestVersion": "0.1.101",
