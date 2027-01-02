@@ -8960,7 +8960,7 @@
       "description": "A unified file workspace for local folders, S3-compatible storage, Azure Blob, Google Cloud Storage, Huawei OBS, WebDAV, FTP, SFTP, SMB/CIFS, and other OpenDAL services.",
       "publisher": "jinpy",
       "verified": false,
-      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.102/icon.svg",
+      "icon": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/icon.svg",
       "tags": [
         "files",
         "storage",
@@ -8974,11 +8974,53 @@
         "host.storage",
         "host.workbench"
       ],
-      "source": "https://github.com/jinpy666/dbx-plugin-files/tree/files-v0.1.102",
+      "source": "https://github.com/jinpy666/dbx-plugin-files",
       "homepage": "https://github.com/jinpy666/dbx-plugin-files",
       "license": "MIT",
-      "latestVersion": "0.1.102",
+      "latestVersion": "0.1.103",
       "versions": [
+        {
+          "version": "0.1.103",
+          "releasedAt": "2027-01-02T09:33:03.429Z",
+          "releaseNotes": "正式版（0.1.103）。相对 v0.1.102：issue #97 的 FTP 段（FTP 权限修改通道）就绪——右键「权限…」扩展到可写的 FTP 连接，files/chmod 走 SITE CHMOD；上传/新建目录自动继承目标目录权限位（文件 父目录&0o666、目录 父目录&0o777，与 SFTP 同规则；失败只提示不阻断）。内置引擎升级到携带 FTP 补丁的 v1.76.0-dbx.3：服务器不支持时提示「服务器不支持 SITE CHMOD」，支持的服务器（vsftpd/proftpd/pure-ftpd/pyftpdlib 等）即可改权限并自动继承。files/info 对 FTP 文件回显 POSIX mode（服务器提供时）。其余协议与功能不变（#97）。",
+          "artifacts": [
+            {
+              "target": "darwin-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/io.dbx.files-0.1.103-darwin-arm64.dbxp",
+              "sha256": "d3877023b38e1ea67844baee54119dd839ac0a8841b6969819466e81a1ad7f77",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40851269
+            },
+            {
+              "target": "darwin-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/io.dbx.files-0.1.103-darwin-x64.dbxp",
+              "sha256": "da091639b89972bc663bcfff99668c6aa2eaea925e8aa1122c105952db96315c",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 43423252
+            },
+            {
+              "target": "linux-arm64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/io.dbx.files-0.1.103-linux-arm64.dbxp",
+              "sha256": "1e9414285c1a669c5bea6f99a7243eadb1cb80b74e4367815b49018f8588dad1",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 37120643
+            },
+            {
+              "target": "linux-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/io.dbx.files-0.1.103-linux-x64.dbxp",
+              "sha256": "3f67ee0d7ed314b8dcf73742fc0367a4833b1cb1a60eb68cda7f322c7bcf0775",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 40146495
+            },
+            {
+              "target": "windows-x64",
+              "url": "https://dl.dbxio.com/plugins/io.dbx.files/0.1.103/io.dbx.files-0.1.103-windows-x64.dbxp",
+              "sha256": "edbabd8d28a2565184452683b37f8f16fbaef32be445da5b6cfbd013db15c526",
+              "signingKeyId": "dbx-store-release-2026",
+              "size": 39584375
+            }
+          ]
+        },
         {
           "version": "0.1.102",
           "releasedAt": "2026-12-28T04:16:23.714Z",
