@@ -4,7 +4,7 @@
   "description": "LDAP directory workbench for DBX: DN tree browsing, RFC 4515 search with saved presets, schema inspection, LDIF/CSV export, and guarded entry editing — enterprise auth from anonymous to Kerberos/GSSAPI, NTLM and DIGEST-MD5, over LDAP/StartTLS/LDAPS with mTLS, plus 8 MCP tools for AI automation.",
   "publisher": "jinpy",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ldap/ldap-v0.1.100/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/jinpy666/dbx-plugin-ldap/ldap-v0.1.101/assets/plugin.svg",
   "tags": [
     "ldap",
     "directory",
@@ -19,7 +19,7 @@
   "source": "https://github.com/jinpy666/dbx-plugin-ldap",
   "homepage": "https://github.com/jinpy666/dbx-plugin-ldap",
   "license": "MIT",
-  "latestVersion": "0.1.100",
+  "latestVersion": "0.1.101",
   "versions": [
     {
       "version": "0.1.67",
@@ -606,6 +606,48 @@
           "sha256": "7493914a85ddf732dc5844264bf45cce61513ff2d5e8ed773ed9993bbe502ee7",
           "signingKeyId": "dbx-store-release-2026",
           "size": 6993573
+        }
+      ]
+    },
+    {
+      "version": "0.1.101",
+      "releasedAt": "2027-01-02T09:32:31.290Z",
+      "releaseNotes": "LDAP Studio v0.1.101 正式版。相对 v0.1.100：TLS 证书管理，对标 ADS 证书查看器——新增 ldap/tls/certificate 探测式证书取证：独立 TLS 握手（无 bind、零目录副作用），校验失败/未信任也能拿到服务器证书链，校验结论按连接配置口径 report-only 上报并区分「校验失败」与「配置关闭」；证书查看器渲染链层级/subject/issuer/序列号/有效期/签名与公钥算法/SAN/SHA-1+SHA-256 指纹（一键复制）与 PEM 原文，过期/未生效警示，连接面板每行入口 + 证书类检查失败行内入口；PEM/DER 单张证书导出走 fileSave 三级回退（宿主另存为 → File System Access → 浏览器下载），只含公开证书材料；ldap/tls/trust 会话级信任（ADS 信任对话框同款）：内存标志把拨号口径 TLSVerify 折成 false（与 tls_verify=false 同一条建连路径），存储配置不动、不落盘，断开/换配置即失效，每次建连 tls-trust-once 审计（区分 tls-insecure，无凭据），信任入口仅在「校验失败 + 强制校验 + 未信任」时出现，UI-only 不进 MCP（用户安全决策）；证书查看 i18n 七语；协议文档、对标清单、README 双语与 smoke 覆盖同步收口。",
+      "artifacts": [
+        {
+          "target": "darwin-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ldap/0.1.101/io.dbx.ldap-0.1.101-darwin-arm64.dbxp",
+          "sha256": "9be460d2ed1921559a14f64e09506e39af963417a2cfefb37a39fcf1c6110d6d",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6552611
+        },
+        {
+          "target": "darwin-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ldap/0.1.101/io.dbx.ldap-0.1.101-darwin-x64.dbxp",
+          "sha256": "8dd5df71fef7ac36318d080ca526dd6f217221664405916b5c2c37dad3eabb7a",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6883917
+        },
+        {
+          "target": "linux-arm64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ldap/0.1.101/io.dbx.ldap-0.1.101-linux-arm64.dbxp",
+          "sha256": "fbde35bf5daf79b5a506a4f1cd431a9df49073193526b01b8e3ceafdfe2503e4",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6536189
+        },
+        {
+          "target": "linux-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ldap/0.1.101/io.dbx.ldap-0.1.101-linux-x64.dbxp",
+          "sha256": "2f4cf5837612a1fe495fe26f412bb2d0b4adc5d25fcb6c0440824561ce6324e2",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 6977273
+        },
+        {
+          "target": "windows-x64",
+          "url": "https://dl.dbxio.com/plugins/io.dbx.ldap/0.1.101/io.dbx.ldap-0.1.101-windows-x64.dbxp",
+          "sha256": "a05933dc0877a14c3b9d2bff8a104e5ba7d0a816e4e8e68d61abf26a96f9c0f7",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 7024510
         }
       ]
     }
