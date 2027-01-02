@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "com.dnl.dbx-chart-board",
+  "name": "ChatBoard",
+  "description": "Conversation-driven chart dashboard for DBX: tell an AI agent what you want and it adds chart cards to a persistent board via MCP tools.",
+  "publisher": "dnl",
+  "icon": "https://raw.githubusercontent.com/linCoder96/dbx-chart-board/v0.2.3/assets/plugin.svg",
+  "tags": [
+    "dashboard",
+    "visualization",
+    "ai",
+    "mcp"
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage",
+    "host.ai"
+  ],
+  "source": "https://github.com/linCoder96/dbx-chart-board/tree/v0.2.3",
+  "homepage": "https://github.com/linCoder96/dbx-chart-board",
+  "license": "Apache-2.0",
+  "releaseNotes": "ChatBoard 0.2.3: export the whole board as one 2x PNG, a new-board dialog to pick the board's default datasource and name, Chat SQL generation grounded on a real information_schema schema probe (dialect-aware, only real tables/columns allowed) with a Doris/StarRocks WITH RECURSIVE guard, delete fixes for card DOM remnants and board persistence, and a delete-board confirmation that captures the card count and cancels when switching boards. No permission changes.",
+  "localizations": {
+    "zh-CN": {
+      "name": "对话图表看板",
+      "description": "用对话直接生成图表的 DBX 看板插件：对 Agent 说一句话，即通过 MCP 把查询结果变成可保存的数据卡片。"
+    }
+  },
+  "version": "0.2.3",
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.3/com.dnl.dbx-chart-board-0.2.3-darwin-arm64.dbxp",
+      "sha256": "d81a5d819e56d2616ce8d1d2ea7392a9d10b403734ea97f2900294425ccb1dce",
+      "size": 40739158
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.3/com.dnl.dbx-chart-board-0.2.3-linux-x64.dbxp",
+      "sha256": "e01accb9a47da7f6f2cf86d722142b99e79b45d4f519abbf4ea717936816c6cc",
+      "size": 51747671
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/linCoder96/dbx-chart-board/releases/download/v0.2.3/com.dnl.dbx-chart-board-0.2.3-windows-x64.dbxp",
+      "sha256": "bb10c8efd26930713a81eb31f93d3dd679fce797e5086231dbb071b81915381f",
+      "size": 54838805
+    }
+  ]
+}
