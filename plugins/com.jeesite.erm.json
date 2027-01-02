@@ -4,7 +4,7 @@
   "description": "ERMaster is a database ER modeling tool for viewing and editing ERMaster .erm diagrams in DBX. Design once, export everywhere: generate DDL for multiple database dialects plus HTML model reports, Excel workbooks and images (SVG/PNG).",
   "publisher": "jeesite",
   "verified": false,
-  "icon": "https://raw.githubusercontent.com/thinkgem/ermaster/v1.0.2/assets/plugin.svg",
+  "icon": "https://raw.githubusercontent.com/thinkgem/ermaster/v1.0.3/assets/plugin.svg",
   "tags": [
     "database",
     "erm",
@@ -16,10 +16,10 @@
     "host.storage",
     "host.workbench"
   ],
-  "source": "https://github.com/thinkgem/ermaster/tree/v1.0.2",
+  "source": "https://github.com/thinkgem/ermaster",
   "homepage": "https://github.com/thinkgem/ermaster",
   "license": "GPL-3.0-only",
-  "latestVersion": "1.0.2",
+  "latestVersion": "1.0.3",
   "versions": [
     {
       "version": "1.0.0",
@@ -60,6 +60,20 @@
           "sha256": "ba59253806cbbe5783ae6b92cd550fdd50d6f4e576850267a515aabae85fd456",
           "signingKeyId": "dbx-store-release-2026",
           "size": 720810
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "releasedAt": "2027-01-02T09:14:06.729Z",
+      "releaseNotes": "Project-mode chunked writes now finish the pending host save, so large exports such as high-resolution PNGs are written atomically instead of leaving a partial file. Image previews over 16 MiB are blocked with a clear message before the host rejects them. The file preview no longer offers Open with system app or Reveal in Finder because DBX cannot return absolute paths, and the sidebar drag handle uses a slightly darker color.",
+      "artifacts": [
+        {
+          "target": "universal",
+          "url": "https://dl.dbxio.com/plugins/com.jeesite.erm/1.0.3/com.jeesite.erm-1.0.3-universal.dbxp",
+          "sha256": "04b239c97a399dad624cf0eef24df55906cfbb303f475e05f400254488ade096",
+          "signingKeyId": "dbx-store-release-2026",
+          "size": 720444
         }
       ]
     }
