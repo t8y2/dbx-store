@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.wildan14ar.bitools",
+  "publisher": "wildan14ar",
+  "version": "0.20.97",
+  "name": "BITools",
+  "description": "BI dashboards inside DBX: 33 chart types, shared filters, tabs and drill-down on the connections you already have. Read-only queries, PNG/PDF export, and tools for AI assistants.",
+  "icon": "https://raw.githubusercontent.com/wildan14ar/DBX-BITools-Plugin/v0.20.97/assets/plugin.svg",
+  "tags": [
+    "bi",
+    "dashboard",
+    "charts",
+    "sql",
+    "mcp",
+    "ai"
+  ],
+  "source": "https://github.com/wildan14ar/DBX-BITools-Plugin",
+  "homepage": "https://wildan14ar.github.io/DBX-BITools-Plugin/",
+  "license": "Apache-2.0",
+  "localizations": {
+    "zh-CN": {
+      "name": "BITools",
+      "description": "DBX 内的 BI 仪表板：基于现有连接，提供 33 种图表、共享筛选器、标签页和下钻。仅执行只读查询，支持导出 PNG/PDF，并为 AI 助手提供工具。"
+    }
+  },
+  "targets": [
+    {
+      "target": "darwin-arm64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-darwin-arm64.dbxp",
+      "sha256": "2f697265ce1f3d909df2ffb81013eb2064daf761f53d469c9f85c015ba7ce636",
+      "size": 4132364
+    },
+    {
+      "target": "darwin-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-darwin-x64.dbxp",
+      "sha256": "bd5e6137fa49128ee6fcf8733ed7241b9816b656d3780b9f31c0569e114fab4c",
+      "size": 4215602
+    },
+    {
+      "target": "linux-arm64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-linux-arm64.dbxp",
+      "sha256": "29f98ef74786f603a1a11cf6f912014ea12838a7d130711b11efbb327e2b980f",
+      "size": 4208357
+    },
+    {
+      "target": "linux-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-linux-x64.dbxp",
+      "sha256": "800227f9d471a0cac5fbf2a811c61004194edb7b8d563f9e856cf2d8b5d20910",
+      "size": 4285888
+    },
+    {
+      "target": "windows-x64",
+      "url": "https://github.com/wildan14ar/DBX-BITools-Plugin/releases/download/v0.20.97/io.github.wildan14ar.bitools-0.20.97-windows-x64.dbxp",
+      "sha256": "97bd7d371a1c7d67a3fe1db50f5713f61b90d66ef28c7641ac4caed3abd0b510",
+      "size": 4203328
+    }
+  ],
+  "permissions": [
+    "host.connections:read",
+    "host.data:read",
+    "host.storage"
+  ],
+  "releaseNotes": "Fix chart resizing so charts below stay in place, and hide the tab row's horizontal scrollbar while keeping tabs scrollable.\n\nUpdate the Windows x64 build configuration to use clang-cl for C compilation."
+}
